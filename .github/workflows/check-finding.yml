@@ -33,10 +33,13 @@ jobs:
         id: diff
         if: github.event_name == 'pull_request'
         run: |
-          git show "origin/${GITHUB_BASE_REF}:scripts/check_finding.py" > /tmp/check_finding.py
-          git show "origin/${GITHUB_BASE_REF}:scripts/check_pr_policy.py" > /tmp/check_pr_policy.py
-          git show "origin/${GITHUB_BASE_REF}:scripts/verify_ades_sig.py" > /tmp/verify_ades_sig.py 2>/dev/null || true
-          git show "origin/${GITHUB_BASE_REF}:scripts/rubin_keys.json" > /tmp/rubin_keys.json 2>/dev/null || true
+          mkdir -p /tmp/trusted_scripts
+          git show "origin/${GITHUB_BASE_REF}:scripts/check_finding.py" > /tmp/trusted_scripts/check_finding.py
+          git show "origin/${GITHUB_BASE_REF}:scripts/check_pr_policy.py" > /tmp/trusted_scripts/check_pr_policy.py
+          git show "origin/${GITHUB_BASE_REF}:scripts/verify_ades_sig.py" > /tmp/trusted_scripts/verify_ades_sig.py 2>/dev/null || true
+          git show "origin/${GITHUB_BASE_REF}:scripts/uat.py" > /tmp/trusted_scripts/uat.py 2>/dev/null || true
+          git show "origin/${GITHUB_BASE_REF}:scripts/uat_vocab.json" > /tmp/trusted_scripts/uat_vocab.json 2>/dev/null || true
+          git show "origin/${GITHUB_BASE_REF}:scripts/rubin_keys.json" > /tmp/trusted_scripts/rubin_keys.json 2>/dev/null || true
           if git diff --name-only --diff-filter=ACMR "origin/${GITHUB_BASE_REF}...HEAD" -- 'findings/**/*.psv' | grep -q .; then
             echo "needs_crypto=true" >> "$GITHUB_OUTPUT"
           else
@@ -62,7 +65,7 @@ jobs:
           AUTHOR_ASSOC: ${{ github.event.pull_request.author_association }}
           REPO_FULL: ${{ github.repository }}
         run: |
-          python3 /tmp/check_pr_policy.py \
+          python3 /tmp/trusted_scripts/check_pr_policy.py \
             --base-ref "origin/${GITHUB_BASE_REF}" \
             --pr-author "${PR_AUTHOR}" \
             --author-association "${AUTHOR_ASSOC}" \
@@ -88,7 +91,7 @@ jobs:
               echo "No added/modified files under findings/."
               exit 0
             fi
-            PYTHONPATH=/tmp python3 /tmp/check_finding.py --summary "$GITHUB_STEP_SUMMARY" -- "${changed[@]}"
+            PYTHONPATH=/tmp/trusted_scripts python3 /tmp/trusted_scripts/check_finding.py --summary "$GITHUB_STEP_SUMMARY" -- "${changed[@]}"
           else
             python3 scripts/check_finding.py --offline --summary "$GITHUB_STEP_SUMMARY"
           fi
