@@ -1,0 +1,59 @@
+{
+ "object": "RL00jqP",
+ "orbit_heliocentric": {
+  "epoch_mjd_tdb": 60895.83946,
+  "a_au": 120.955,
+  "e": 0.74356,
+  "q_au": 31.018,
+  "i_deg": 25.4605,
+  "node_deg": 155.2806,
+  "peri_deg": 242.1705,
+  "tp_jd_tt": 2468829.62
+ },
+ "orbit_barycentric": {
+  "a_au": 118.33,
+  "a_95": [
+   118.28,
+   118.37
+  ],
+  "q_au": 31.04,
+  "e": 0.7377
+ },
+ "rubin_only_barycentric": {
+  "sightings": 15,
+  "nights": 11,
+  "a_au": 118.0,
+  "a_95": [
+   116.8,
+   119.3
+  ],
+  "q_au": 31.05
+ },
+ "signal_by_year": {
+  "2017": 6.6,
+  "2018": 4.0,
+  "2019": 2.8,
+  "2022": 5.7,
+  "2023": 2.2,
+  "2025": 12.9,
+  "all 47 images": 16.1
+ },
+ "search_2017_2023": {
+  "images": 13,
+  "nights": 5,
+  "signal": 8.2,
+  "slid_trials": 300,
+  "trials_reaching_it": 0,
+  "extrapolated_luck": "1 in 8,700"
+ },
+ "kept_out_of_orbit": {
+  "nights": 5,
+  "signal_at_predicted_spot": 5.2
+ },
+ "alerts": {
+  "nights_searched": 325,
+  "alerts_within_100_arcsec": 8,
+  "matches": 3,
+  "luck": "about 1 in 100,000"
+ }
+}
