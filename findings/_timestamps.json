@@ -888,6 +888,10 @@
       "at": "2026-12-27T18:51:27Z",
       "sha": "892d936"
     },
+    "berdyayev-and-17-hidden-asteroid-pairs": {
+      "at": "2026-12-31T23:56:49Z",
+      "sha": "87a4c22"
+    },
     "big-asteroid-run-2027-2029": {
       "at": "2026-12-28T20:20:35Z",
       "sha": "8efbf7d"
@@ -29877,7 +29881,8 @@
     "6166": "/roman-1089-north-america-nebula-eruptions",
     "6167": "/four-distant-worlds-roman-1400-orbits#followup-s126-resonance-d044-scattering",
     "6168": "/canucs-dr1-tangential-magnification",
-    "6169": "/hd-197906-inner-pair"
+    "6169": "/hd-197906-inner-pair",
+    "6170": "/berdyayev-and-17-hidden-asteroid-pairs"
   },
   "verifications": {
     "jws059": [
