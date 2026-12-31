@@ -1,0 +1,9 @@
+tic,result,reasons,light_lost_on
+149600256,pass,"15 of 18 clean dips seen, 9.0 sigma together, 8.2 without the strongest, sectors 1 to 69 only; right star: the target fits, and every star bright enough to do it is ruled out",target
+154906775,unclear,"the dips are weak (5.5 sigma together, 4.7 without the strongest); which star is not settled: 1 star(s) cannot be told from the target, closest 8.6 arcsec",cannot tell
+229616260,unclear,"the dips are weak (5.1 sigma together, 4.4 without the strongest)",target
+459981676,pass,"14 of 26 clean dips seen, 7.7 sigma together, 6.9 without the strongest; right star: the target fits, and every star bright enough to do it is ruled out",target
+264402311,pass,"13 of 15 clean dips seen, 8.3 sigma together, 7.7 without the strongest; right star: the target fits, and every star bright enough to do it is ruled out",target
+356699892,pass,"10 of 15 clean dips seen, 7.1 sigma together, 6.3 without the strongest; right star: the target fits, and every star bright enough to do it is ruled out",target
+140864913,pass,"6 of 9 clean dips seen, 8.4 sigma together, 7.0 without the strongest; right star: the target fits, and every star bright enough to do it is ruled out",target
+424426625,unclear,"the dips are weak (5.3 sigma together, 4.5 without the strongest)",target

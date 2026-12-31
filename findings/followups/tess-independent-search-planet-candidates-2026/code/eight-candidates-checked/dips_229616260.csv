@@ -1,0 +1,16 @@
+sector,btjd,depth_percent,error_percent,group
+15,1718.13,0.1104,0.0374,Sectors searched before
+17,1781.52,0.0826,0.0496,Sectors searched before
+20,1844.91,0.0692,0.0271,Sectors searched before
+22,1908.31,0.0824,0.052,Sectors searched before
+24,1971.7,0.0338,0.0341,Sectors searched before
+40,2415.45,0.0809,0.0348,Sectors searched before
+47,2605.63,0.0558,0.0346,Sectors searched before
+52,2732.42,0.2062,0.0558,Sectors searched before
+57,2859.2,0.1411,0.0342,Sectors searched before
+59,2922.6,0.0509,0.0373,Sectors not searched before
+73,3302.95,-0.1314,0.0618,Sectors not searched before
+75,3366.35,0.0429,0.0377,Sectors not searched before
+80,3493.13,0.1102,0.0583,Sectors not searched before
+82,3556.53,0.0138,0.0333,Sectors not searched before
+85,3619.92,0.0986,0.0465,Sectors searched before
