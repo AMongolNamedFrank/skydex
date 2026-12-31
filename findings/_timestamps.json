@@ -10268,6 +10268,10 @@
       "at": "2026-12-18T14:51:03Z",
       "sha": "71a705b"
     },
+    "roman-1028-red-star-two-hour-variation": {
+      "at": "2026-12-31T21:14:54Z",
+      "sha": "3aa2685"
+    },
     "roman-1042-at2026amwt": {
       "at": "2026-12-11T16:13:45Z",
       "sha": "81e3c5c"
@@ -10407,6 +10411,10 @@
     "roman-1085-vega-wide-companions-null": {
       "at": "2026-12-12T13:33:06Z",
       "sha": "ff29709"
+    },
+    "roman-1086-382-short-arc-asteroid-candidates": {
+      "at": "2026-12-31T21:15:00Z",
+      "sha": "c3827c8"
     },
     "roman-1086-ecliptic-asteroids": {
       "at": "2026-12-17T12:20:46Z",
@@ -29653,7 +29661,9 @@
     "6114": "/ogle-lmc-ecl-03906-and-28161-pairs-with-vanishing-eclipses-hendrik#followup-eclipses-of-28161-came-back-in-2020-and-vanished-again",
     "6115": "/roman-1089-1091-sixteen-distant-movers",
     "6117": "/rl025ql-possible-comet",
-    "6118": "/rl00jqp-precovery-2017"
+    "6118": "/rl00jqp-precovery-2017",
+    "6120": "/roman-1086-382-short-arc-asteroid-candidates",
+    "6121": "/roman-1028-red-star-two-hour-variation"
   },
   "verifications": {
     "jws059": [
