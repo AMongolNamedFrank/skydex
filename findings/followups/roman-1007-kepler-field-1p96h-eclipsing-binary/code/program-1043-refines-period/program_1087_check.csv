@@ -1,0 +1,2 @@
+program,roman_file,filter,start_utc,exposure_s,mid_bjd_tdb,eclipse,minutes_from_mid_eclipse,predicted_mag_fainter,measured_mag_fainter,error_mag,comparison_stars
+1087,r0108701016001001011_0001_wfi11_f146_cat.parquet,F146,2026-10-10T02:25:04.056,28.462,2461323.602819,-435,-3.3,0.495,0.472,0.039,454
