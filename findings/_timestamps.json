@@ -7052,6 +7052,10 @@
       "at": "2026-12-31T11:00:21Z",
       "sha": "6fff3ee"
     },
+    "hd-197906-inner-pair": {
+      "at": "2026-12-31T23:49:34Z",
+      "sha": "0004c62"
+    },
     "hd-200143-b": {
       "at": "2026-12-25T15:33:44Z",
       "sha": "2258f58"
@@ -29872,7 +29876,8 @@
     "6165": "/tic-461757698#followup-one-stretched-orbit-explains-both-eclipses",
     "6166": "/roman-1089-north-america-nebula-eruptions",
     "6167": "/four-distant-worlds-roman-1400-orbits#followup-s126-resonance-d044-scattering",
-    "6168": "/canucs-dr1-tangential-magnification"
+    "6168": "/canucs-dr1-tangential-magnification",
+    "6169": "/hd-197906-inner-pair"
   },
   "verifications": {
     "jws059": [
