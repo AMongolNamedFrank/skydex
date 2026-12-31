@@ -21594,6 +21594,10 @@
       "at": "2026-12-22T22:06:25Z",
       "sha": "290d20a"
     },
+    "tic-461757698/one-stretched-orbit-explains-both-eclipses": {
+      "at": "2026-12-31T23:27:56Z",
+      "sha": "4010b0d"
+    },
     "tic-466169044-01/secondary-eclipse-limit": {
       "at": "2026-12-24T20:29:06Z",
       "sha": "58826a4"
@@ -29852,7 +29856,8 @@
     "6161": "/glass-ib-visible-1905-1952",
     "6162": "/sfjc-archival-tno-precoveries",
     "6163": "/tic-222878893#followup-two-stars-weighed-with-gaia-spectra",
-    "6164": "/gct-one-season-objects"
+    "6164": "/gct-one-season-objects",
+    "6165": "/tic-461757698#followup-one-stretched-orbit-explains-both-eclipses"
   },
   "verifications": {
     "jws059": [
