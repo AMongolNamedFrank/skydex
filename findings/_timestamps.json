@@ -6640,6 +6640,10 @@
       "at": "2026-12-29T02:35:37Z",
       "sha": "329adbb"
     },
+    "gct-one-season-objects": {
+      "at": "2026-12-31T22:38:20Z",
+      "sha": "7d138ce"
+    },
     "gct-roman-bulge-tnos": {
       "at": "2026-12-30T12:48:12Z",
       "sha": "f9e68f2"
@@ -29834,7 +29838,8 @@
     "6153": "/roman-1043-pooled-period-search#followup-sid-549071-no-steady-period",
     "6154": "/gct-archive-407-tnos",
     "6155": "/tic-468697251-9d#followup-three-light-curves-show-the-dips-on-this-star",
-    "6158": "/decam-archive-32-tnos-landi"
+    "6158": "/decam-archive-32-tnos-landi",
+    "6159": "/gct-one-season-objects"
   },
   "verifications": {
     "jws059": [
