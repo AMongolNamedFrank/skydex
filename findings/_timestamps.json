@@ -21326,6 +21326,10 @@
       "at": "2026-12-13T21:05:10Z",
       "sha": "c5b38a0"
     },
+    "tic-222878893/two-stars-weighed-with-gaia-spectra": {
+      "at": "2026-12-31T22:58:55Z",
+      "sha": "5e86421"
+    },
     "tic-2232963-gaia-dr4-180991433684864000-triple/third-star-is-the-bright-one": {
       "at": "2026-12-26T07:12:02Z",
       "sha": "dfb1a16"
@@ -29845,7 +29849,8 @@
     "6158": "/decam-archive-32-tnos-landi",
     "6159": "/gct-one-season-objects",
     "6160": "/gct-one-season-objects",
-    "6161": "/glass-ib-visible-1905-1952"
+    "6161": "/glass-ib-visible-1905-1952",
+    "6163": "/tic-222878893#followup-two-stars-weighed-with-gaia-spectra"
   },
   "verifications": {
     "jws059": [
