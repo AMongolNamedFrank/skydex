@@ -10520,6 +10520,10 @@
       "at": "2026-12-20T12:14:17Z",
       "sha": "8f9cb42"
     },
+    "roman-1089-north-america-nebula-eruptions": {
+      "at": "2026-12-31T23:35:23Z",
+      "sha": "ca05d93"
+    },
     "roman-1091-j0959024p024026": {
       "at": "2026-12-22T16:59:34Z",
       "sha": "8734260"
@@ -29857,7 +29861,8 @@
     "6162": "/sfjc-archival-tno-precoveries",
     "6163": "/tic-222878893#followup-two-stars-weighed-with-gaia-spectra",
     "6164": "/gct-one-season-objects",
-    "6165": "/tic-461757698#followup-one-stretched-orbit-explains-both-eclipses"
+    "6165": "/tic-461757698#followup-one-stretched-orbit-explains-both-eclipses",
+    "6166": "/roman-1089-north-america-nebula-eruptions"
   },
   "verifications": {
     "jws059": [
