@@ -640,6 +640,10 @@
       "at": "2026-12-27T21:58:01Z",
       "sha": "0a012e5"
     },
+    "asteroid-drifts-2020-list-remeasured": {
+      "at": "2026-12-31T20:33:10Z",
+      "sha": "0fe6afd"
+    },
     "asteroid-pair-236777-2025-nn272": {
       "at": "2026-12-26T17:45:24Z",
       "sha": "c8ce982"
@@ -3727,6 +3731,10 @@
     "fermi-4fgl-xray-radio-ir-crossover-law": {
       "at": "2026-12-27T21:36:47Z",
       "sha": "8833f07"
+    },
+    "fermi-blazar-cycles-2020-forecast-test": {
+      "at": "2026-12-31T20:33:36Z",
+      "sha": "613698e"
     },
     "fermi-chime-pbh-white-hole-bounce-bounds": {
       "at": "2026-12-23T06:29:05Z",
@@ -29624,7 +29632,10 @@
     "6103": "/ogle-lmc-ecl-06385-triply-eclipsing-triple-star-hendrik#followup-tess-and-macho-show-the-third-star-on-a-turning-orbit",
     "6105": "/young-stars-long-eruptions-harvard",
     "6106": "/jupiter-forty-one-moon-candidates",
-    "6107": "/145480-2005-tb190-moon-candidate"
+    "6107": "/145480-2005-tb190-moon-candidate",
+    "6108": "/asteroid-drifts-2020-list-remeasured",
+    "6109": "/fermi-blazar-cycles-2020-forecast-test",
+    "6110": "/asteroid-pass-615892-558284-2028"
   },
   "verifications": {
     "jws059": [
