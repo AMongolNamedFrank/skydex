@@ -21106,6 +21106,10 @@
       "at": "2026-12-28T06:51:52Z",
       "sha": "5c683a1"
     },
+    "three-cepheid-companion-masses-gaia-dr4/a-fourth-cepheid-asas-j084951": {
+      "at": "2026-12-31T21:41:28Z",
+      "sha": "369314f"
+    },
     "three-cepheid-companion-masses-gaia-dr4/gaia-velocities-timing-and-distances-confirm-the-masses": {
       "at": "2026-12-31T18:09:25Z",
       "sha": "1a67541"
@@ -29758,7 +29762,8 @@
     "6137": "/roman-1054-j1751002-302019",
     "6138": "/tic-237201620-heavy-third-body-is-starlight",
     "6139": "/hd-131356-orbit-tilt-and-companion-mass",
-    "6140": "/roman-1007-kepler-field-1p96h-eclipsing-binary#followup-program-1043-refines-period"
+    "6140": "/roman-1007-kepler-field-1p96h-eclipsing-binary#followup-program-1043-refines-period",
+    "6141": "/three-cepheid-companion-masses-gaia-dr4#followup-a-fourth-cepheid-asas-j084951"
   },
   "verifications": {
     "jws059": [
