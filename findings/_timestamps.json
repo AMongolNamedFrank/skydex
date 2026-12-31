@@ -14232,6 +14232,10 @@
       "at": "2026-12-18T08:43:27Z",
       "sha": "ff256bf"
     },
+    "tic-461757698": {
+      "at": "2026-12-31T21:21:12Z",
+      "sha": "ed88b24"
+    },
     "tic-466169044-01": {
       "at": "2026-12-17T07:09:25Z",
       "sha": "28bb8c7"
@@ -29673,7 +29677,8 @@
     "6120": "/roman-1086-382-short-arc-asteroid-candidates",
     "6121": "/roman-1028-red-star-two-hour-variation",
     "6122": "/tic-222878893",
-    "6123": "/rl025ql-possible-comet"
+    "6123": "/rl025ql-possible-comet",
+    "6124": "/tic-461757698"
   },
   "verifications": {
     "jws059": [
