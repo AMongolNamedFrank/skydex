@@ -6728,6 +6728,10 @@
       "at": "2026-12-31T19:20:27Z",
       "sha": "5ab4837"
     },
+    "gct0753": {
+      "at": "2026-12-31T22:10:57Z",
+      "sha": "d9a1414"
+    },
     "gdr4-desi-j1656p3458-milky-way-satellite-candidate": {
       "at": "2026-12-22T05:18:47Z",
       "sha": "bac4ca1"
@@ -20346,6 +20350,10 @@
       "at": "2026-12-31T21:25:17Z",
       "sha": "8078d0c"
     },
+    "roman-1043-pooled-period-search/sid-549071-no-steady-period": {
+      "at": "2026-12-31T22:10:51Z",
+      "sha": "0414245"
+    },
     "roman-1049-j1002006p021644/third-date-15-december": {
       "at": "2026-12-29T01:04:34Z",
       "sha": "19ccb74"
@@ -29813,7 +29821,9 @@
     "6148": "/toi-3185-toi-2526-two-giants-weighed",
     "6149": "/wdj162608-m-dwarf-triple-quadruple",
     "6150": "/tic-56155818#followup-two-sun-like-stars-on-a-slightly-stretched-orbit",
-    "6151": "/makemake-mk2-mutual-events"
+    "6151": "/makemake-mk2-mutual-events",
+    "6152": "/gct-archive-407-tnos",
+    "6153": "/roman-1043-pooled-period-search#followup-sid-549071-no-steady-period"
   },
   "verifications": {
     "jws059": [
