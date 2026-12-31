@@ -19974,6 +19974,10 @@
       "at": "2026-12-31T19:45:48Z",
       "sha": "61a5a78"
     },
+    "ogle-lmc-ecl-03906-and-28161-pairs-with-vanishing-eclipses-hendrik/eclipses-of-28161-came-back-in-2020-and-vanished-again": {
+      "at": "2026-12-31T20:55:24Z",
+      "sha": "0398e5e"
+    },
     "ogle-lmc-ecl-06385-triply-eclipsing-triple-star-hendrik/tess-and-macho-show-the-third-star-on-a-turning-orbit": {
       "at": "2026-12-31T20:21:48Z",
       "sha": "d6e919c"
@@ -29637,7 +29641,8 @@
     "6109": "/fermi-blazar-cycles-2020-forecast-test",
     "6110": "/asteroid-pass-615892-558284-2028",
     "6111": "/f-star-month-long-outbursts",
-    "6112": "/roman-1400-xmm-lss-tnos#followup-edge-of-field"
+    "6112": "/roman-1400-xmm-lss-tnos#followup-edge-of-field",
+    "6114": "/ogle-lmc-ecl-03906-and-28161-pairs-with-vanishing-eclipses-hendrik#followup-eclipses-of-28161-came-back-in-2020-and-vanished-again"
   },
   "verifications": {
     "jws059": [
