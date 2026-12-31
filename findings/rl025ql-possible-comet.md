@@ -14,6 +14,13 @@ discoverer: "Vera C. Rubin Observatory (object); Brandon Schlichter (@BrandonS19
 discovered_date: "2026-12-31"
 viewer: figure
 images:
+  cutouts:
+    - src: findings/assets/rl025ql-possible-comet/line-2016.webp
+      label: "Subaru 2016, nine exposures added along the predicted line, cut into 4 rows. Nothing stands out"
+    - src: findings/assets/rl025ql-possible-comet/line-2016-test.webp
+      label: "Same images with five test objects added (the middle one is split between rows 2 and 3)"
+  crosshair: false
+  fov_arcsec: 62
   figure: findings/assets/rl025ql-possible-comet/evidence.webp
   figure_caption: "Top: nine 2016 Subaru exposures added along the predicted line, and the same with five test objects of i 25.6. Bottom: brightness with distance taken out."
 coords:
