@@ -17474,6 +17474,10 @@
       "at": "2026-12-31T03:25:14Z",
       "sha": "666c060"
     },
+    "four-distant-worlds-roman-1400-orbits/s126-resonance-d044-scattering": {
+      "at": "2026-12-31T23:38:57Z",
+      "sha": "82cb966"
+    },
     "four-live-rubin-tnos-and-second-opp-locks-2026/nvst7803-2025-2026-season": {
       "at": "2026-12-23T20:52:43Z",
       "sha": "05680e9"
@@ -29862,7 +29866,8 @@
     "6163": "/tic-222878893#followup-two-stars-weighed-with-gaia-spectra",
     "6164": "/gct-one-season-objects",
     "6165": "/tic-461757698#followup-one-stretched-orbit-explains-both-eclipses",
-    "6166": "/roman-1089-north-america-nebula-eruptions"
+    "6166": "/roman-1089-north-america-nebula-eruptions",
+    "6167": "/four-distant-worlds-roman-1400-orbits#followup-s126-resonance-d044-scattering"
   },
   "verifications": {
     "jws059": [
