@@ -14512,6 +14512,10 @@
       "at": "2026-12-19T16:58:34Z",
       "sha": "156bc84"
     },
+    "toi-6618-likely-brown-dwarf": {
+      "at": "2026-12-31T20:12:56Z",
+      "sha": "3551b41"
+    },
     "toi-6661-b": {
       "at": "2026-12-18T14:23:13Z",
       "sha": "e31c6b7"
@@ -29606,7 +29610,8 @@
     "6097": "/tess-200s-lmc-novae-2025-03a-2025-09a-prebreakout",
     "6098": "/swift-j1922-443-hz-pulsar",
     "6100": "/perseverance-meda-deimos-shadow-tracking",
-    "6101": "/jupiter-forty-one-moon-candidates"
+    "6101": "/jupiter-forty-one-moon-candidates",
+    "6102": "/toi-6618-likely-brown-dwarf"
   },
   "verifications": {
     "jws059": [
