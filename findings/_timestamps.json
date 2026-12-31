@@ -996,6 +996,10 @@
       "at": "2026-12-27T20:26:18Z",
       "sha": "04bba9f"
     },
+    "canucs-dr1-tangential-magnification": {
+      "at": "2026-12-31T23:47:57Z",
+      "sha": "94f5cdf"
+    },
     "carbon-white-dwarfs-turning-in-colour": {
       "at": "2026-12-23T18:34:55Z",
       "sha": "67cc078"
@@ -29867,7 +29871,8 @@
     "6164": "/gct-one-season-objects",
     "6165": "/tic-461757698#followup-one-stretched-orbit-explains-both-eclipses",
     "6166": "/roman-1089-north-america-nebula-eruptions",
-    "6167": "/four-distant-worlds-roman-1400-orbits#followup-s126-resonance-d044-scattering"
+    "6167": "/four-distant-worlds-roman-1400-orbits#followup-s126-resonance-d044-scattering",
+    "6168": "/canucs-dr1-tangential-magnification"
   },
   "verifications": {
     "jws059": [
