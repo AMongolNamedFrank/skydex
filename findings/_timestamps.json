@@ -13020,6 +13020,10 @@
       "at": "2026-12-31T10:23:34Z",
       "sha": "11fcc5d"
     },
+    "tess-independent-search-planet-candidates-2026": {
+      "at": "2026-12-31T20:21:53Z",
+      "sha": "5200769"
+    },
     "tess-k2-flare-biofluorescence-null": {
       "at": "2026-12-09T18:31:46Z",
       "sha": "b2cb2bb"
@@ -19961,6 +19965,10 @@
     "ogle-lmc-ecl-01166-fading-eclipses/eclipses-grew-by-2004-before-they-faded-and-tess-sees-none": {
       "at": "2026-12-31T19:45:48Z",
       "sha": "61a5a78"
+    },
+    "ogle-lmc-ecl-06385-triply-eclipsing-triple-star-hendrik/tess-and-macho-show-the-third-star-on-a-turning-orbit": {
+      "at": "2026-12-31T20:21:48Z",
+      "sha": "d6e919c"
     },
     "ogle-lmc-ecl-12857-eclipses-of-both-pairs-appeared-and-vanished-hendrik/tess-shows-pair-a-gone-in-2025": {
       "at": "2026-12-31T13:44:45Z",
@@ -29609,9 +29617,11 @@
     "6096": "/hd-141937-companion-brown-dwarf-tilt",
     "6097": "/tess-200s-lmc-novae-2025-03a-2025-09a-prebreakout",
     "6098": "/swift-j1922-443-hz-pulsar",
+    "6099": "/tess-independent-search-planet-candidates-2026",
     "6100": "/perseverance-meda-deimos-shadow-tracking",
     "6101": "/jupiter-forty-one-moon-candidates",
-    "6102": "/toi-6618-likely-brown-dwarf"
+    "6102": "/toi-6618-likely-brown-dwarf",
+    "6103": "/ogle-lmc-ecl-06385-triply-eclipsing-triple-star-hendrik#followup-tess-and-macho-show-the-third-star-on-a-turning-orbit"
   },
   "verifications": {
     "jws059": [
