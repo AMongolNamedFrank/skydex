@@ -13676,6 +13676,10 @@
       "at": "2026-12-17T07:46:28Z",
       "sha": "3619d3c"
     },
+    "tic-237201620-heavy-third-body-is-starlight": {
+      "at": "2026-12-31T21:37:19Z",
+      "sha": "670cd83"
+    },
     "tic-238868282-eclipses": {
       "at": "2026-12-17T09:13:07Z",
       "sha": "bdfe578"
@@ -29743,7 +29747,8 @@
     "6132": "/roman-1400-sixty-short-arc-movers",
     "6135": "/hd-44596-companion-likely-two-stars",
     "6136": "/two-eclipsing-triples-third-star-gives-the-light",
-    "6137": "/roman-1054-j1751002-302019"
+    "6137": "/roman-1054-j1751002-302019",
+    "6138": "/tic-237201620-heavy-third-body-is-starlight"
   },
   "verifications": {
     "jws059": [
