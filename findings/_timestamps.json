@@ -6780,6 +6780,10 @@
       "at": "2026-12-29T17:47:05Z",
       "sha": "fcc2695"
     },
+    "glass-ib-visible-1905-1952": {
+      "at": "2026-12-31T22:53:10Z",
+      "sha": "40babbe"
+    },
     "gliese-12-02": {
       "at": "2026-12-13T08:23:16Z",
       "sha": "de8fac0"
@@ -29840,7 +29844,8 @@
     "6155": "/tic-468697251-9d#followup-three-light-curves-show-the-dips-on-this-star",
     "6158": "/decam-archive-32-tnos-landi",
     "6159": "/gct-one-season-objects",
-    "6160": "/gct-one-season-objects"
+    "6160": "/gct-one-season-objects",
+    "6161": "/glass-ib-visible-1905-1952"
   },
   "verifications": {
     "jws059": [
