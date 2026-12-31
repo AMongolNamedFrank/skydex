@@ -21062,6 +21062,10 @@
       "at": "2026-12-16T22:48:42Z",
       "sha": "a9977eb"
     },
+    "tess-independent-search-planet-candidates-2026/eight-candidates-checked": {
+      "at": "2026-12-31T21:49:47Z",
+      "sha": "43c7e41"
+    },
     "tess-occ-888-parysatis-20241222/parysatis-guiding-and-shadow": {
       "at": "2026-12-26T21:06:11Z",
       "sha": "10e5d9a"
@@ -29763,7 +29767,8 @@
     "6138": "/tic-237201620-heavy-third-body-is-starlight",
     "6139": "/hd-131356-orbit-tilt-and-companion-mass",
     "6140": "/roman-1007-kepler-field-1p96h-eclipsing-binary#followup-program-1043-refines-period",
-    "6141": "/three-cepheid-companion-masses-gaia-dr4#followup-a-fourth-cepheid-asas-j084951"
+    "6141": "/three-cepheid-companion-masses-gaia-dr4#followup-a-fourth-cepheid-asas-j084951",
+    "6142": "/tess-independent-search-planet-candidates-2026#followup-eight-candidates-checked"
   },
   "verifications": {
     "jws059": [
