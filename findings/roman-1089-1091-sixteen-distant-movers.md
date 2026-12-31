@@ -134,7 +134,7 @@ reported_to: not yet
 
 ## Plain-language summary
 
-While the Roman telescope looked at a nebula, a pair of colliding galaxies and a well-studied patch of deep sky, small bodies far out in the Solar System drifted through the pictures. We found 16 of them that match no object in the lists we checked, most of them probably beyond Neptune.
+While the Roman telescope looked at a nebula, a pair of colliding galaxies and a well-studied patch of deep sky, small bodies far out in the Solar System drifted through the pictures. We found 16 slow-moving candidates that match no object in the lists we checked. Ten have a rough distance, and nine of those appear to lie beyond Neptune's orbit; the other six could be nearer.
 
 ## Introduction
 
@@ -168,3 +168,7 @@ These are candidates, not confirmed discoveries, and none has been sent to the M
 - **Method:** the search and this text were made with the help of an AI system.
 
 **What would settle it:** a second night on RD-02, or the same objects in Roman images from other dates.
+
+## Corrections
+
+- 2026-12-31: the summary said that most of the 16 are probably beyond Neptune. That holds for nine of the ten with a distance estimate, not for all 16.
