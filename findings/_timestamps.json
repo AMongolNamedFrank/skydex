@@ -9716,6 +9716,10 @@
       "at": "2026-12-28T01:43:35Z",
       "sha": "1b54300"
     },
+    "perseverance-meda-deimos-shadow-tracking": {
+      "at": "2026-12-31T20:01:54Z",
+      "sha": "acecf37"
+    },
     "perseverance-meda-phobos-offpath-atmospheric-shadow": {
       "at": "2026-12-31T16:01:41Z",
       "sha": "7cb5d56"
@@ -29600,7 +29604,8 @@
     "6095": "/ogle-lmc-ecl-01166-fading-eclipses#followup-eclipses-grew-by-2004-before-they-faded-and-tess-sees-none",
     "6096": "/hd-141937-companion-brown-dwarf-tilt",
     "6097": "/tess-200s-lmc-novae-2025-03a-2025-09a-prebreakout",
-    "6098": "/swift-j1922-443-hz-pulsar"
+    "6098": "/swift-j1922-443-hz-pulsar",
+    "6100": "/perseverance-meda-deimos-shadow-tracking"
   },
   "verifications": {
     "jws059": [
