@@ -12852,6 +12852,10 @@
       "at": "2026-12-24T06:04:25Z",
       "sha": "c650e57"
     },
+    "swift-j1922-443-hz-pulsar": {
+      "at": "2026-12-31T20:00:44Z",
+      "sha": "ed3b4cc"
+    },
     "sx-phe-timing-orbits": {
       "at": "2026-12-26T14:17:58Z",
       "sha": "890879a"
@@ -29595,7 +29599,8 @@
     "6094": "/ogle-lmc-ecl-26996-fading-eclipses#followup-macho-shows-the-eclipses-were-weak-in-the-1990s-too",
     "6095": "/ogle-lmc-ecl-01166-fading-eclipses#followup-eclipses-grew-by-2004-before-they-faded-and-tess-sees-none",
     "6096": "/hd-141937-companion-brown-dwarf-tilt",
-    "6097": "/tess-200s-lmc-novae-2025-03a-2025-09a-prebreakout"
+    "6097": "/tess-200s-lmc-novae-2025-03a-2025-09a-prebreakout",
+    "6098": "/swift-j1922-443-hz-pulsar"
   },
   "verifications": {
     "jws059": [
