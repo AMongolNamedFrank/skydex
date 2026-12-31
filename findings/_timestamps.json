@@ -10564,6 +10564,10 @@
       "at": "2026-12-30T04:08:17Z",
       "sha": "13eb765"
     },
+    "roman-1400-seven-more-asteroids": {
+      "at": "2026-12-31T21:26:57Z",
+      "sha": "555f916"
+    },
     "roman-1400-shared-motion": {
       "at": "2026-12-30T00:21:58Z",
       "sha": "b279f4f"
@@ -10571,6 +10575,10 @@
     "roman-1400-short-cycles": {
       "at": "2026-12-30T00:23:17Z",
       "sha": "16806f3"
+    },
+    "roman-1400-sixty-short-arc-movers": {
+      "at": "2026-12-31T21:27:34Z",
+      "sha": "ec60739"
     },
     "roman-1400-t-dwarfs-proper-motion": {
       "at": "2026-12-27T19:49:34Z",
@@ -11284,6 +11292,10 @@
       "at": "2026-12-22T16:38:35Z",
       "sha": "c0eed59"
     },
+    "roman-j193814p463924-eclipsing-binary": {
+      "at": "2026-12-31T21:26:45Z",
+      "sha": "4ee33a9"
+    },
     "roman-j210333-071708": {
       "at": "2026-12-29T15:56:19Z",
       "sha": "ce09a35"
@@ -11583,6 +11595,18 @@
     "roman-p1042-j174752-643851": {
       "at": "2026-12-30T20:50:11Z",
       "sha": "00a4528"
+    },
+    "roman-p1062-j035457-485831": {
+      "at": "2026-12-31T21:26:32Z",
+      "sha": "30505d2"
+    },
+    "roman-p1062-j035537-491711": {
+      "at": "2026-12-31T21:27:02Z",
+      "sha": "c7cc656"
+    },
+    "roman-p1089-j034418-470503": {
+      "at": "2026-12-31T21:27:15Z",
+      "sha": "d4314ad"
     },
     "roman-p1400-f146-rapid-transient-null": {
       "at": "2026-12-29T16:28:10Z",
@@ -20014,6 +20038,10 @@
       "at": "2026-12-31T13:44:45Z",
       "sha": "ee4540b"
     },
+    "ogle-lmc-ecl-17989-and-06595-eclipses-that-fade-and-grow-hendrik/second-pair-of-06595-has-twice-the-period-and-both-orbits-turn": {
+      "at": "2026-12-31T21:25:56Z",
+      "sha": "66506c4"
+    },
     "ogle-lmc-ecl-20045-eclipses-of-second-pair-set-in-around-2011-hendrik/three-more-telescopes-see-the-new-eclipses-level-off": {
       "at": "2026-12-31T13:44:24Z",
       "sha": "d171ac0"
@@ -20214,6 +20242,10 @@
       "at": "2026-12-16T08:15:16Z",
       "sha": "8f7392b"
     },
+    "roman-1007-within-visit-flare-candidates/two-particle-hits": {
+      "at": "2026-12-31T21:25:17Z",
+      "sha": "8078d0c"
+    },
     "roman-1020-j102209p192655-dropout/interloper-and-size-recheck": {
       "at": "2026-12-23T09:13:45Z",
       "sha": "9540eda"
@@ -20253,6 +20285,10 @@
     "roman-1020-six-tdwarfs/public-mocadb-roman": {
       "at": "2026-12-19T22:42:09Z",
       "sha": "d1ce65a"
+    },
+    "roman-1026-bright-point-sources-gaia-orphans/two-particle-hits": {
+      "at": "2026-12-31T21:25:17Z",
+      "sha": "8078d0c"
     },
     "roman-1049-j1002006p021644/third-date-15-december": {
       "at": "2026-12-29T01:04:34Z",
@@ -23376,6 +23412,9 @@
     "rl00js0/independent-remeasurement-and-orbit": [
       "findings/followups/rl00js0/assets/independent-remeasurement-and-orbit/figure.webp"
     ],
+    "roman-1007-within-visit-flare-candidates/two-particle-hits": [
+      "findings/followups/roman-1007-within-visit-flare-candidates/assets/two-particle-hits/comparison.webp"
+    ],
     "roman-1020-j102209p192655-dropout/multiwavelength-unwise-and-felobal-audit": [
       "findings/followups/roman-1020-j102209p192655-dropout/assets/multiwavelength-unwise-and-felobal-audit/diagnostic.webp"
     ],
@@ -23393,6 +23432,9 @@
     ],
     "roman-1020-kbo-candidates/two-visit-links": [
       "findings/followups/roman-1020-kbo-candidates/assets/two-visit-links/two_visit_links.webp"
+    ],
+    "roman-1026-bright-point-sources-gaia-orphans/two-particle-hits": [
+      "findings/followups/roman-1026-bright-point-sources-gaia-orphans/assets/two-particle-hits/comparison.webp"
     ],
     "roman-1049-j1002006p021644/third-date-15-december": [
       "findings/followups/roman-1049-j1002006p021644/assets/third-date-15-december/figure.webp"
@@ -29678,7 +29720,15 @@
     "6121": "/roman-1028-red-star-two-hour-variation",
     "6122": "/tic-222878893",
     "6123": "/rl025ql-possible-comet",
-    "6124": "/tic-461757698"
+    "6124": "/tic-461757698",
+    "6125": "/roman-1028-red-star-two-hour-variation",
+    "6126": "/roman-1007-within-visit-flare-candidates#followup-two-particle-hits",
+    "6127": "/roman-p1062-j035537-491711",
+    "6128": "/roman-p1089-j034418-470503",
+    "6129": "/roman-p1062-j035457-485831",
+    "6130": "/ogle-lmc-ecl-17989-and-06595-eclipses-that-fade-and-grow-hendrik#followup-second-pair-of-06595-has-twice-the-period-and-both-orbits-turn",
+    "6131": "/roman-1400-seven-more-asteroids",
+    "6132": "/roman-1400-sixty-short-arc-movers"
   },
   "verifications": {
     "jws059": [
