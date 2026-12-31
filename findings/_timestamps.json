@@ -13720,6 +13720,10 @@
       "at": "2026-12-11T03:34:51Z",
       "sha": "84efbf7"
     },
+    "tic-250367029-tiny-star-not-warm-jupiter": {
+      "at": "2026-12-31T21:51:42Z",
+      "sha": "80a5729"
+    },
     "tic-252294108-two-mode": {
       "at": "2026-12-13T18:21:27Z",
       "sha": "b15da2e"
@@ -14452,6 +14456,10 @@
       "at": "2026-12-20T23:44:39Z",
       "sha": "18052e5"
     },
+    "toi-1036-b-mass": {
+      "at": "2026-12-31T21:51:36Z",
+      "sha": "266d080"
+    },
     "toi-1117-c-transit": {
       "at": "2026-12-13T08:32:07Z",
       "sha": "2609c36"
@@ -14468,6 +14476,10 @@
       "at": "2026-12-16T16:10:15Z",
       "sha": "942637a"
     },
+    "toi-1943-hot-neptune-mass": {
+      "at": "2026-12-31T21:52:12Z",
+      "sha": "0da8258"
+    },
     "toi-2000-kepler-91-outer-giants": {
       "at": "2026-12-29T16:17:29Z",
       "sha": "245e1d7"
@@ -14475,6 +14487,10 @@
     "toi-2327-b": {
       "at": "2026-12-18T14:23:42Z",
       "sha": "27be8cb"
+    },
+    "toi-2357-puffy-planet-mass": {
+      "at": "2026-12-31T21:52:06Z",
+      "sha": "687614d"
     },
     "toi-2438-eclipse-timing": {
       "at": "2026-12-30T04:11:47Z",
@@ -14484,9 +14500,17 @@
       "at": "2026-12-20T02:15:54Z",
       "sha": "a34e812"
     },
+    "toi-2673-dense-planet-second-signal": {
+      "at": "2026-12-31T21:51:31Z",
+      "sha": "af34e8f"
+    },
     "toi-2758-gaia-tess-period-test": {
       "at": "2026-12-30T18:11:55Z",
       "sha": "019de59"
+    },
+    "toi-3185-toi-2526-two-giants-weighed": {
+      "at": "2026-12-31T21:51:59Z",
+      "sha": "229f97c"
     },
     "toi-3879-b": {
       "at": "2026-12-20T19:03:57Z",
@@ -29768,7 +29792,13 @@
     "6139": "/hd-131356-orbit-tilt-and-companion-mass",
     "6140": "/roman-1007-kepler-field-1p96h-eclipsing-binary#followup-program-1043-refines-period",
     "6141": "/three-cepheid-companion-masses-gaia-dr4#followup-a-fourth-cepheid-asas-j084951",
-    "6142": "/tess-independent-search-planet-candidates-2026#followup-eight-candidates-checked"
+    "6142": "/tess-independent-search-planet-candidates-2026#followup-eight-candidates-checked",
+    "6143": "/tic-250367029-tiny-star-not-warm-jupiter",
+    "6144": "/toi-1036-b-mass",
+    "6145": "/toi-2673-dense-planet-second-signal",
+    "6146": "/toi-1943-hot-neptune-mass",
+    "6147": "/toi-2357-puffy-planet-mass",
+    "6148": "/toi-3185-toi-2526-two-giants-weighed"
   },
   "verifications": {
     "jws059": [
