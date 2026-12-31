@@ -13588,6 +13588,10 @@
       "at": "2026-12-28T12:30:07Z",
       "sha": "eab911e"
     },
+    "tic-222878893": {
+      "at": "2026-12-31T21:16:22Z",
+      "sha": "9dcca11"
+    },
     "tic-2232963-gaia-dr4-180991433684864000-triple": {
       "at": "2026-12-20T07:19:47Z",
       "sha": "e90562b"
@@ -14311,6 +14315,10 @@
     "tic-77226882-01": {
       "at": "2026-12-24T09:27:08Z",
       "sha": "2c0a083"
+    },
+    "tic-77799457": {
+      "at": "2026-12-31T21:16:22Z",
+      "sha": "9dcca11"
     },
     "tic-81729154-roap-candidate": {
       "at": "2026-12-25T19:15:51Z",
@@ -29663,7 +29671,8 @@
     "6117": "/rl025ql-possible-comet",
     "6118": "/rl00jqp-precovery-2017",
     "6120": "/roman-1086-382-short-arc-asteroid-candidates",
-    "6121": "/roman-1028-red-star-two-hour-variation"
+    "6121": "/roman-1028-red-star-two-hour-variation",
+    "6122": "/tic-222878893"
   },
   "verifications": {
     "jws059": [
