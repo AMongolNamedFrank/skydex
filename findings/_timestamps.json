@@ -12908,6 +12908,10 @@
       "at": "2026-12-19T11:46:36Z",
       "sha": "b584f25"
     },
+    "tess-200s-lmc-novae-2025-03a-2025-09a-prebreakout": {
+      "at": "2026-12-31T19:56:25Z",
+      "sha": "1abb81a"
+    },
     "tess-200s-wd-planet-cbls-mega-survey": {
       "at": "2026-12-22T16:58:52Z",
       "sha": "8eecd00"
@@ -29590,7 +29594,8 @@
     "6093": "/tic-27450854-tic-87208124-candidates",
     "6094": "/ogle-lmc-ecl-26996-fading-eclipses#followup-macho-shows-the-eclipses-were-weak-in-the-1990s-too",
     "6095": "/ogle-lmc-ecl-01166-fading-eclipses#followup-eclipses-grew-by-2004-before-they-faded-and-tess-sees-none",
-    "6096": "/hd-141937-companion-brown-dwarf-tilt"
+    "6096": "/hd-141937-companion-brown-dwarf-tilt",
+    "6097": "/tess-200s-lmc-novae-2025-03a-2025-09a-prebreakout"
   },
   "verifications": {
     "jws059": [
