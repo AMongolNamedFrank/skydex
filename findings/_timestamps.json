@@ -10328,6 +10328,10 @@
       "at": "2026-12-12T21:10:38Z",
       "sha": "7db6a64"
     },
+    "roman-1054-j1751002-302019": {
+      "at": "2026-12-31T21:35:31Z",
+      "sha": "d8b269d"
+    },
     "roman-1054-sagittarius-tracks-j1744307": {
       "at": "2026-12-12T21:16:31Z",
       "sha": "44c8b3d"
@@ -14719,6 +14723,10 @@
     "two-eclipsing-star-pairs-orion-corot": {
       "at": "2026-12-31T11:35:39Z",
       "sha": "5497f07"
+    },
+    "two-eclipsing-triples-third-star-gives-the-light": {
+      "at": "2026-12-31T21:34:34Z",
+      "sha": "5e90195"
     },
     "two-eclipsing-white-dwarfs-hendrik": {
       "at": "2026-12-27T07:29:54Z",
@@ -29733,7 +29741,9 @@
     "6130": "/ogle-lmc-ecl-17989-and-06595-eclipses-that-fade-and-grow-hendrik#followup-second-pair-of-06595-has-twice-the-period-and-both-orbits-turn",
     "6131": "/roman-1400-seven-more-asteroids",
     "6132": "/roman-1400-sixty-short-arc-movers",
-    "6135": "/hd-44596-companion-likely-two-stars"
+    "6135": "/hd-44596-companion-likely-two-stars",
+    "6136": "/two-eclipsing-triples-third-star-gives-the-light",
+    "6137": "/roman-1054-j1751002-302019"
   },
   "verifications": {
     "jws059": [
