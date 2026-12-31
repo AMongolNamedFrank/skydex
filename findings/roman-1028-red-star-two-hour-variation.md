@@ -4,7 +4,7 @@ name: A faint red star in Ursa Minor that brightens and fades every two hours
 short_description: A star of magnitude 21 varies by about 2.3 percent up and down every 2.007 hours, in one 14-hour
   Roman series.
 claim: A faint red star at RA 228.88869, Dec +71.95947 varied by about 2.3 percent up and down with a period of
-  2.007 ± 0.009 hours in a 14-hour Roman series on 20 and 21 October 2026. If it is a close pair, the orbit is 4.02
+  2.007 ± 0.009 hours in a 14-hour Roman series on 20 and 21 October 2026. If it is a close pair, the orbit is 4.01
   hours.
 claim_type: candidate detection
 status: candidate
@@ -109,3 +109,5 @@ The chart shows the 59 exposures folded on the period. The colors measured by Eu
 **What would settle it:** a second series on another night, or a spectrum. At i = 22 this needs a large telescope.
 
 ## Corrections
+
+- 2026-12-31: The claim gave the orbit of a close pair as 4.02 hours. Twice the measured period is 4.01 hours, as in the rest of the entry.
