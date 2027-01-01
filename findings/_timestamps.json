@@ -21302,6 +21302,10 @@
       "at": "2026-12-30T07:06:00Z",
       "sha": "e833d09"
     },
+    "j162109-394632-red-giant-at-1600-km-per-s-hendrik/giant-in-spherex-not-from-galactic-centre-or-lmc": {
+      "at": "2027-01-01T21:00:26Z",
+      "sha": "6746b50"
+    },
     "j162109-394632-red-giant-at-1600-km-per-s-hendrik/speed-holds-and-pulsation-puts-it-at-400-kpc": {
       "at": "2026-12-31T16:46:33Z",
       "sha": "d9443e5"
@@ -32202,7 +32206,8 @@
     "6537": "/roman-1007-detector-pixel-noise-measurement",
     "6538": "/gaia-dr4-4360749599221880320-dark-companion#followup-positions-before-and-after-gaia",
     "6539": "/two-eclipsing-cvs-one-asynchronous-polar-candidate",
-    "6540": "/j162109-394632-red-giant-at-1600-km-per-s-hendrik#followup-tdss-selection-and-calcium-line-checks"
+    "6540": "/j162109-394632-red-giant-at-1600-km-per-s-hendrik#followup-tdss-selection-and-calcium-line-checks",
+    "6541": "/j162109-394632-red-giant-at-1600-km-per-s-hendrik#followup-giant-in-spherex-not-from-galactic-centre-or-lmc"
   },
   "verifications": {
     "jws059": [
