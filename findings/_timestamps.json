@@ -17484,6 +17484,10 @@
       "at": "2026-12-15T21:44:04Z",
       "sha": "bb18b84"
     },
+    "ztf-j2055-4651-anomalous-nonlinear-timing": {
+      "at": "2027-01-01T20:30:56Z",
+      "sha": "3b5dbbe"
+    },
     "ztf-j211151-cyg-rift-variable": {
       "at": "2026-12-13T05:22:33Z",
       "sha": "6a08746"
@@ -31586,7 +31590,8 @@
     "6522": "/venus-companions-checked-2001-ck32-capture-2034#followup-ck32-first-reversal-since-600",
     "6523": "/vhs-j1045-t-dwarf-spherex",
     "6524": "/tic-175399745-quadruple-eb#followup-star-a-orbit-confirmed-and-the-pair-weighed",
-    "6525": "/eight-euclid-cluster-arc-candidates"
+    "6525": "/eight-euclid-cluster-arc-candidates",
+    "6526": "/ztf-j2055-4651-anomalous-nonlinear-timing"
   },
   "verifications": {
     "jws059": [
