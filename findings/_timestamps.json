@@ -3220,6 +3220,10 @@
       "at": "2026-12-20T15:04:03Z",
       "sha": "ba71b34"
     },
+    "epic-201115061-7d": {
+      "at": "2027-01-01T10:53:24Z",
+      "sha": "27e73b0"
+    },
     "epic-206120023-planet-candidate": {
       "at": "2026-12-29T00:02:45Z",
       "sha": "a9c6b42"
@@ -30496,7 +30500,8 @@
     "6321": "/a763-field-tnos-landi",
     "6322": "/sfjc-archival-tnos",
     "6323": "/tic-165793290-triple#followup-older-light-pins-the-period-near-2460-days",
-    "6324": "/decam-archive-32-tnos-landi"
+    "6324": "/decam-archive-32-tnos-landi",
+    "6325": "/epic-201115061-7d"
   },
   "verifications": {
     "jws059": [
