@@ -7976,6 +7976,10 @@
       "at": "2026-12-28T02:59:30Z",
       "sha": "c128323"
     },
+    "jgt31158": {
+      "at": "2027-01-01T03:48:39Z",
+      "sha": "2c9df09"
+    },
     "jmrd-jovian-moons-2001-2026": {
       "at": "2026-12-24T18:16:40Z",
       "sha": "04020f9"
@@ -30093,7 +30097,8 @@
     "6231": "/roman-j052048-692819-flare-candidate",
     "6232": "/roman-1400-xmm-lss-tnos#followup-e1-rxl0158-13-year-orbit",
     "6233": "/hl-del-outbursts-harvard",
-    "6234": "/ceres-water-vapour-jwst-2023"
+    "6234": "/ceres-water-vapour-jwst-2023",
+    "6235": "/jgt31158"
   },
   "verifications": {
     "jws059": [
