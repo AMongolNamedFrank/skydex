@@ -17574,6 +17574,10 @@
       "at": "2026-12-09T23:52:55Z",
       "sha": "8dc3159"
     },
+    "ceres-water-vapour-jwst-2023/water-confirmed-and-its-ortho-para-ratio": {
+      "at": "2027-01-01T14:55:05Z",
+      "sha": "054afce"
+    },
     "chandra-j004215-410649/hubble-companion-test": {
       "at": "2026-12-13T17:55:44Z",
       "sha": "f080ecc"
@@ -31058,7 +31062,8 @@
     "6389": "/tic-235271735-two-transits",
     "6390": "/gaia-dr4-13-ultracool-companions-missing-from-lists",
     "6391": "/kondojiro-carbon-dioxide-june-2025",
-    "6392": "/gaia-dr4-dip-candidate-catalogue"
+    "6392": "/gaia-dr4-dip-candidate-catalogue",
+    "6393": "/ceres-water-vapour-jwst-2023#followup-water-confirmed-and-its-ortho-para-ratio"
   },
   "verifications": {
     "jws059": [
