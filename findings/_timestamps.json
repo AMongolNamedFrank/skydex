@@ -4372,6 +4372,10 @@
       "at": "2026-12-17T12:20:00Z",
       "sha": "aae22a0"
     },
+    "gaia-dr4-1820159654887120256-lamost-dr12-dark-companion": {
+      "at": "2027-01-01T05:26:22Z",
+      "sha": "460e878"
+    },
     "gaia-dr4-1826385849976147840": {
       "at": "2026-12-13T03:34:40Z",
       "sha": "f87ac2d"
@@ -30207,6 +30211,7 @@
     "6246": "/ceres-water-vapour-jwst-2023",
     "6247": "/berdyayev-and-17-hidden-asteroid-pairs",
     "6248": "/gaia-dr4-four-southern-galah-skymapper-dark-companions",
+    "6249": "/gaia-dr4-1820159654887120256-lamost-dr12-dark-companion",
     "6250": "/swift-j1922-443-hz-pulsar#followup-photon-audit",
     "6251": "/igr-j17361-201-hz-pulsar#followup-own-code-finds-the-same-pulsar",
     "6252": "/ax-j1754-177-hz-pulsar#followup-own-code-finds-the-same-pulsar",
