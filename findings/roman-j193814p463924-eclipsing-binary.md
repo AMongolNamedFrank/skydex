@@ -65,13 +65,14 @@ data:
   release: Public data as of 31 December 2026
   usage_rules: Public data via MAST, IRSA and the ESA Gaia archive
 known_check:
-  date: '2026-12-31'
+  date: '2027-01-01'
   sources:
+  - AAVSO variable star index (VSX), 6 arcmin around the star, 1 January 2027
   - Gaia DR4 source table and variability flag
   - All Skydex data tables, by position and Gaia number
   result: No earlier report found. Gaia DR4 labels the star NON_VARIABLE; one of its 33 G measurements falls in
-    an eclipse. Not in Skydex. The AAVSO variable star index (VSX), SIMBAD and Zenodo could not be reached and were
-    not checked.
+    an eclipse. Not in Skydex. Not in VSX, where the nearest entry,
+    BOKS-33681, is another star 21 arcsec away. SIMBAD and Zenodo could not be reached and were not checked.
 reported_to: not yet
 viewer_data:
   plot:
@@ -132,7 +133,7 @@ ZTF and Gaia, searched separately, both prefer 1.75053 days. Together they impro
 - **Filter F146 was left out.** It shows only about half the depth, most of its measurements carry a warning flag, and the reason is not understood.
 - **F158** has only one measurement outside eclipse on one of the detectors, so its zero point there is less certain.
 - **No spectrum:** star types, sizes and distance are estimates. They assume normal dwarf stars with a composition like the Sun's and a circular orbit. The brightness values are not corrected for light outside the measuring aperture.
-- **Novelty is open** until the main catalogue of variable stars has been checked.
+- **Novelty:** the star is not in VSX, the main catalogue of variable stars. SIMBAD could not be checked, so an earlier report elsewhere is still possible.
 - **Method:** the search and this text were made with the help of an AI system.
 
 **What would settle it:** images one half cycle after an eclipse to look for a second dip, and a spectrum.
@@ -140,3 +141,4 @@ ZTF and Gaia, searched separately, both prefer 1.75053 days. Together they impro
 ## Corrections
 
 - 2026-12-31: Added estimates of the star types and distance. The 3.5011-day orbit, first left open, is now called unlikely. Made clear that the search in ZTF and Gaia was limited to periods and times allowed by Roman. The check against VSX is still pending.
+- 2027-01-01: Checked VSX. The star is not listed there.

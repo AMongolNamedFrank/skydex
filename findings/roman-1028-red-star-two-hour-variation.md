@@ -54,13 +54,14 @@ data:
   release: Public commissioning data, 20 and 21 October 2026
   usage_rules: Public data via STScI MAST
 known_check:
-  date: '2026-12-31'
+  date: '2027-01-01'
   sources:
+  - AAVSO variable star index (VSX), 6 arcmin around the star, 1 January 2027
   - Gaia DR3 (18 arcsec around the star)
   - Euclid DR1 wide survey catalogue
   - All Skydex data tables
-  result: Not in Gaia DR3. Euclid DR1 lists it as a point source, without variability. Not in Skydex. The AAVSO
-    variable star index (VSX) and SIMBAD could not be reached and were not checked.
+  result: Not in Gaia DR3. Euclid DR1 lists it as a point source, without variability. Not in Skydex. Not in VSX,
+    where the nearest entry is another star 282 arcsec away. SIMBAD could not be reached and was not checked.
 reported_to: not yet
 viewer_data:
   plot:
@@ -103,7 +104,7 @@ The chart shows the 59 exposures folded on the period. The colors measured by Eu
 - **Spin or orbit:** a spotted star turning once in 2.007 hours and a close pair orbiting in 4.01 hours fit about equally well.
 - **One series only:** the variation has not been seen on another date.
 - **Red dwarf is inferred from the colors.** There is no spectrum.
-- **Novelty is open:** the main catalogue of variable stars could not be checked.
+- **Novelty:** the star is not in VSX, the main catalogue of variable stars. SIMBAD could not be checked, so an earlier report elsewhere is still possible.
 - **Method:** the search and this text were made with the help of an AI system.
 
 **What would settle it:** a second series on another night, or a spectrum. At i = 22 this needs a large telescope.
@@ -111,3 +112,4 @@ The chart shows the 59 exposures folded on the period. The colors measured by Eu
 ## Corrections
 
 - 2026-12-31: The claim gave the orbit of a close pair as 4.02 hours. Twice the measured period is 4.01 hours, as in the rest of the entry.
+- 2027-01-01: Checked VSX. The star is not listed there.
