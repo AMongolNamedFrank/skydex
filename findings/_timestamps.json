@@ -15592,6 +15592,10 @@
       "at": "2026-12-13T20:49:05Z",
       "sha": "b363d1b"
     },
+    "tic-396066970": {
+      "at": "2027-01-01T20:58:30Z",
+      "sha": "7eeee47"
+    },
     "tic-397138827-01": {
       "at": "2026-12-18T04:47:01Z",
       "sha": "9605abd"
@@ -16235,6 +16239,10 @@
     "two-deep-co-absorption-galaxies-hendrik": {
       "at": "2026-12-27T07:33:36Z",
       "sha": "75fea95"
+    },
+    "two-eclipsing-cvs-one-asynchronous-polar-candidate": {
+      "at": "2027-01-01T20:58:22Z",
+      "sha": "2bbd448"
     },
     "two-eclipsing-star-pairs-orion-corot": {
       "at": "2026-12-31T11:35:39Z",
@@ -32113,6 +32121,7 @@
     "6449": "/berdyayev-and-17-hidden-asteroid-pairs#followup-atlas-and-rock-densities-support-the-pairs",
     "6450": "/hipparcos-runaways-2011-gaia-dr4",
     "6451": "/kic-2436913-4d",
+    "6452": "/tic-396066970",
     "6453": "/decam-archive-32-tnos-landi",
     "6454": "/no-warm-region-of-stars-near-us",
     "6455": "/simbad-velocity-table-faults",
@@ -32192,6 +32201,7 @@
     "6536": "/roman-1007-bright-star-saturated-flux-recovery-measurement",
     "6537": "/roman-1007-detector-pixel-noise-measurement",
     "6538": "/gaia-dr4-4360749599221880320-dark-companion#followup-positions-before-and-after-gaia",
+    "6539": "/two-eclipsing-cvs-one-asynchronous-polar-candidate",
     "6540": "/j162109-394632-red-giant-at-1600-km-per-s-hendrik#followup-tdss-selection-and-calcium-line-checks"
   },
   "verifications": {
