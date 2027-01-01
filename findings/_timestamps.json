@@ -1096,6 +1096,10 @@
       "at": "2026-12-27T19:47:30Z",
       "sha": "cf36eb0"
     },
+    "cd-30-11223-orbital-decay-20yr-timing": {
+      "at": "2027-01-01T18:13:36Z",
+      "sha": "74d0d28"
+    },
     "cd-31-1974-t6-brown-dwarf-companion": {
       "at": "2027-01-01T07:15:46Z",
       "sha": "ad76da0"
@@ -31309,7 +31313,8 @@
     "6454": "/no-warm-region-of-stars-near-us",
     "6455": "/simbad-velocity-table-faults",
     "6456": "/wrong-star-rows-in-three-orbit-catalogues",
-    "6457": "/bd38-1670-orbit-turning"
+    "6457": "/bd38-1670-orbit-turning",
+    "6458": "/cd-30-11223-orbital-decay-20yr-timing"
   },
   "verifications": {
     "jws059": [
