@@ -4408,6 +4408,10 @@
       "at": "2026-12-29T04:54:58Z",
       "sha": "e1c0e47"
     },
+    "four-likely-l-dwarfs-crowded-milky-way": {
+      "at": "2027-01-01T21:59:59Z",
+      "sha": "961c617"
+    },
     "four-live-rubin-tnos-and-second-opp-locks-2026": {
       "at": "2026-12-20T12:02:12Z",
       "sha": "f9d794d"
@@ -32247,7 +32251,8 @@
     "6546": "/fg-gruis-white-dwarf",
     "6547": "/hd-39979-companion-mass-gaia-dr4#followup-pulse-timing-to-2025-settles-the-eccentricity",
     "6548": "/jwst-go8301-mdwarf-disks-c2h2-gas",
-    "6549": "/g61-30-longer-orbit"
+    "6549": "/g61-30-longer-orbit",
+    "6550": "/23-nearby-red-dwarf-systems-first-distances"
   },
   "verifications": {
     "jws059": [
