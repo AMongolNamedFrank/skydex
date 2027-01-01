@@ -16048,6 +16048,10 @@
       "at": "2027-01-01T06:14:26Z",
       "sha": "5eea984"
     },
+    "v493-gem-outbursts-harvard": {
+      "at": "2027-01-01T13:55:08Z",
+      "sha": "699aaeb"
+    },
     "v505-hydrae-beats-take-turns": {
       "at": "2026-12-24T17:18:08Z",
       "sha": "b6ac7d3"
@@ -30980,7 +30984,8 @@
     "6374": "/one-orbit-for-two-names-beyond-neptune",
     "6375": "/uranus-subaru-2008-2024",
     "6376": "/epic-246037733-10d",
-    "6377": "/lithium-rich-halo-stars#followup-lithium-confirmed-three-stars-with-hidden-partners"
+    "6377": "/lithium-rich-halo-stars#followup-lithium-confirmed-three-stars-with-hidden-partners",
+    "6378": "/v493-gem-outbursts-harvard"
   },
   "verifications": {
     "jws059": [
