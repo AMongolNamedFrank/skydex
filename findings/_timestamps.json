@@ -12308,6 +12308,10 @@
       "at": "2026-12-27T15:12:45Z",
       "sha": "f06aafa"
     },
+    "sdss-small-black-holes-in-desi": {
+      "at": "2027-01-01T00:11:10Z",
+      "sha": "faf9e5c"
+    },
     "sdss2-type-ii-candidates-that-are-quasars": {
       "at": "2026-12-24T19:11:01Z",
       "sha": "314ddfc"
@@ -14471,6 +14475,10 @@
     "tmo0003-tess-decam-tno-candidate": {
       "at": "2026-12-24T21:17:53Z",
       "sha": "90d1d61"
+    },
+    "tmts-blap-1-pulses-early": {
+      "at": "2027-01-01T00:11:28Z",
+      "sha": "f905c1b"
     },
     "tno-2015-gd59-wide-companion-hst-cfht": {
       "at": "2026-12-25T01:27:01Z",
@@ -29893,7 +29901,10 @@
     "6170": "/berdyayev-and-17-hidden-asteroid-pairs",
     "6171": "/berdyayev-and-17-hidden-asteroid-pairs",
     "6172": "/asteroid-trails-in-old-sky-surveys",
-    "6173": "/tic-77799457#followup-eclipses-do-not-keep-steady-time"
+    "6173": "/tic-77799457#followup-eclipses-do-not-keep-steady-time",
+    "6174": "/lost-icy-28",
+    "6175": "/tmts-blap-1-pulses-early",
+    "6176": "/sdss-small-black-holes-in-desi"
   },
   "verifications": {
     "jws059": [
