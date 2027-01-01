@@ -764,6 +764,10 @@
       "at": "2027-01-01T05:22:15Z",
       "sha": "a2b9307"
     },
+    "at-2025xvc-lmc-nova-spherex-dust-formation": {
+      "at": "2027-01-01T09:55:44Z",
+      "sha": "5039ce5"
+    },
     "at-2026acwm": {
       "at": "2026-12-28T20:48:54Z",
       "sha": "780c77d"
@@ -30427,7 +30431,8 @@
     "6300": "/nirps-nir-laser-line-search#followup-eight-of-13-peaks-are-particle-hits",
     "6301": "/radio-sources-of-1986-beside-sun-like-stars",
     "6302": "/hd-38283-b-not-seen-by-harps#followup-older-telescope-makes-yearly-waves-in-other-stars",
-    "6303": "/don-quixote-carbon-dioxide-at-4-au"
+    "6303": "/don-quixote-carbon-dioxide-at-4-au",
+    "6304": "/at-2025xvc-lmc-nova-spherex-dust-formation"
   },
   "verifications": {
     "jws059": [
