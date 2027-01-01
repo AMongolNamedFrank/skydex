@@ -18302,6 +18302,10 @@
       "at": "2026-12-29T04:54:52Z",
       "sha": "da5529f"
     },
+    "gaia-dr4-1820159654887120256-lamost-dr12-dark-companion/lamost-speed-gap-solved-single-normal-star-excluded": {
+      "at": "2027-01-01T13:00:37Z",
+      "sha": "2172467"
+    },
     "gaia-dr4-1826385849976147840/independent-orbit-and-light-test": {
       "at": "2026-12-15T05:37:00Z",
       "sha": "73856de"
@@ -30907,7 +30911,8 @@
     "6356": "/iras-r16489-3452-infrared-light-of-september-1983",
     "6357": "/seven-plate-cameras-wrong-times#followup-supercosmos-times-a-day-off",
     "6358": "/roman-j052048-692819-flare-candidate",
-    "6359": "/decam-archive-32-tnos-landi"
+    "6359": "/decam-archive-32-tnos-landi",
+    "6360": "/gaia-dr4-1820159654887120256-lamost-dr12-dark-companion#followup-lamost-speed-gap-solved-single-normal-star-excluded"
   },
   "verifications": {
     "jws059": [
