@@ -1496,6 +1496,10 @@
       "at": "2026-12-09T21:45:51Z",
       "sha": "fe54837"
     },
+    "decam-at2025anfd-supernova": {
+      "at": "2027-01-01T19:12:20Z",
+      "sha": "84c196f"
+    },
     "decam-cfht-f6-ak5379": {
       "at": "2026-12-17T03:43:22Z",
       "sha": "702fa1c"
@@ -3759,6 +3763,10 @@
     "euclid-dr1-eb0-turn03-2opp-and-20-tnos": {
       "at": "2026-12-11T23:45:11Z",
       "sha": "cb6cfc0"
+    },
+    "euclid-dr1-edfs-7-rubin-hosts": {
+      "at": "2027-01-01T19:12:45Z",
+      "sha": "0d82acd"
     },
     "euclid-dr1-einstein-rings-strong-lenses": {
       "at": "2026-12-24T04:58:05Z",
@@ -8600,6 +8608,10 @@
       "at": "2026-12-29T15:00:12Z",
       "sha": "2a4e418"
     },
+    "jwst-cosmos-5-highz-transients": {
+      "at": "2027-01-01T19:12:25Z",
+      "sha": "060a6fe"
+    },
     "jwst-cosmos-web-47-moving-object": {
       "at": "2026-12-11T10:20:53Z",
       "sha": "bcb9cb0"
@@ -12336,6 +12348,10 @@
       "at": "2026-12-12T20:31:24Z",
       "sha": "ce092c1"
     },
+    "roman-p1009-dec15-cdfs-rubin-followup": {
+      "at": "2027-01-01T19:12:15Z",
+      "sha": "bef3c79"
+    },
     "roman-p1023-j134729-493529": {
       "at": "2026-12-31T19:19:11Z",
       "sha": "df3395a"
@@ -12363,6 +12379,10 @@
     "roman-p1400-f213-obscured-agn-and-lrds": {
       "at": "2026-12-29T16:22:56Z",
       "sha": "e80a411"
+    },
+    "roman-p1400-hlwas-5band-supernovae": {
+      "at": "2027-01-01T19:12:30Z",
+      "sha": "1b4263d"
     },
     "roman-p1400-j021811-051710": {
       "at": "2026-12-30T09:47:48Z",
@@ -12523,6 +12543,10 @@
     "roman-pm-moving-group-search-limits": {
       "at": "2026-12-16T21:42:42Z",
       "sha": "237e549"
+    },
+    "roman-prism-type-ia-depth": {
+      "at": "2027-01-01T19:11:14Z",
+      "sha": "abd0de5"
     },
     "roman-prog1018-lmc-variables": {
       "at": "2026-12-23T07:29:14Z",
@@ -13396,6 +13420,14 @@
       "at": "2027-01-01T14:03:36Z",
       "sha": "c619fc1"
     },
+    "sn-2026anre-roman-prism-snia": {
+      "at": "2027-01-01T19:11:51Z",
+      "sha": "561db64"
+    },
+    "sn-2026aphl-roman-prism-snia": {
+      "at": "2027-01-01T19:11:57Z",
+      "sha": "036cf0d"
+    },
     "sn-2026fov-spherex-co-fundamental-detection": {
       "at": "2027-01-01T01:21:02Z",
       "sha": "c1acbf5"
@@ -13479,6 +13511,10 @@
     "spherex-dr1-allsky-102band-glrt-level2-audit": {
       "at": "2026-12-22T22:56:19Z",
       "sha": "03a1e82"
+    },
+    "spherex-dr1-at2025aney-ir-echo-limits": {
+      "at": "2027-01-01T19:12:10Z",
+      "sha": "76c9999"
     },
     "spherex-dr1-cepheus-ob3-variable-ice-protostars": {
       "at": "2026-12-13T00:55:24Z",
@@ -17279,6 +17315,10 @@
     "ztf-asteroid-times-start-of-exposure": {
       "at": "2026-12-31T14:21:39Z",
       "sha": "cec3bf3"
+    },
+    "ztf-at2026apnr-bulge-microlensing": {
+      "at": "2027-01-01T19:12:51Z",
+      "sha": "09566f1"
     },
     "ztf-auriga-eccentric-eclipsing-binary": {
       "at": "2026-12-12T21:37:21Z",
@@ -31395,7 +31435,17 @@
     "6474": "/sfjc-archival-tnos",
     "6477": "/eleven-listed-cepheids-ellipsoidal-binaries",
     "6479": "/gaia-dr4-single-lined-orbits-of-double-lined-stars",
-    "6482": "/skiff-name-position-disagreements"
+    "6480": "/sn-2026aphl-roman-prism-snia",
+    "6481": "/sn-2026anre-roman-prism-snia",
+    "6482": "/skiff-name-position-disagreements",
+    "6483": "/roman-prism-type-ia-depth",
+    "6484": "/roman-p1400-hlwas-5band-supernovae",
+    "6485": "/jwst-cosmos-5-highz-transients",
+    "6486": "/decam-at2025anfd-supernova",
+    "6487": "/ztf-at2026apnr-bulge-microlensing",
+    "6488": "/roman-p1009-dec15-cdfs-rubin-followup",
+    "6489": "/euclid-dr1-edfs-7-rubin-hosts",
+    "6490": "/spherex-dr1-at2025aney-ir-echo-limits"
   },
   "verifications": {
     "jws059": [
