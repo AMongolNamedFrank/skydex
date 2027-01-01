@@ -3600,6 +3600,10 @@
       "at": "2026-12-29T14:10:02Z",
       "sha": "4c8131f"
     },
+    "epic-246037733-10d": {
+      "at": "2027-01-01T13:47:57Z",
+      "sha": "5e09f07"
+    },
     "epic-246065013-6d": {
       "at": "2027-01-01T12:13:23Z",
       "sha": "cdba213"
@@ -30970,7 +30974,8 @@
     "6369": "/no-large-region-without-supernovae",
     "6370": "/hd-22946-c-d-masses",
     "6374": "/one-orbit-for-two-names-beyond-neptune",
-    "6375": "/uranus-subaru-2008-2024"
+    "6375": "/uranus-subaru-2008-2024",
+    "6376": "/epic-246037733-10d"
   },
   "verifications": {
     "jws059": [
