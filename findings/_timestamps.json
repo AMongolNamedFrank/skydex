@@ -7912,6 +7912,10 @@
       "at": "2026-12-16T21:07:35Z",
       "sha": "13a6b4f"
     },
+    "hipparcos-orbits-against-gaia-dr4": {
+      "at": "2027-01-01T17:21:13Z",
+      "sha": "7c2faf4"
+    },
     "hl-del-outbursts-harvard": {
       "at": "2027-01-01T03:35:46Z",
       "sha": "8ce29d0"
@@ -31230,7 +31234,8 @@
     "6434": "/v393-carinae-orbit-gaia-dr4",
     "6435": "/ned-d-distance-column-65-rows",
     "6436": "/omega-cen-outskirts-erass3-xray-null",
-    "6437": "/sb9-grades-against-gaia-dr4"
+    "6437": "/sb9-grades-against-gaia-dr4",
+    "6438": "/hipparcos-orbits-against-gaia-dr4"
   },
   "verifications": {
     "jws059": [
