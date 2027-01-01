@@ -1,0 +1,35 @@
+# version=2022
+# observatory
+! mpcCode 568
+# submitter
+! name F. Liao
+# observers
+! name F. Liao
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 3.6
+! detector CCD
+# comment
+! line Archival data: single CFHT MegaPrime exposures of 1984 s (gri filter) and 1000 s (r, i)
+! line of programme 21AC30 (field at RA 64.3, Dec +7.8), 2021 February 8 to 17; Elixir images
+! line (CADC). The magnitudes of the two gri exposures are on the Gaia G scale.
+! line Each row is one exposure. obsTime is the UTC mid-exposure time (MJD-OBS plus half of
+! line EXPTIME). Positions were registered on Gaia DR3 stars of the same CCD at the epoch of each
+! line exposure. Magnitudes use Pan-STARRS1 stars on the same CCD.
+! line remarks give the exposure number and CCD.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO1026|CCD|568|2021-02-08T07:47:38.4Z|64.217688|7.835285|0.07|0.05|Gaia3|24.32|0.08|G|Gaia3|1984|1.16||CFHT exp 2582133p CCD 14; gri 1984s; S/N 14.3
+DSO1026|CCD|568|2021-02-09T06:11:05.8Z|64.214845|7.840501|0.05|0.05|Gaia3|24.38|0.08|G|Gaia3|1984|1.14||CFHT exp 2582316p CCD 14; gri 1984s; S/N 13.8
+DSO1026|CCD|568|2021-02-11T05:51:29.3Z|64.210304|7.852006|0.05|0.05|Gaia3|24.38|0.09|r|PS1_DR1|1000|1.11||CFHT exp 2582840p CCD 14; r 1000s; S/N 12.9
+DSO1026|CCD|568|2021-02-11T06:08:53.6Z|64.210272|7.852072|0.05|0.05|Gaia3|24.47|0.09|r|PS1_DR1|1000|1.08||CFHT exp 2582841p CCD 14; r 1000s; S/N 12.1
+DSO1026|CCD|568|2021-02-11T06:27:51.2Z|64.210250|7.852152|0.08|0.08|Gaia3|24.32|0.18|i|PS1_DR1|1000|0.80||CFHT exp 2582842p CCD 14; i 1000s; S/N 6.3
+DSO1026|CCD|568|2021-02-11T06:45:15.5Z|64.210201|7.852249|0.07|0.07|Gaia3|24.10|0.17|i|PS1_DR1|1000|0.83||CFHT exp 2582843p CCD 14; i 1000s; S/N 6.7
+DSO1026|CCD|568|2021-02-12T06:12:50.7Z|64.208759|7.858045|0.05|0.05|Gaia3|24.42|0.07|r|PS1_DR1|1000|1.24||CFHT exp 2583070p CCD 14; r 1000s; S/N 17.5
+DSO1026|CCD|568|2021-02-12T06:30:14.9Z|64.208729|7.858118|0.05|0.05|Gaia3|24.48|0.07|r|PS1_DR1|1000|1.25||CFHT exp 2583071p CCD 14; r 1000s; S/N 17.8
+DSO1026|CCD|568|2021-02-12T06:49:10.9Z|64.208719|7.858196|0.05|0.05|Gaia3|24.55|0.14|i|PS1_DR1|1000|0.91||CFHT exp 2583072p CCD 14; i 1000s; S/N 8.2
+DSO1026|CCD|568|2021-02-12T07:06:35.3Z|64.208701|7.858271|0.05|0.05|Gaia3|24.20|0.09|i|PS1_DR1|1000|1.11||CFHT exp 2583073p CCD 14; i 1000s; S/N 12.9
+DSO1026|CCD|568|2021-02-13T06:54:40.1Z|64.207750|7.864310|0.06|0.06|Gaia3|24.41|0.12|r|PS1_DR1|1000|0.96||CFHT exp 2583299p CCD 14; r 1000s; S/N 9.2
+DSO1026|CCD|568|2021-02-13T07:12:05.5Z|64.207716|7.864368|0.07|0.07|Gaia3|24.50|0.14|r|PS1_DR1|1000|0.89||CFHT exp 2583300p CCD 14; r 1000s; S/N 7.9
+DSO1026|CCD|568|2021-02-17T05:40:40.8Z|64.209145|7.889289|0.05|0.05|Gaia3|24.39|0.09|r|PS1_DR1|1000|1.12||CFHT exp 2583665p CCD 14; r 1000s; S/N 13.1
