@@ -21602,6 +21602,10 @@
       "at": "2026-12-11T10:12:42Z",
       "sha": "328e337"
     },
+    "tic-250367029-tiny-star-not-warm-jupiter/fifth-dip-confirms-the-27-day-orbit": {
+      "at": "2027-01-01T05:46:43Z",
+      "sha": "f1e8381"
+    },
     "tic-253929998-eclipsing-binary/pair-orbits-the-b-star-about-ten-years": {
       "at": "2026-12-29T11:27:14Z",
       "sha": "923c671"
@@ -30231,7 +30235,9 @@
     "6258": "/gaia-dr4-1635929747144009600-dark-companion",
     "6259": "/euclid-t6-t3-companions-of-red-dwarfs",
     "6260": "/gct-archive-407-tnos",
-    "6261": "/sfjc-archival-tno-precoveries"
+    "6261": "/sfjc-archival-tno-precoveries",
+    "6262": "/euclid-t6-t3-companions-of-red-dwarfs",
+    "6263": "/tic-250367029-tiny-star-not-warm-jupiter#followup-fifth-dip-confirms-the-27-day-orbit"
   },
   "verifications": {
     "jws059": [
