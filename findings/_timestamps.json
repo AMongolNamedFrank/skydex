@@ -6836,6 +6836,10 @@
       "at": "2026-12-13T20:49:27Z",
       "sha": "8688798"
     },
+    "gaia-dr4-velocity-flag-false-alarms-faint-stars": {
+      "at": "2027-01-01T17:07:25Z",
+      "sha": "ba1fa1c"
+    },
     "gaia-dr4-voparquet-tperiastron-schema-audit": {
       "at": "2026-12-19T03:30:02Z",
       "sha": "4066809"
@@ -9308,6 +9312,10 @@
       "at": "2026-12-31T11:19:36Z",
       "sha": "f55f930"
     },
+    "m2-escapee-candidates-gaia-dr4-distances": {
+      "at": "2027-01-01T17:07:01Z",
+      "sha": "380c45d"
+    },
     "m31-hsc-31470216-pulsation": {
       "at": "2026-12-25T22:11:04Z",
       "sha": "77875be"
@@ -9343,6 +9351,10 @@
     "m33-wise-visit-retention": {
       "at": "2026-12-30T18:34:44Z",
       "sha": "89f6893"
+    },
+    "m37-eclipsing-triple-tilted-orbits": {
+      "at": "2027-01-01T17:07:47Z",
+      "sha": "838710a"
     },
     "m51-1936-harvard": {
       "at": "2026-12-28T22:25:37Z",
@@ -13899,6 +13911,10 @@
     "the-long-arc-rdc0001": {
       "at": "2026-12-24T21:32:09Z",
       "sha": "d8bbe81"
+    },
+    "theia-1040-eclipsing-triple-tilted-orbits": {
+      "at": "2027-01-01T17:07:36Z",
+      "sha": "cca8804"
     },
     "thirteen-archival-cfht-megacam-kbos-scl2241-full-mosaic": {
       "at": "2026-12-25T00:27:30Z",
@@ -31192,7 +31208,12 @@
     "6424": "/pulsar-black-hole-tables-nine-values",
     "6425": "/roman-j052048-692819-flare-candidate",
     "6426": "/roman-1400-j022834-214322-arc-lens-candidate",
-    "6427": "/gaia-dr4-four-southern-galah-skymapper-dark-companions#followup-pulsation-masses-and-light-of-the-companions"
+    "6427": "/gaia-dr4-four-southern-galah-skymapper-dark-companions#followup-pulsation-masses-and-light-of-the-companions",
+    "6428": "/m37-eclipsing-triple-tilted-orbits",
+    "6429": "/theia-1040-eclipsing-triple-tilted-orbits",
+    "6430": "/m2-escapee-candidates-gaia-dr4-distances",
+    "6431": "/gaia-dr4-velocity-flag-false-alarms-faint-stars",
+    "6432": "/omega-cen-hi-cloud-gass-null"
   },
   "verifications": {
     "jws059": [
