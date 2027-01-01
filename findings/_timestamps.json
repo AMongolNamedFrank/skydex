@@ -13048,6 +13048,10 @@
       "at": "2026-12-14T02:43:01Z",
       "sha": "ed6c1a7"
     },
+    "sips-j1840-4010-eclipsing-red-dwarfs": {
+      "at": "2027-01-01T15:29:39Z",
+      "sha": "d44dddb"
+    },
     "six-asteroid-pairs-beyond-2-5-au": {
       "at": "2026-12-29T17:01:07Z",
       "sha": "300ff61"
@@ -20386,6 +20390,10 @@
       "at": "2027-01-01T12:43:38Z",
       "sha": "6890869"
     },
+    "iras-r16489-3452-infrared-light-of-september-1983/three-of-four-known-novae-look-as-red": {
+      "at": "2027-01-01T15:29:06Z",
+      "sha": "1beb06d"
+    },
     "izanamisia-probable-isolated-black-hole-gaia-dr4/neighbour-test-galactic-mass-imaging": {
       "at": "2026-12-24T03:58:41Z",
       "sha": "5776d50"
@@ -24140,6 +24148,9 @@
     ],
     "iras-r16489-3452-infrared-light-of-september-1983/star-like-light-on-4-august-1983": [
       "findings/followups/iras-r16489-3452-infrared-light-of-september-1983/assets/star-like-light-on-4-august-1983/figure.webp"
+    ],
+    "iras-r16489-3452-infrared-light-of-september-1983/three-of-four-known-novae-look-as-red": [
+      "findings/followups/iras-r16489-3452-infrared-light-of-september-1983/assets/three-of-four-known-novae-look-as-red/figure.webp"
     ],
     "izanamisia-probable-isolated-black-hole-gaia-dr4/neighbour-test-galactic-mass-imaging": [
       "findings/followups/izanamisia-probable-isolated-black-hole-gaia-dr4/assets/neighbour-test-galactic-mass-imaging/figure.webp"
@@ -31075,7 +31086,9 @@
     "6394": "/shcg009-subaru-decam-detached-tno",
     "6395": "/spherex-dr1-qr3-comet-volatiles-outbursts#followup-twelve-comets-measured-again",
     "6396": "/shcg009-subaru-decam-detached-tno",
-    "6397": "/gct-archive-407-tnos"
+    "6397": "/gct-archive-407-tnos",
+    "6398": "/iras-r16489-3452-infrared-light-of-september-1983",
+    "6399": "/sips-j1840-4010-eclipsing-red-dwarfs"
   },
   "verifications": {
     "jws059": [
