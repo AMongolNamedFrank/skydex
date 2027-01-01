@@ -12732,6 +12732,10 @@
       "at": "2027-01-01T01:21:02Z",
       "sha": "c1acbf5"
     },
+    "sn-2026sqf-jwst-dd12789-iron-group-core": {
+      "at": "2027-01-01T03:23:35Z",
+      "sha": "2c5d60d"
+    },
     "sn-ia-time-dilation-z-gt-1p2": {
       "at": "2026-12-12T00:04:48Z",
       "sha": "734f053"
@@ -21830,6 +21834,10 @@
       "at": "2027-01-01T01:13:17Z",
       "sha": "7bc430c"
     },
+    "toi-3185-toi-2526-two-giants-weighed/new-gaia-distance-makes-toi-3185-bigger": {
+      "at": "2027-01-01T03:24:44Z",
+      "sha": "fe222cd"
+    },
     "toi-4336-a-b-jwst/toi-4336-a-b-background-check": {
       "at": "2026-12-11T15:57:12Z",
       "sha": "c485cc6"
@@ -30054,7 +30062,9 @@
     "6224": "/toi-1943-hot-neptune-mass#followup-own-dips-and-speeds-confirm-the-planet",
     "6225": "/roman-1028-red-star-two-hour-variation",
     "6226": "/pa30-sn1181-jwst-miri-velocity-resolved-ionization",
-    "6227": "/roman-j052048-692819-flare-candidate"
+    "6227": "/roman-j052048-692819-flare-candidate",
+    "6229": "/sn-2026sqf-jwst-dd12789-iron-group-core",
+    "6230": "/toi-3185-toi-2526-two-giants-weighed#followup-new-gaia-distance-makes-toi-3185-bigger"
   },
   "verifications": {
     "jws059": [
