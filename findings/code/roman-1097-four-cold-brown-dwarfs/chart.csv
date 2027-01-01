@@ -1,0 +1,35 @@
+name,group,f158_minus_f184,f106_minus_f158
+M0,known red dwarfs (M),-0.058,0.267
+M1,known red dwarfs (M),-0.122,0.214
+M2,known red dwarfs (M),-0.071,0.302
+M3,known red dwarfs (M),-0.075,0.230
+M4,known red dwarfs (M),-0.078,0.317
+M5,known red dwarfs (M),-0.093,0.298
+M6,known red dwarfs (M),-0.083,0.330
+M7,known red dwarfs (M),-0.098,0.306
+M8,known red dwarfs (M),-0.037,0.470
+M9,known red dwarfs (M),0.077,0.620
+L0,known brown dwarfs (L),-0.001,0.702
+L1,known brown dwarfs (L),-0.005,0.726
+L2,known brown dwarfs (L),0.048,0.947
+L3,known brown dwarfs (L),0.053,0.977
+L4,known brown dwarfs (L),0.077,0.960
+L5,known brown dwarfs (L),0.022,1.068
+L6,known brown dwarfs (L),0.072,1.125
+L7,known brown dwarfs (L),0.153,1.218
+L8,known brown dwarfs (L),0.124,1.179
+L9,known brown dwarfs (L),-0.152,1.096
+T0,known cold brown dwarfs (T),-0.093,0.880
+T1,known cold brown dwarfs (T),-0.199,0.780
+T2,known cold brown dwarfs (T),-0.215,0.818
+T3,known cold brown dwarfs (T),-0.36,0.562
+T4,known cold brown dwarfs (T),-0.359,0.506
+T5,known cold brown dwarfs (T),-0.614,0.112
+T6,known cold brown dwarfs (T),-0.647,0.110
+T7,known cold brown dwarfs (T),-0.854,0.039
+T8,known cold brown dwarfs (T),-1.067,0.238
+T9,known cold brown dwarfs (T),-1.242,0.077
+Roman J090500.71-700619.4,the four candidates,-0.847,-0.103
+Roman J090301.43-701117.4,the four candidates,-0.395,0.463
+Roman J090557.51-701839.9,the four candidates,-0.461,0.214
+Roman J090639.97-700803.1,the four candidates,-1.275,-0.101
