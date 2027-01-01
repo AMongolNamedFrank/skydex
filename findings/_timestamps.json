@@ -9928,6 +9928,10 @@
       "at": "2026-12-31T12:57:20Z",
       "sha": "56533f6"
     },
+    "no-warm-region-of-stars-near-us": {
+      "at": "2027-01-01T17:56:46Z",
+      "sha": "4c3ee32"
+    },
     "nonwd-extragalactic-hvs-6d-null-limits": {
       "at": "2026-12-20T21:31:30Z",
       "sha": "9f60f3f"
@@ -31288,7 +31292,9 @@
     "6448": "/145480-2005-tb190-moon-candidate",
     "6449": "/berdyayev-and-17-hidden-asteroid-pairs#followup-atlas-and-rock-densities-support-the-pairs",
     "6450": "/hipparcos-runaways-2011-gaia-dr4",
-    "6451": "/kic-2436913-4d"
+    "6451": "/kic-2436913-4d",
+    "6453": "/decam-archive-32-tnos-landi",
+    "6454": "/no-warm-region-of-stars-near-us"
   },
   "verifications": {
     "jws059": [
