@@ -21526,6 +21526,10 @@
       "at": "2026-12-30T01:10:44Z",
       "sha": "7db8796"
     },
+    "tic-162494262-23d/own-light-curves-show-the-same-dips": {
+      "at": "2027-01-01T06:19:33Z",
+      "sha": "5c06c06"
+    },
     "tic-167692429-eclipses-ending/unequal-radii-grazing-return": {
       "at": "2026-12-26T20:57:09Z",
       "sha": "ddb09f5"
@@ -30260,7 +30264,8 @@
     "6264": "/zoe-pf",
     "6265": "/decam-archive-32-tnos-landi#followup-sllt-g35-independent-recovery",
     "6266": "/v4334-sgr-sakurai-jwst-go6866-hcn-neiii",
-    "6267": "/two-giants-hidden-by-spinning-discs"
+    "6267": "/two-giants-hidden-by-spinning-discs",
+    "6268": "/tic-162494262-23d#followup-own-light-curves-show-the-same-dips"
   },
   "verifications": {
     "jws059": [
