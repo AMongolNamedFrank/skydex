@@ -21342,6 +21342,10 @@
       "at": "2027-01-01T21:29:46Z",
       "sha": "2a6c792"
     },
+    "j162109-394632-red-giant-at-1600-km-per-s-hendrik/giant-census-gaia-dr4-and-virac2": {
+      "at": "2027-01-01T22:25:07Z",
+      "sha": "15d858c"
+    },
     "j162109-394632-red-giant-at-1600-km-per-s-hendrik/giant-in-spherex-not-from-galactic-centre-or-lmc": {
       "at": "2027-01-01T21:00:26Z",
       "sha": "6746b50"
@@ -32267,7 +32271,8 @@
     "6550": "/23-nearby-red-dwarf-systems-first-distances",
     "6551": "/gaia-dr4-2191868389796910336-dark-companion#followup-july-2014-and-the-stars-type",
     "6552": "/hd-131356-orbit-tilt-and-companion-mass#followup-companion-seen-where-the-orbit-puts-it",
-    "6553": "/himalia-nh-psf-diameter"
+    "6553": "/himalia-nh-psf-diameter",
+    "6554": "/j162109-394632-red-giant-at-1600-km-per-s-hendrik#followup-giant-census-gaia-dr4-and-virac2"
   },
   "verifications": {
     "jws059": [
