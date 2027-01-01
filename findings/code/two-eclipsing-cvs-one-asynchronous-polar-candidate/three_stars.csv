@@ -1,0 +1,4 @@
+name,gaia_dr3,ra_deg,dec_deg,g_brightest,g_faintest,vsx_type,period_h,period_error_h,mid_eclipse_bjd_tdb,mid_eclipse_error_min,eclipse_min,what_i_find
+J154752,6233256349870945664,236.97001,-28.17132,17.9,21.0,CV,1.725744,0.000001,2460786.2195,0.5,8 to 9,eclipses
+J161313,5807187661316522240,243.30544,-71.02158,16.6,20.7,CV,3.061762,0.000001,2461086.3942,0.2,15.5,eclipses
+J070341,5566267067176503168,105.92193,-37.00382,17.8,20.9,S,,,,,,"four periods, see j070341_lines.csv"
