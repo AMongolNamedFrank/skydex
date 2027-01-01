@@ -15408,6 +15408,10 @@
       "at": "2026-12-28T06:09:26Z",
       "sha": "b225555"
     },
+    "twelve-white-dwarfs-with-very-cool-companions": {
+      "at": "2027-01-01T14:17:27Z",
+      "sha": "20dde64"
+    },
     "twin-red-dwarfs-future-flyby": {
       "at": "2026-12-27T06:50:55Z",
       "sha": "2a91afb"
@@ -31008,7 +31012,8 @@
     "6382": "/hd-221402-17d",
     "6383": "/hd-27562-inner-pair",
     "6384": "/hd-200531-three-spectra",
-    "6385": "/roman-j052048-692819-flare-candidate"
+    "6385": "/roman-j052048-692819-flare-candidate",
+    "6386": "/twelve-white-dwarfs-with-very-cool-companions"
   },
   "verifications": {
     "jws059": [
