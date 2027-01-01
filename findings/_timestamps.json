@@ -5680,6 +5680,10 @@
       "at": "2026-12-19T15:31:55Z",
       "sha": "ad762d2"
     },
+    "gaia-dr4-four-low-latitude-groups": {
+      "at": "2027-01-01T05:16:19Z",
+      "sha": "1fb220c"
+    },
     "gaia-dr4-four-uncataloged-extreme-outbursts": {
       "at": "2026-12-28T08:10:56Z",
       "sha": "ca6dcaa"
@@ -30149,7 +30153,8 @@
     "6250": "/swift-j1922-443-hz-pulsar#followup-photon-audit",
     "6251": "/igr-j17361-201-hz-pulsar#followup-own-code-finds-the-same-pulsar",
     "6252": "/ax-j1754-177-hz-pulsar#followup-own-code-finds-the-same-pulsar",
-    "6254": "/euclid-dr1-12-ultracool-companions"
+    "6254": "/euclid-dr1-12-ultracool-companions",
+    "6255": "/gaia-dr4-four-low-latitude-groups"
   },
   "verifications": {
     "jws059": [
