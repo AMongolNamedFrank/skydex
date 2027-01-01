@@ -1,0 +1,4 @@
+roman_file_set,exposure_start_utc,detector,arc_flux_in_mask_sigma_units,scatter_of_same_mask_on_blank_sky,signal_to_noise,blank_positions_used
+r0140001142024001002_0001_wfi16_f158,2026-12-17T05:45:05,wfi16,830.3,68.6,12.1,726
+r0140001142024001002_0002_wfi16_f158,2026-12-17T05:47:37,wfi16,766.5,71.5,10.72,717
+r0140001142024001002_0003_wfi14_f158,2026-12-17T05:50:12,wfi14,662.6,104.5,6.34,712

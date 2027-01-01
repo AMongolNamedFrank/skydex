@@ -1,0 +1,73 @@
+{
+ "galaxy_ra_deg": 37.14248,
+ "galaxy_dec_deg": -21.72272,
+ "arc_radius_min_arcsec": 1.52,
+ "arc_radius_mean_arcsec": 2.14,
+ "arc_radius_max_arcsec": 2.62,
+ "arc_position_angle_deg_east_of_north": [
+  -68.4,
+  -15.6,
+  21.5
+ ],
+ "arc_length_arcsec": 3.36,
+ "arc_pixels": 556,
+ "stack_signal_to_noise": 11.5,
+ "per_exposure_signal_to_noise": [
+  12.1,
+  10.7,
+  6.3
+ ],
+ "brightest_knot_offset_east_north_arcsec": [
+  0.5,
+  2.09
+ ],
+ "arc_to_galaxy_flux_ratio_f158": 0.0568,
+ "galaxy_f158_kron_abmag": 20.19,
+ "lens_z_phot": 0.763,
+ "lens_z_phot_68": [
+  0.73,
+  0.804
+ ],
+ "g_minus_z_galaxy": 3.74,
+ "g_minus_z_arc": 0.53,
+ "pixel_scale_arcsec": 0.055,
+ "curvature_radius_arcsec": 4.48,
+ "curvature_radius_range_arcsec": [
+  3.6,
+  5.95
+ ],
+ "curvature_per_exposure_radius_arcsec": [
+  3.85,
+  3.96,
+  10.91
+ ],
+ "ridge_distance_on_axis_arcsec": 2.0,
+ "curvature_centre_offset_along_arc_arcsec": -0.23,
+ "galaxy_offset_along_arc_arcsec": -0.22,
+ "einstein_radius_from_curvature_arcsec": 0.89,
+ "einstein_radius_from_curvature_range_arcsec": [
+  0.67,
+  1.11
+ ],
+ "arc_width_fwhm_arcsec": 0.3,
+ "star_fwhm_arcsec": 0.18,
+ "ground_g_matched_filter_snr": 18.9,
+ "ground_blue_light_position_angle_deg": 69,
+ "roman_arc_position_angle_deg": 69.0,
+ "ground_blue_centroid_west_north_arcsec": [
+  0.5,
+  1.83
+ ],
+ "roman_arc_centroid_west_north_arcsec": [
+  0.46,
+  1.84
+ ],
+ "colour_matched_n": 726,
+ "counter_image_excluded_for_einstein_radius_above_arcsec": 1.4,
+ "faint_patch_south_fraction_of_prediction": 0.24,
+ "colour_matched_n_z_0p70_0p85": 12,
+ "colour_matched_n_z_below_0p6": 419,
+ "colour_matched_n_z_above_2": 258,
+ "neighbours_within_60_arcsec": 2,
+ "neighbours_within_60_arcsec_random_mean": 3.98
+}

@@ -1,0 +1,6 @@
+radius_arcsec,neighbours_at_target,mean_at_random_places,fraction_of_random_places_with_as_many
+30,1,0.98,0.579
+60,2,3.98,0.851
+90,8,9.01,0.597
+120,15,16.12,0.543
+180,31,36.07,0.634
