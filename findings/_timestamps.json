@@ -19818,6 +19818,10 @@
       "at": "2026-12-29T12:06:22Z",
       "sha": "2073887"
     },
+    "gonggong-system-mass/own-hubble-measurement-confirms-the-higher-mass": {
+      "at": "2027-01-01T11:23:26Z",
+      "sha": "9c1711d"
+    },
     "grb-230309a-tess-optical/grb-230309a-flare-templates": {
       "at": "2026-12-28T01:47:46Z",
       "sha": "e7d2430"
@@ -30804,7 +30808,8 @@
     "6330": "/dso0189-tno-39-59-au-2019",
     "6331": "/dso0020-tno-35-53-au-2014",
     "6332": "/quiet-cepheid-beat-tripled-2015-2019",
-    "6333": "/gaia-dr4-cleaning-drops-microlensing-peaks"
+    "6333": "/gaia-dr4-cleaning-drops-microlensing-peaks",
+    "6334": "/gonggong-system-mass#followup-own-hubble-measurement-confirms-the-higher-mass"
   },
   "verifications": {
     "jws059": [
