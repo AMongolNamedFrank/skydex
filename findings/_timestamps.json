@@ -10272,6 +10272,10 @@
       "at": "2026-12-20T10:19:35Z",
       "sha": "641c352"
     },
+    "radio-sources-of-1986-beside-sun-like-stars": {
+      "at": "2027-01-01T09:38:34Z",
+      "sha": "cd00dcb"
+    },
     "rare-earth-stars-century-rotation-harvard-plates": {
       "at": "2026-12-25T09:29:25Z",
       "sha": "d19ab9a"
@@ -30416,7 +30420,8 @@
     "6297": "/hd-108236-b-c-same-mass#followup-own-speeds-confirm-the-equal-masses",
     "6298": "/star-vanishing-every-six-months-since-2020-hendrik#followup-clock-of-182-days-2026",
     "6299": "/sfjc-archival-tno-precoveries",
-    "6300": "/nirps-nir-laser-line-search#followup-eight-of-13-peaks-are-particle-hits"
+    "6300": "/nirps-nir-laser-line-search#followup-eight-of-13-peaks-are-particle-hits",
+    "6301": "/radio-sources-of-1986-beside-sun-like-stars"
   },
   "verifications": {
     "jws059": [
