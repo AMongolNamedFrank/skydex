@@ -30230,7 +30230,8 @@
     "6257": "/at-2025aarm-spherex-jwst-silicate-dust-rise",
     "6258": "/gaia-dr4-1635929747144009600-dark-companion",
     "6259": "/euclid-t6-t3-companions-of-red-dwarfs",
-    "6260": "/gct-archive-407-tnos"
+    "6260": "/gct-archive-407-tnos",
+    "6261": "/sfjc-archival-tno-precoveries"
   },
   "verifications": {
     "jws059": [
