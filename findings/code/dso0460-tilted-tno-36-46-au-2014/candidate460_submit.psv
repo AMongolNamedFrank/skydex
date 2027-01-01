@@ -1,0 +1,24 @@
+# version=2022
+# observatory
+! mpcCode W84
+# submitter
+! name F. Liao
+# observers
+! name F. Liao
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Archival data: single DECam exposures of programme 2014A-0327 (PI Rest; field kp2412; VR, 100 s),
+! line NOIRLab Community Pipeline calibrated images (public; fetched from the NOIRLab Astro Data Lab).
+! line Each row is one exposure. obsTime is the UTC mid-exposure time (shutter-open time plus half
+! line the exposure time). Positions were registered on Gaia DR3 stars of the same CCD at the epoch
+! line of each exposure. No magnitudes are given in the rows; magnitudes are in the review file.
+! line remarks give the exposure number and CCD.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|exp|logSNR|notes|remarks
+DSO0460|CCD|W84|2014-06-27T02:26:43.4Z|261.511854|-36.420485|0.07|0.07|Gaia3|100|1.16||DECam exp 331118 CCD S6; VR 100s; S/N 14.4
+DSO0460|CCD|W84|2014-06-27T06:44:04.4Z|261.507243|-36.420242|0.11|0.11|Gaia3|100|0.89||DECam exp 331272 CCD S6; VR 100s; S/N 7.8
+DSO0460|CCD|W84|2014-06-29T02:47:03.3Z|261.460998|-36.417720|0.06|0.06|Gaia3|100|1.00||DECam exp 332030 CCD S6; VR 100s; S/N 10.0
