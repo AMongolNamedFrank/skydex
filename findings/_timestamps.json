@@ -7548,6 +7548,10 @@
       "at": "2026-12-27T06:21:26Z",
       "sha": "d3f183d"
     },
+    "hd-22946-c-d-masses": {
+      "at": "2027-01-01T13:26:36Z",
+      "sha": "aea4180"
+    },
     "hd-23484-tess-s105-monotransit": {
       "at": "2026-12-29T02:57:10Z",
       "sha": "aab51e0"
@@ -9831,6 +9835,10 @@
     "no-coming-star-merger-in-376395-pairs": {
       "at": "2026-12-27T21:33:01Z",
       "sha": "2b5188a"
+    },
+    "no-large-region-without-supernovae": {
+      "at": "2027-01-01T13:25:55Z",
+      "sha": "6d5595e"
     },
     "no-missed-type-ia-supernova-milky-way": {
       "at": "2026-12-29T05:29:17Z",
@@ -30951,7 +30959,9 @@
     "6365": "/decam-archive-32-tnos-landi",
     "6366": "/hd-221402-17d",
     "6367": "/roman-1400-south-three-lens-candidates",
-    "6368": "/toi-1036-b-mass"
+    "6368": "/toi-1036-b-mass",
+    "6369": "/no-large-region-without-supernovae",
+    "6370": "/hd-22946-c-d-masses"
   },
   "verifications": {
     "jws059": [
