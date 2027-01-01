@@ -1,0 +1,4 @@
+object,ra_deg,dec_deg,epoch_year,f158_ab,z_ab,y_ab,j_vega,w2_vega,motion_east_arcsec_yr,motion_north_arcsec_yr,status
+J021454.30-210824.7,33.726237,-21.140183,2026.99,21.34,,,,16.8,0.222,-0.092,new candidate
+J021548.71-170002.9,33.952969,-17.000796,2026.99,21.14,23.0,22.0,19.10,,0.274,-0.020,new candidate
+J022631.47-203446.9,36.631144,-20.579687,2026.96,21.14,23.5,22.2,,16.17,-0.378,-0.553,already in SIMBAD as WISE J022631.96-203437.3
