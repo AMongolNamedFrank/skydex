@@ -12712,6 +12712,10 @@
       "at": "2026-12-17T03:59:43Z",
       "sha": "4a20880"
     },
+    "sn-2026fov-spherex-co-fundamental-detection": {
+      "at": "2027-01-01T01:21:02Z",
+      "sha": "c1acbf5"
+    },
     "sn-ia-time-dilation-z-gt-1p2": {
       "at": "2026-12-12T00:04:48Z",
       "sha": "734f053"
@@ -29996,7 +30000,8 @@
     "6192": "/gaia-dr4-outer-belt-basalt-candidates",
     "6193": "/kic-8583770-pulsations-from-fainter-star",
     "6208": "/toi-2673-dense-planet-second-signal#followup-second-signal-stays-in-step-for-470-days",
-    "6209": "/lawd-37-two-passes-2029"
+    "6209": "/lawd-37-two-passes-2029",
+    "6210": "/sn-2026fov-spherex-co-fundamental-detection"
   },
   "verifications": {
     "jws059": [
