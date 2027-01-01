@@ -1,0 +1,31 @@
+# version=2022
+# observatory
+! mpcCode W84
+# submitter
+! name F. Liao
+# observers
+! name F. Liao
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Archival data: single DECam exposures of programs 2017B-0907 and 2017B-0253 (r, 180 s;
+! line g, 240 s), 2017 August 27 to 31 UT, NOIRLab Community Pipeline calibrated images
+! line (public; fetched through the Legacy Surveys DR11 sky viewer).
+! line Each row is one exposure. obsTime is the UTC mid-exposure time (shutter-open time from
+! line the image table plus half the exposure time).
+! line Positions were re-registered on Gaia DR3 stars at the epoch of each exposure. No
+! line magnitudes are given (the fields lie south of Pan-STARRS1). remarks give the exposure
+! line number and CCD.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|exp|logSNR|notes|remarks
+DSO0443|CCD|W84|2017-08-27T01:43:31.8Z|309.924166|-40.234336|0.10|0.10|Gaia3|180|0.86||DECam exp 672290 CCD N9; r 180s; S/N 7.2
+DSO0443|CCD|W84|2017-08-27T02:46:01.8Z|309.923110|-40.234319|0.11|0.11|Gaia3|240|0.79||DECam exp 672306 CCD N9; g 240s; S/N 6.1
+DSO0443|CCD|W84|2017-08-27T04:00:30.1Z|309.922062|-40.234336|0.07|0.07|Gaia3|180|0.93||DECam exp 672324 CCD N9; r 180s; S/N 8.6
+DSO0443|CCD|W84|2017-08-27T05:04:19.1Z|309.921073|-40.234351|0.11|0.11|Gaia3|180|0.83||DECam exp 672344 CCD N9; r 180s; S/N 6.8
+DSO0443|CCD|W84|2017-08-28T00:26:36.9Z|309.903662|-40.234314|0.10|0.10|Gaia3|180|0.84||DECam exp 672619 CCD N9; r 180s; S/N 6.9
+DSO0443|CCD|W84|2017-08-28T01:25:02.5Z|309.902808|-40.234300|0.14|0.14|Gaia3|180|0.70||DECam exp 672635 CCD N9; r 180s; S/N 5.0
+DSO0443|CCD|W84|2017-08-29T03:41:57.9Z|309.879276|-40.234147|0.12|0.12|Gaia3|180|0.82||DECam exp 673038 CCD N9; r 180s; S/N 6.7
+DSO0443|CCD|W84|2017-08-29T04:39:05.3Z|309.878447|-40.234114|0.11|0.11|Gaia3|180|0.89||DECam exp 673054 CCD N9; r 180s; S/N 7.8
