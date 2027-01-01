@@ -1,7 +1,6 @@
 ---
 id: berdyayev-and-17-hidden-asteroid-pairs
 name: "Berdyayev and 17 more asteroids that look like hidden pairs"
-batch_count: 18
 short_description: "Asteroids listed as single slow spinners seem to be two bodies taking turns to block each other's light"
 claim: "Eighteen main-belt asteroids listed as single rotators with periods of 14 to 55 hours are candidate binaries: their TESS light curves show two short dips per orbit, too short for one turning rock. For seven, including (4184) Berdyayev, the dips return in a later TESS season and ZTF alone finds the same orbit. About 3.2% (95% range 1.9 to 5.1%) of asteroids that look slow in TESS are pairs."
 claim_type: new candidates
