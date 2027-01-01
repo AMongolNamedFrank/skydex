@@ -5928,6 +5928,10 @@
       "at": "2026-12-19T13:26:35Z",
       "sha": "eae6f0d"
     },
+    "gaia-dr4-dip-candidate-catalogue": {
+      "at": "2027-01-01T14:53:29Z",
+      "sha": "bb751fd"
+    },
     "gaia-dr4-discarded-real-orbit-and-new-dark-companion": {
       "at": "2026-12-11T20:40:23Z",
       "sha": "4f8f4ff"
@@ -22246,6 +22250,10 @@
       "at": "2026-12-26T07:12:02Z",
       "sha": "dfb1a16"
     },
+    "tic-270778428/gaia-dr4-catalogue-star-4071": {
+      "at": "2027-01-01T14:53:29Z",
+      "sha": "bb751fd"
+    },
     "tic-270778428/two-near-equal-stars-weighed-with-faint-gaia-spectra": {
       "at": "2026-12-31T15:16:24Z",
       "sha": "a8ad58c"
@@ -22357,6 +22365,10 @@
     "tic-362104293-triple/fitted-to-2022-the-model-predicts-all-later-eclipses": {
       "at": "2026-12-30T19:32:22Z",
       "sha": "b123420"
+    },
+    "tic-362841715/gaia-dr4-catalogue-star-2412": {
+      "at": "2027-01-01T14:53:29Z",
+      "sha": "bb751fd"
     },
     "tic-362841715/two-moving-stars-in-gaia-spectra-and-a-real-long-orbit": {
       "at": "2026-12-31T18:41:05Z",
@@ -22470,6 +22482,10 @@
       "at": "2026-12-22T22:06:25Z",
       "sha": "290d20a"
     },
+    "tic-461757698/gaia-dr4-catalogue-star-4830": {
+      "at": "2027-01-01T14:53:29Z",
+      "sha": "bb751fd"
+    },
     "tic-461757698/hidden-long-eclipses-show-lighter-twin-stars": {
       "at": "2027-01-01T00:19:42Z",
       "sha": "08e7f2a"
@@ -22485,6 +22501,10 @@
     "tic-467407928/a-second-eclipse-shows-the-orbit-is-32-days": {
       "at": "2026-12-31T14:50:42Z",
       "sha": "f3ef977"
+    },
+    "tic-467407928/gaia-dr4-catalogue-star-4444": {
+      "at": "2027-01-01T14:53:29Z",
+      "sha": "bb751fd"
     },
     "tic-468697251-9d/three-light-curves-show-the-dips-on-this-star": {
       "at": "2026-12-31T22:22:39Z",
@@ -31037,7 +31057,8 @@
     "6388": "/tic-364393119-30d",
     "6389": "/tic-235271735-two-transits",
     "6390": "/gaia-dr4-13-ultracool-companions-missing-from-lists",
-    "6391": "/kondojiro-carbon-dioxide-june-2025"
+    "6391": "/kondojiro-carbon-dioxide-june-2025",
+    "6392": "/gaia-dr4-dip-candidate-catalogue"
   },
   "verifications": {
     "jws059": [
