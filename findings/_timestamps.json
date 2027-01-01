@@ -21298,6 +21298,10 @@
       "at": "2026-12-31T16:46:33Z",
       "sha": "d9443e5"
     },
+    "j162109-394632-red-giant-at-1600-km-per-s-hendrik/tdss-selection-and-calcium-line-checks": {
+      "at": "2027-01-01T20:56:16Z",
+      "sha": "a10bdb9"
+    },
     "j1812-1926-decade-opaque-occultation/mid-infrared-fade-and-2011-dip": {
       "at": "2026-12-24T09:48:51Z",
       "sha": "249606d"
@@ -32187,7 +32191,8 @@
     "6535": "/jwv002",
     "6536": "/roman-1007-bright-star-saturated-flux-recovery-measurement",
     "6537": "/roman-1007-detector-pixel-noise-measurement",
-    "6538": "/gaia-dr4-4360749599221880320-dark-companion#followup-positions-before-and-after-gaia"
+    "6538": "/gaia-dr4-4360749599221880320-dark-companion#followup-positions-before-and-after-gaia",
+    "6540": "/j162109-394632-red-giant-at-1600-km-per-s-hendrik#followup-tdss-selection-and-calcium-line-checks"
   },
   "verifications": {
     "jws059": [
