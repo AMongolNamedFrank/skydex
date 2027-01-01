@@ -17710,6 +17710,10 @@
       "at": "2027-01-01T11:07:20Z",
       "sha": "1598211"
     },
+    "achlys-hubble-prism/orbit-sum-2007": {
+      "at": "2027-01-01T20:03:10Z",
+      "sha": "27888a1"
+    },
     "alfalfa-lsdr10-hi-udgs-and-dark-halos/agc-219134-stream": {
       "at": "2026-12-25T05:33:41Z",
       "sha": "04f422e"
@@ -23665,6 +23669,10 @@
     ],
     "abell370-giant-arc-variable-sources-jwst/go7345-o102-blind-prospective-confirmation": [
       "findings/followups/abell370-giant-arc-variable-sources-jwst/assets/go7345-o102-blind-prospective-confirmation/fig_o102_blind_prospective_confirmation.webp"
+    ],
+    "achlys-hubble-prism/orbit-sum-2007": [
+      "findings/followups/achlys-hubble-prism/assets/orbit-sum-2007/cutout.webp",
+      "findings/followups/achlys-hubble-prism/assets/orbit-sum-2007/figure.webp"
     ],
     "alfalfa-lsdr10-hi-udgs-and-dark-halos/agc-219134-stream": [
       "findings/followups/alfalfa-lsdr10-hi-udgs-and-dark-halos/assets/agc-219134-stream/field.webp",
@@ -31553,6 +31561,7 @@
     "6513": "/rubin-lsstcam-tier-s-bright-supernovae",
     "6514": "/eight-eclipsing-variables-from-missing-detections",
     "6515": "/tic-424993817-heartbeat#followup-third-star-seen-by-its-pull-and-its-light",
+    "6516": "/achlys-hubble-prism#followup-orbit-sum-2007",
     "6517": "/uranus-subaru-2008-2024"
   },
   "verifications": {
