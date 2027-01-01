@@ -13296,6 +13296,10 @@
       "at": "2026-12-31T10:23:34Z",
       "sha": "11fcc5d"
     },
+    "tess-independent-search-2-more-candidates-2027": {
+      "at": "2027-01-01T06:21:58Z",
+      "sha": "f31e187"
+    },
     "tess-independent-search-planet-candidates-2026": {
       "at": "2026-12-31T20:21:53Z",
       "sha": "5200769"
@@ -30265,7 +30269,8 @@
     "6265": "/decam-archive-32-tnos-landi#followup-sllt-g35-independent-recovery",
     "6266": "/v4334-sgr-sakurai-jwst-go6866-hcn-neiii",
     "6267": "/two-giants-hidden-by-spinning-discs",
-    "6268": "/tic-162494262-23d#followup-own-light-curves-show-the-same-dips"
+    "6268": "/tic-162494262-23d#followup-own-light-curves-show-the-same-dips",
+    "6269": "/tess-independent-search-2-more-candidates-2027"
   },
   "verifications": {
     "jws059": [
