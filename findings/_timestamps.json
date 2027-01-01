@@ -17298,6 +17298,10 @@
       "at": "2026-12-30T16:09:18Z",
       "sha": "96a7e9b"
     },
+    "dso0749-steep-tno-47-au-2006/same-body-as-dso0740": {
+      "at": "2027-01-01T08:01:32Z",
+      "sha": "5694680"
+    },
     "dso0920-classical-tno-2007-2021/dso0920-same-object-reported-26-december": {
       "at": "2026-12-30T16:09:18Z",
       "sha": "96a7e9b"
@@ -30314,7 +30318,8 @@
     "6278": "/euclid-dr1-13-more-ultracool-companions",
     "6279": "/2010-dj117-itf-link",
     "6280": "/parallax-175-asteroid-linkages",
-    "6281": "/two-giants-hidden-by-spinning-discs#followup-turning-gas-confirmed-and-fits-the-mass"
+    "6281": "/two-giants-hidden-by-spinning-discs#followup-turning-gas-confirmed-and-fits-the-mass",
+    "6282": "/dso0749-steep-tno-47-au-2006#followup-same-body-as-dso0740"
   },
   "verifications": {
     "jws059": [
