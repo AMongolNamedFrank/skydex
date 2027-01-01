@@ -22514,6 +22514,10 @@
       "at": "2026-12-26T20:57:09Z",
       "sha": "ddb09f5"
     },
+    "tic-175399745-quadruple-eb/star-a-orbit-confirmed-and-the-pair-weighed": {
+      "at": "2027-01-01T20:24:51Z",
+      "sha": "554edaa"
+    },
     "tic-178938417-eclipse-spacing/two-red-dwarfs-around-the-bright-star": {
       "at": "2026-12-22T21:28:03Z",
       "sha": "3cab844"
@@ -31575,7 +31579,9 @@
     "6519": "/decam-archive-32-tnos-landi",
     "6520": "/eight-eclipsing-variables-from-missing-detections",
     "6521": "/1999-jg29-dust-tail",
-    "6522": "/venus-companions-checked-2001-ck32-capture-2034#followup-ck32-first-reversal-since-600"
+    "6522": "/venus-companions-checked-2001-ck32-capture-2034#followup-ck32-first-reversal-since-600",
+    "6523": "/vhs-j1045-t-dwarf-spherex",
+    "6524": "/tic-175399745-quadruple-eb#followup-star-a-orbit-confirmed-and-the-pair-weighed"
   },
   "verifications": {
     "jws059": [
