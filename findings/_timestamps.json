@@ -21530,6 +21530,10 @@
       "at": "2027-01-01T14:22:29Z",
       "sha": "5907f53"
     },
+    "koi-2677-koi-5833-gaia-dr4-eccentric-binaries/koi-5833-secured-dips-match-the-red-dwarfs-light": {
+      "at": "2027-01-01T23:29:03Z",
+      "sha": "fe75049"
+    },
     "koi-3226-4d/dip-confirmed-shallow-first-year-mostly-fades": {
       "at": "2026-12-31T11:05:11Z",
       "sha": "575b201"
@@ -32356,7 +32360,8 @@
     "6572": "/roman-1046-four-eclipsing-pairs#followup-eb2-second-eclipse",
     "6573": "/uvby-catalogue-positions",
     "6574": "/two-t-dwarfs-galactic-plane-wise-spherex",
-    "6575": "/hip-40479-orbit-44-days-not-58"
+    "6575": "/hip-40479-orbit-44-days-not-58",
+    "6576": "/koi-2677-koi-5833-gaia-dr4-eccentric-binaries#followup-koi-5833-secured-dips-match-the-red-dwarfs-light"
   },
   "verifications": {
     "jws059": [
