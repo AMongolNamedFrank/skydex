@@ -1,0 +1,389 @@
+{
+  "allsky_zero_dilution_pool": {
+    "clean_orbits_total": 1882,
+    "clean_orbits_lamost_footprint_dec_ge_m10": 938,
+    "zero_dilution_total": 272,
+    "north_dec_ge_0": 119,
+    "south_dec_lt_0": 153,
+    "north_dec_ge_m10": 136,
+    "south_dec_lt_m10": 136,
+    "bh2_in_clean_orbits": true,
+    "bh2_fluxratio_upper": 0.0842
+  },
+  "galah_dr4_zero_dil_matches": {
+    "unique_orbits": 11,
+    "spectra": 15,
+    "all_single_lined_rv_comp_nr_1": true,
+    "all_dec_lt_0": true,
+    "selection_rule": "2.5 <= mean(log g) <= 3.5 and P <= 1500 d",
+    "selected_count": 5,
+    "selected_source_ids": [
+      4677064873898524800,
+      5286476512216959232,
+      5468674518174169984,
+      5478052665165275776,
+      6362128458495488512
+    ],
+    "excluded_orbits": [
+      {
+        "source_id": 3085482691312311040,
+        "period_days": 2996.7,
+        "logg_mean": 1.6,
+        "reason": "luminous upper-RGB/AGB giant (log g < 2.5) & P > 1,500 d"
+      },
+      {
+        "source_id": 5244372741663181440,
+        "period_days": 767.6,
+        "logg_mean": 1.44,
+        "reason": "luminous upper-RGB/AGB giant (log g < 2.5)"
+      },
+      {
+        "source_id": 5420392561717399552,
+        "period_days": 1530.4,
+        "logg_mean": 2.26,
+        "reason": "luminous upper-RGB/AGB giant (log g < 2.5) & P > 1,500 d"
+      },
+      {
+        "source_id": 5425378159755689984,
+        "period_days": 1572.8,
+        "logg_mean": 0.62,
+        "reason": "luminous upper-RGB/AGB giant (log g < 2.5) & P > 1,500 d"
+      },
+      {
+        "source_id": 6061100321076971136,
+        "period_days": 2593.7,
+        "logg_mean": 1.13,
+        "reason": "luminous upper-RGB/AGB giant (log g < 2.5) & P > 1,500 d"
+      },
+      {
+        "source_id": 6475655404885617920,
+        "period_days": 46.1,
+        "logg_mean": 4.47,
+        "reason": "short-period main-sequence dwarf (log g > 3.5)"
+      }
+    ]
+  },
+  "skymapper_dr4_control_locus": {
+    "n_single_giants": 175,
+    "sigma_ug_mag": 0.0564,
+    "sigma_vg_mag": 0.0468
+  },
+  "targets": [
+    {
+      "source_id": 5286476512216959232,
+      "label": "5286476512216959232",
+      "alias": "TIC 167525114",
+      "sobject_ids": [
+        "170115004201193"
+      ],
+      "ra": 100.3956,
+      "dec": -63.3892,
+      "g_mag": 12.71,
+      "period": 1217.7,
+      "ecc": 0.339,
+      "sig": 78.8,
+      "sol_type": "AstroSpectroSB1",
+      "m1_g4": 1.42,
+      "m2_g4": 1.55,
+      "m2_lo": 1.46,
+      "m1_galah": 1.17,
+      "m2_galah": 1.42,
+      "m2_m08": 1.19,
+      "fluxratio": -0.014,
+      "fluxratio_up": 0.011,
+      "f_1ms": 0.156,
+      "f_2ms": 0.012,
+      "teff": 4581.3,
+      "logg": 2.53,
+      "fe_h": 0.17,
+      "ebv": 0.077,
+      "ba_fe": -0.07,
+      "delta_rv_kms": [
+        0.51
+      ],
+      "z_ug": -1.75,
+      "z_vg": -1.57,
+      "n_sm_twins": 37,
+      "lit_status": "New (0 literature hits)",
+      "role": "new",
+      "n_galah_epochs": 1,
+      "ccd1_obs_over_mod_mean": 0.977,
+      "ccf_2nd_peak_max_pct": 0.15,
+      "halpha_core_min": 0.215,
+      "epochs": [
+        {
+          "sobject_id": "170115004201193",
+          "ccd1_obs_over_mod": 0.977,
+          "halpha_core_min": 0.215,
+          "ccf_2nd_peak_pct": 0.15
+        }
+      ]
+    },
+    {
+      "source_id": 6362128458495488512,
+      "label": "6362128458495488512",
+      "alias": "TIC 401623248",
+      "sobject_ids": [
+        "170711004501337"
+      ],
+      "ra": 310.5211,
+      "dec": -78.3455,
+      "g_mag": 12.34,
+      "period": 1217.9,
+      "ecc": 0.202,
+      "sig": 57.6,
+      "sol_type": "Orbital+SB1",
+      "m1_g4": 0.98,
+      "m2_g4": 1.51,
+      "m2_lo": 1.45,
+      "m1_galah": 1.13,
+      "m2_galah": 1.61,
+      "m2_m08": 1.38,
+      "fluxratio": 0.023,
+      "fluxratio_up": 0.035,
+      "f_1ms": 0.196,
+      "f_2ms": 0.014,
+      "teff": 4605.8,
+      "logg": 2.5,
+      "fe_h": 0.04,
+      "ebv": 0.138,
+      "ba_fe": 0.01,
+      "delta_rv_kms": [
+        0.82
+      ],
+      "z_ug": 0.54,
+      "z_vg": -0.86,
+      "n_sm_twins": 43,
+      "lit_status": "New (0 literature hits)",
+      "role": "new",
+      "n_galah_epochs": 1,
+      "ccd1_obs_over_mod_mean": 0.9796,
+      "ccf_2nd_peak_max_pct": 0.29,
+      "halpha_core_min": 0.253,
+      "epochs": [
+        {
+          "sobject_id": "170711004501337",
+          "ccd1_obs_over_mod": 0.9796,
+          "halpha_core_min": 0.253,
+          "ccf_2nd_peak_pct": 0.29
+        }
+      ]
+    },
+    {
+      "source_id": 4677064873898524800,
+      "label": "4677064873898524800",
+      "alias": "TYC 8880-00532-1 / TIC 38843858",
+      "sobject_ids": [
+        "161217003101395"
+      ],
+      "ra": 68.7069,
+      "dec": -62.8202,
+      "g_mag": 10.65,
+      "period": 848.6,
+      "ecc": 0.542,
+      "sig": 118.3,
+      "sol_type": "Orbital+SB1",
+      "m1_g4": 1.34,
+      "m2_g4": 1.5,
+      "m2_lo": 1.44,
+      "m1_galah": 1.23,
+      "m2_galah": 1.43,
+      "m2_m08": 1.18,
+      "fluxratio": 0.029,
+      "fluxratio_up": 0.038,
+      "f_1ms": 0.385,
+      "f_2ms": 0.025,
+      "teff": 4978.7,
+      "logg": 3.26,
+      "fe_h": -0.06,
+      "ebv": 0.038,
+      "ba_fe": -0.06,
+      "delta_rv_kms": [
+        0.48
+      ],
+      "z_ug": 0.33,
+      "z_vg": -0.09,
+      "n_sm_twins": 22,
+      "lit_status": "New dark-comp. (osc. giant in Beck+2024)",
+      "role": "new",
+      "n_galah_epochs": 1,
+      "ccd1_obs_over_mod_mean": 0.9861,
+      "ccf_2nd_peak_max_pct": -0.05,
+      "halpha_core_min": 0.2,
+      "epochs": [
+        {
+          "sobject_id": "161217003101395",
+          "ccd1_obs_over_mod": 0.9861,
+          "halpha_core_min": 0.2,
+          "ccf_2nd_peak_pct": -0.05
+        }
+      ]
+    },
+    {
+      "source_id": 5478052665165275776,
+      "label": "5478052665165275776",
+      "alias": "TIC 150247346",
+      "sobject_ids": [
+        "160124003101329",
+        "170203001901320",
+        "170206002701320"
+      ],
+      "ra": 94.1232,
+      "dec": -62.2603,
+      "g_mag": 11.93,
+      "period": 497.2,
+      "ecc": 0.254,
+      "sig": 176.4,
+      "sol_type": "Orbital+SB1",
+      "m1_g4": 1.32,
+      "m2_g4": 1.41,
+      "m2_lo": 1.35,
+      "m1_galah": 1.18,
+      "m2_galah": 1.34,
+      "m2_m08": 1.11,
+      "fluxratio": 0.019,
+      "fluxratio_up": 0.031,
+      "f_1ms": 0.606,
+      "f_2ms": 0.033,
+      "teff": 4852.2,
+      "logg": 3.13,
+      "fe_h": 0.05,
+      "ebv": 0.069,
+      "ba_fe": -0.04,
+      "delta_rv_kms": [
+        0.97,
+        0.01,
+        0.43
+      ],
+      "z_ug": 1.18,
+      "z_vg": 1.08,
+      "n_sm_twins": 32,
+      "lit_status": "New (0 literature hits; UMWD/NS border)",
+      "role": "new",
+      "n_galah_epochs": 3,
+      "ccd1_obs_over_mod_mean": 0.9731,
+      "ccf_2nd_peak_max_pct": 0.25,
+      "halpha_core_min": 0.133,
+      "epochs": [
+        {
+          "sobject_id": "160124003101329",
+          "ccd1_obs_over_mod": 0.9819,
+          "halpha_core_min": 0.202,
+          "ccf_2nd_peak_pct": -0.09
+        },
+        {
+          "sobject_id": "170203001901320",
+          "ccd1_obs_over_mod": 0.9582,
+          "halpha_core_min": 0.133,
+          "ccf_2nd_peak_pct": 0.16
+        },
+        {
+          "sobject_id": "170206002701320",
+          "ccd1_obs_over_mod": 0.9791,
+          "halpha_core_min": 0.184,
+          "ccf_2nd_peak_pct": 0.25
+        }
+      ]
+    },
+    {
+      "source_id": 5468674518174169984,
+      "label": "5468674518174169984 (Pieck+26)",
+      "alias": "TIC 193159062",
+      "sobject_ids": [
+        "170416002701020"
+      ],
+      "ra": 157.2807,
+      "dec": -27.4748,
+      "g_mag": 12.53,
+      "period": 1133.7,
+      "ecc": 0.024,
+      "sig": 35.7,
+      "sol_type": "Orbital+SB1",
+      "m1_g4": 1.4,
+      "m2_g4": 2.13,
+      "m2_lo": 2.02,
+      "m1_galah": 1.61,
+      "m2_galah": 2.27,
+      "m2_m08": 1.69,
+      "fluxratio": 0.027,
+      "fluxratio_up": 0.048,
+      "f_1ms": 0.443,
+      "f_2ms": 0.052,
+      "teff": 4821.8,
+      "logg": 2.75,
+      "fe_h": -0.11,
+      "ebv": 0.093,
+      "ba_fe": 0.07,
+      "delta_rv_kms": [
+        -0.02
+      ],
+      "z_ug": 0.64,
+      "z_vg": 0.86,
+      "n_sm_twins": 63,
+      "lit_status": "Indep. GALAH+SM vet (Pieck 2026 Zenodo)",
+      "role": "indep",
+      "n_galah_epochs": 1,
+      "ccd1_obs_over_mod_mean": 0.9629,
+      "ccf_2nd_peak_max_pct": 0.35,
+      "halpha_core_min": 0.154,
+      "epochs": [
+        {
+          "sobject_id": "170416002701020",
+          "ccd1_obs_over_mod": 0.9629,
+          "halpha_core_min": 0.154,
+          "ccf_2nd_peak_pct": 0.35
+        }
+      ]
+    },
+    {
+      "source_id": 5870569352746779008,
+      "label": "Gaia BH2 (Control)",
+      "alias": "Gaia BH2 (El-Badry+23)",
+      "sobject_ids": [
+        "220217003301280"
+      ],
+      "ra": 207.5697,
+      "dec": -59.239,
+      "g_mag": 12.3,
+      "period": 1276.5,
+      "ecc": 0.545,
+      "sig": 15.3,
+      "sol_type": "SB1",
+      "m1_g4": 0.97,
+      "m2_g4": 8.97,
+      "m2_lo": 7.58,
+      "m1_galah": 1.13,
+      "m2_galah": 9.21,
+      "m2_m08": 8.72,
+      "fluxratio": 0.022,
+      "fluxratio_up": 0.084,
+      "f_1ms": null,
+      "f_2ms": null,
+      "teff": 4648.0,
+      "logg": 2.47,
+      "fe_h": -0.19,
+      "ebv": 1.697,
+      "ba_fe": 0.09,
+      "delta_rv_kms": [
+        0.0
+      ],
+      "z_ug": null,
+      "z_vg": null,
+      "n_sm_twins": 27,
+      "lit_status": "Positive control (Gaia BH2)",
+      "role": "control",
+      "n_galah_epochs": 1,
+      "ccd1_obs_over_mod_mean": 0.9771,
+      "ccf_2nd_peak_max_pct": 0.87,
+      "halpha_core_min": 0.192,
+      "epochs": [
+        {
+          "sobject_id": "220217003301280",
+          "ccd1_obs_over_mod": 0.9771,
+          "halpha_core_min": 0.192,
+          "ccf_2nd_peak_pct": 0.87
+        }
+      ]
+    }
+  ]
+}
