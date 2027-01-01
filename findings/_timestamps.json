@@ -21678,6 +21678,10 @@
       "at": "2027-01-01T06:19:33Z",
       "sha": "5c06c06"
     },
+    "tic-165793290-triple/older-light-pins-the-period-near-2460-days": {
+      "at": "2027-01-01T10:40:46Z",
+      "sha": "59ab9a8"
+    },
     "tic-167692429-eclipses-ending/unequal-radii-grazing-return": {
       "at": "2026-12-26T20:57:09Z",
       "sha": "ddb09f5"
@@ -30488,7 +30492,10 @@
     "6317": "/gonggong-system-mass",
     "6318": "/leavitt-cepheids-a-century-later",
     "6319": "/gonggong-system-mass",
-    "6320": "/sixty-stars-pattern-przybylskis-star#followup-two-hundred-thirty-one-more-stars"
+    "6320": "/sixty-stars-pattern-przybylskis-star#followup-two-hundred-thirty-one-more-stars",
+    "6321": "/a763-field-tnos-landi",
+    "6322": "/sfjc-archival-tnos",
+    "6323": "/tic-165793290-triple#followup-older-light-pins-the-period-near-2460-days"
   },
   "verifications": {
     "jws059": [
