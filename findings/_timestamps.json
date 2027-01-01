@@ -13136,6 +13136,10 @@
       "at": "2026-12-28T02:33:41Z",
       "sha": "e0b87e3"
     },
+    "simbad-velocity-table-faults": {
+      "at": "2027-01-01T18:04:23Z",
+      "sha": "14dc379"
+    },
     "sip-crn-gaia-dr4-25-orbits": {
       "at": "2026-12-14T02:43:01Z",
       "sha": "ed6c1a7"
@@ -31294,7 +31298,8 @@
     "6450": "/hipparcos-runaways-2011-gaia-dr4",
     "6451": "/kic-2436913-4d",
     "6453": "/decam-archive-32-tnos-landi",
-    "6454": "/no-warm-region-of-stars-near-us"
+    "6454": "/no-warm-region-of-stars-near-us",
+    "6455": "/simbad-velocity-table-faults"
   },
   "verifications": {
     "jws059": [
