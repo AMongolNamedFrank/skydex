@@ -21306,6 +21306,10 @@
       "at": "2026-12-30T07:06:00Z",
       "sha": "e833d09"
     },
+    "j162109-394632-red-giant-at-1600-km-per-s-hendrik/earlier-giant-candidates-in-gaia-dr4": {
+      "at": "2027-01-01T21:29:46Z",
+      "sha": "2a6c792"
+    },
     "j162109-394632-red-giant-at-1600-km-per-s-hendrik/giant-in-spherex-not-from-galactic-centre-or-lmc": {
       "at": "2027-01-01T21:00:26Z",
       "sha": "6746b50"
@@ -32222,7 +32226,8 @@
     "6541": "/j162109-394632-red-giant-at-1600-km-per-s-hendrik#followup-giant-in-spherex-not-from-galactic-centre-or-lmc",
     "6542": "/bright-third-stars-two-eclipsing-triples#followup-third-stars-confirmed-by-single-speeds",
     "6543": "/validated-planets-batch-002-part-1",
-    "6544": "/decam-archive-32-tnos-landi"
+    "6544": "/decam-archive-32-tnos-landi",
+    "6545": "/j162109-394632-red-giant-at-1600-km-per-s-hendrik#followup-earlier-giant-candidates-in-gaia-dr4"
   },
   "verifications": {
     "jws059": [
