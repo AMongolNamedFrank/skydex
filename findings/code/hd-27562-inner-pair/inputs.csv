@@ -1,0 +1,9 @@
+file,stable_sha256,primary_url
+ADP.2016-09-27T07:02:45.422.fits,dbd935e5bb0f449a69c1b4282630f0dced4b6f45f69ebe5e656351d96c891685,https://dataportal.eso.org/dataPortal/file/ADP.2016-09-27T07:02:45.422
+angles.csv,64d33ce0d21cc5da51a5d8195b6659ff4bcf455abadab60462d86bf5c3cb951b,https://gea.esac.esa.int/data-server/data?ID=3285079167403507584&RELEASE=Gaia+DR4&RETRIEVAL_TYPE=EPOCH_ASTROMETRY&DATA_STRUCTURE=DATAMODEL_GAIA&FORMAT=csv
+ph5000.fits,75bbd4982e584fd9f1cad0c0c9426b7484cff54f2e60278336148eb64abdef5c,https://phoenix.astro.physik.uni-goettingen.de/data/v1.0/HiResFITS/PHOENIX-ACES-AGSS-COND-2011/Z-0.0/lte05000-4.50-0.0.PHOENIX-ACES-AGSS-COND-2011-HiRes.fits
+ph5400.fits,a05f2f5d84855a321bf044c2134fbd3ffbe5bbb84215aa2e58a2130236fc5f79,https://phoenix.astro.physik.uni-goettingen.de/data/v1.0/HiResFITS/PHOENIX-ACES-AGSS-COND-2011/Z-0.0/lte05400-4.50-0.0.PHOENIX-ACES-AGSS-COND-2011-HiRes.fits
+ph5800.fits,cf182e56ee493b722f376f2a53a50ced00ed5e17898374aa29522ab48b9f95d3,https://phoenix.astro.physik.uni-goettingen.de/data/v1.0/HiResFITS/PHOENIX-ACES-AGSS-COND-2011/Z-0.0/lte05800-4.50-0.0.PHOENIX-ACES-AGSS-COND-2011-HiRes.fits
+phwave.fits,9befb317a6d37bf8cf031e9ef1ba8a942f2f13786c953348f437aaffadf60f73,https://phoenix.astro.physik.uni-goettingen.de/data/v1.0/HiResFITS/WAVE_PHOENIX-ACES-AGSS-COND-2011.fits
+reference.csv,abc992cd92bea8c171c5573e5b3b62ea3a233a4b103f64a36ec43027835abeec,https://gea.esac.esa.int/data-server/data?ID=4345775217221821312&RELEASE=Gaia+DR4&RETRIEVAL_TYPE=EPOCH_SPECTRUM_RVS&DATA_STRUCTURE=DATAMODEL_GAIA&FORMAT=csv
+target.csv,45c85f0b0462166e483a7609f10785eab2ec5ecad58f2d9d5a73bab46e960e9d,https://gea.esac.esa.int/data-server/data?ID=3285079167403507584&RELEASE=Gaia+DR4&RETRIEVAL_TYPE=EPOCH_SPECTRUM_RVS&DATA_STRUCTURE=DATAMODEL_GAIA&FORMAT=csv
