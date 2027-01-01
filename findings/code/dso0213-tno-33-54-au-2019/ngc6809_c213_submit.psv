@@ -1,0 +1,37 @@
+# version=2022
+# observatory
+! mpcCode W84
+# submitter
+! name F. Liao
+# observers
+! name F. Liao
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Archival data: single DECam exposures of program 2019B-1003 (600 s, g and r), NOIRLab
+! line Community Pipeline calibrated images (public; fetched through the Legacy Surveys DR11
+! line sky viewer).
+! line Each row is one exposure. obsTime is the UTC mid-exposure time (shutter-open time from
+! line the image table plus half the exposure time).
+! line Rows of exposures 883394 to 883401: positions re-registered on Gaia DR3 stars at the epoch.
+! line Rows of exposures 883602 and 883603: the object lies 2.8 and 2.3 arcsec from the star
+! line Gaia DR3 6751022594504192512 (G 19.2). It was measured on the difference between the frame
+! line and the frames of the night before; its position is the offset from that star added to the
+! line star's Gaia DR3 position at the epoch. These rows carry larger uncertainties.
+! line Magnitudes: flux relative to that star, on the CCD zero points of the Legacy Surveys DR11
+! line image table (no Pan-STARRS1 coverage at this declination). remarks give exposure and CCD.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO0213|CCD|W84|2019-08-05T23:28:36.9Z|295.187065|-31.736775|0.10|0.10|Gaia3|24.18|0.14|g||600|0.91||DECam exp 883394 CCD N27; g 600s; S/N 8.2
+DSO0213|CCD|W84|2019-08-05T23:39:05.8Z|295.186904|-31.736795|0.06|0.06|Gaia3|23.77|0.09|r||600|1.11||DECam exp 883395 CCD N27; r 600s; S/N 12.8
+DSO0213|CCD|W84|2019-08-05T23:49:34.8Z|295.186752|-31.736818|0.09|0.09|Gaia3|24.28|0.13|g||600|0.95||DECam exp 883396 CCD N27; g 600s; S/N 8.9
+DSO0213|CCD|W84|2019-08-06T00:00:04.8Z|295.186544|-31.736821|0.05|0.05|Gaia3|23.73|0.08|r||600|1.17||DECam exp 883397 CCD N27; r 600s; S/N 14.9
+DSO0213|CCD|W84|2019-08-06T00:10:34.4Z|295.186359|-31.736870|0.08|0.08|Gaia3|24.36|0.12|g||600|0.97||DECam exp 883398 CCD N27; g 600s; S/N 9.3
+DSO0213|CCD|W84|2019-08-06T00:21:04.2Z|295.186206|-31.736859|0.05|0.05|Gaia3|23.72|0.07|r||600|1.21||DECam exp 883399 CCD N27; r 600s; S/N 16.3
+DSO0213|CCD|W84|2019-08-06T00:31:34.1Z|295.186041|-31.736882|0.08|0.08|Gaia3|24.51|0.13|g||600|0.92||DECam exp 883400 CCD N27; g 600s; S/N 8.3
+DSO0213|CCD|W84|2019-08-06T00:42:02.1Z|295.185848|-31.736885|0.05|0.05|Gaia3|23.71|0.07|r||600|1.22||DECam exp 883401 CCD N27; r 600s; S/N 16.4
+DSO0213|CCD|W84|2019-08-06T23:37:29.3Z|295.163085|-31.738631|0.20|0.20|Gaia3|24.38|0.20|g||600|0.72||DECam exp 883602 CCD N27; g 600s; difference image, G 19.2 star 2.8 arcsec away; S/N 5.3
+DSO0213|CCD|W84|2019-08-06T23:47:58.8Z|295.162883|-31.738681|0.10|0.10|Gaia3|23.43|0.09|r||600|1.23||DECam exp 883603 CCD N27; r 600s; difference image, G 19.2 star 2.3 arcsec away; S/N 16.9
