@@ -16428,6 +16428,10 @@
       "at": "2026-12-25T01:08:24Z",
       "sha": "0acdea4"
     },
+    "wise-j0404-6420-t9-companion-cpd-64-303": {
+      "at": "2027-01-01T10:17:16Z",
+      "sha": "e3672a9"
+    },
     "wise-j0458-6434ab-radio-brown-dwarf-pair": {
       "at": "2026-12-26T12:25:07Z",
       "sha": "55cce35"
@@ -30470,7 +30474,8 @@
     "6309": "/lynx-nova-1984",
     "6310": "/gonggong-system-mass",
     "6311": "/hd-16167-12d#followup-all-fourteen-dips-confirmed",
-    "6312": "/kondojiro-carbon-dioxide-june-2025#followup-all-colors-and-forecast-2027"
+    "6312": "/kondojiro-carbon-dioxide-june-2025#followup-all-colors-and-forecast-2027",
+    "6313": "/wise-j0404-6420-t9-companion-cpd-64-303"
   },
   "verifications": {
     "jws059": [
