@@ -4264,6 +4264,10 @@
       "at": "2026-12-25T00:31:29Z",
       "sha": "710db42"
     },
+    "fg-gruis-white-dwarf": {
+      "at": "2027-01-01T21:35:41Z",
+      "sha": "cd4cb4e"
+    },
     "fifteen-outbursting-stars-two-telescopes": {
       "at": "2026-12-26T01:36:40Z",
       "sha": "b57958e"
@@ -21038,6 +21042,10 @@
       "at": "2027-01-01T09:40:04Z",
       "sha": "c096bfd"
     },
+    "hd-39979-companion-mass-gaia-dr4/pulse-timing-to-2025-settles-the-eccentricity": {
+      "at": "2027-01-01T21:36:07Z",
+      "sha": "d9747af"
+    },
     "hd-40397-530d-rv-planet-candidate/correction-hd-40397-530d-rv-planet-candidate": {
       "at": "2026-12-12T04:08:38Z",
       "sha": "e35432a"
@@ -32227,7 +32235,9 @@
     "6542": "/bright-third-stars-two-eclipsing-triples#followup-third-stars-confirmed-by-single-speeds",
     "6543": "/validated-planets-batch-002-part-1",
     "6544": "/decam-archive-32-tnos-landi",
-    "6545": "/j162109-394632-red-giant-at-1600-km-per-s-hendrik#followup-earlier-giant-candidates-in-gaia-dr4"
+    "6545": "/j162109-394632-red-giant-at-1600-km-per-s-hendrik#followup-earlier-giant-candidates-in-gaia-dr4",
+    "6546": "/fg-gruis-white-dwarf",
+    "6547": "/hd-39979-companion-mass-gaia-dr4#followup-pulse-timing-to-2025-settles-the-eccentricity"
   },
   "verifications": {
     "jws059": [
