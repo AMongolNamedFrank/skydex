@@ -299,13 +299,15 @@ I searched every distance from the edge of each disc out to the edge of the imag
 
 Five lines stand out at Ceres, and all five match water. They are the five tall spikes in the chart. Pallas and Hygiea show none. Their lines are moved down in the chart so the three don't overlap.
 
-| Water line (µm) | Strength |
-|---|---:|
-| 2.631 | 8.0 sigma |
-| 2.646 | 5.4 sigma |
-| 2.679 | 12.5 sigma |
-| 2.696 | 7.5 sigma |
-| 2.711 | 11.5 sigma |
+| Water line (µm) | Brightness (nW/m²/sr) | Strength |
+|---|---:|---:|
+| 2.631 | 11.0 ± 1.4 | 8.0 sigma |
+| 2.646 | 7.4 ± 1.4 | 5.4 sigma |
+| 2.679 | 17.5 ± 1.4 | 12.5 sigma |
+| 2.696 | 10.7 ± 1.4 | 7.5 sigma |
+| 2.711 | 16.8 ± 1.5 | 11.5 sigma |
+
+The errors come from how much the same fit scatters at other wavelengths. A line of 7.7 at Pallas or 5.5 at Hygiea would have been found 90% of the time, so Ceres's four brightest lines would have shown up at either one.
 
 They appear in all three pointings, and the gas moves with Ceres to within about 5 km/s. The gas is very cold, with its molecules spinning as slowly as they would at about 12 K (−261 °C), and it thins out with distance. I saw no carbon dioxide, to a limit of about 6% of the water.
 
@@ -313,7 +315,7 @@ If the gas leaves at about the temperature of the ground, the signal means rough
 
 ## Discussion
 
-The timing fits sunlight warming ice, because Ceres was near its closest point to the Sun. A [search in February 2018](https://doi.org/10.1051/0004-6361/201935738), at a similar distance, saw none, though it could have missed this amount. A vent would also fit, and I found no direction or place on Ceres that the gas favours. Solar particles alone look too weak to release this much water.
+The timing fits sunlight warming ice, because Ceres was near its closest point to the Sun. A [search in February 2018](https://doi.org/10.1051/0004-6361/201935738), at a similar distance, saw none. Its published limit, about 6 kg per second, looks lower than my figure, but it assumes a different gas model. Put through the same model, its limit is about the same as my amount or higher, so it doesn't rule this out. A vent would also fit, and I found no direction or place on Ceres that the gas favours. Solar particles alone look too weak to release this much water.
 
 Was Ceres releasing more water than when Herschel saw it? I can't tell for sure. If the gas came evenly off the whole surface, then probably more was leaving each second in January 2023 than on 24 October 2012 or 6 March 2013. But Herschel's team thought it came from a few spots, and then the amounts can't be compared. I also read Herschel's signal from published plots, so this is rough.
 
