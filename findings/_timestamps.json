@@ -21210,6 +21210,10 @@
       "at": "2026-12-27T18:25:00Z",
       "sha": "8693ab5"
     },
+    "swift-j1922-443-hz-pulsar/photon-audit": {
+      "at": "2027-01-01T05:05:16Z",
+      "sha": "dd634bf"
+    },
     "symbiotic-eclipse-2026-hendrik/eclipses-on-harvard-plates-since-1928": {
       "at": "2026-12-27T15:10:19Z",
       "sha": "b929084"
@@ -24049,6 +24053,9 @@
     ],
     "star-flash-2017-then-hot-dust-j131629-hendrik/flash-came-from-the-stars-own-place": [
       "findings/followups/star-flash-2017-then-hot-dust-j131629-hendrik/assets/flash-came-from-the-stars-own-place/place-of-the-extra-light.webp"
+    ],
+    "swift-j1922-443-hz-pulsar/photon-audit": [
+      "findings/followups/swift-j1922-443-hz-pulsar/assets/photon-audit/audit.webp"
     ],
     "ten-nuclei-glowing-iron-hendrik/visible-flare-of-j0905-in-2016": [
       "findings/followups/ten-nuclei-glowing-iron-hendrik/assets/visible-flare-of-j0905-in-2016/figure.webp"
@@ -30130,7 +30137,8 @@
     "6244": "/tic-13344668b-tess-s98-transit-ephemeris#followup-third-dip-in-new-tess-data-confirms-the-period",
     "6245": "/ht-lup-faded-in-the-1940s",
     "6246": "/ceres-water-vapour-jwst-2023",
-    "6247": "/berdyayev-and-17-hidden-asteroid-pairs"
+    "6247": "/berdyayev-and-17-hidden-asteroid-pairs",
+    "6250": "/swift-j1922-443-hz-pulsar#followup-photon-audit"
   },
   "verifications": {
     "jws059": [
