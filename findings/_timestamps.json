@@ -16564,6 +16564,10 @@
       "at": "2026-12-09T21:59:25Z",
       "sha": "b7c6ac5"
     },
+    "vsx-cepheids-too-faint": {
+      "at": "2027-01-01T18:53:14Z",
+      "sha": "22604bd"
+    },
     "vultur-bh1-dark-companion-pool-closure": {
       "at": "2026-12-22T18:44:45Z",
       "sha": "62e4970"
@@ -31374,7 +31378,9 @@
     "6468": "/gj-784-b-candidate-four-tests",
     "6469": "/wrong-host-positions-open-exoplanet-catalogue",
     "6471": "/hd-44596-companion-likely-two-stars#followup-two-stars-found-with-a-five-day-orbit",
-    "6472": "/simbad-measurement-table-faults"
+    "6472": "/simbad-measurement-table-faults",
+    "6473": "/vsx-cepheids-too-faint",
+    "6474": "/sfjc-archival-tnos"
   },
   "verifications": {
     "jws059": [
