@@ -18242,6 +18242,10 @@
       "at": "2026-12-15T05:23:59Z",
       "sha": "06ab5ff"
     },
+    "23-nearby-red-dwarf-systems-first-distances/fourteen-more-near-systems": {
+      "at": "2027-01-01T22:57:03Z",
+      "sha": "8bab198"
+    },
     "2m0508-gaia-dark-orbit-phase/mathur-2026-audit": {
       "at": "2026-12-12T04:23:34Z",
       "sha": "e8654d2"
@@ -32311,7 +32315,8 @@
     "6562": "/tic-9458494-triple-star-candidate#followup-third-star-seen-and-weighed",
     "6563": "/tic-9458494-triple-star-candidate#followup-third-star-seen-and-weighed",
     "6565": "/ngc-2477-3170-orbit-and-companion",
-    "6566": "/decam-archive-32-tnos-landi"
+    "6566": "/decam-archive-32-tnos-landi",
+    "6568": "/23-nearby-red-dwarf-systems-first-distances#followup-fourteen-more-near-systems"
   },
   "verifications": {
     "jws059": [
