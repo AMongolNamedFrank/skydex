@@ -7952,6 +7952,10 @@
       "at": "2027-01-01T12:17:36Z",
       "sha": "06dc091"
     },
+    "himalia-nh-psf-diameter": {
+      "at": "2027-01-01T22:21:14Z",
+      "sha": "8dd567a"
+    },
     "hip-11000-b": {
       "at": "2026-12-25T15:00:46Z",
       "sha": "d7f1578"
@@ -32262,7 +32266,8 @@
     "6549": "/g61-30-longer-orbit",
     "6550": "/23-nearby-red-dwarf-systems-first-distances",
     "6551": "/gaia-dr4-2191868389796910336-dark-companion#followup-july-2014-and-the-stars-type",
-    "6552": "/hd-131356-orbit-tilt-and-companion-mass#followup-companion-seen-where-the-orbit-puts-it"
+    "6552": "/hd-131356-orbit-tilt-and-companion-mass#followup-companion-seen-where-the-orbit-puts-it",
+    "6553": "/himalia-nh-psf-diameter"
   },
   "verifications": {
     "jws059": [
