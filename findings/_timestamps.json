@@ -9912,6 +9912,10 @@
       "at": "2026-12-31T04:04:29Z",
       "sha": "513ee18"
     },
+    "ngc-2477-3170-orbit-and-companion": {
+      "at": "2027-01-01T22:45:52Z",
+      "sha": "c09c5ff"
+    },
     "ngc-253-hsc-73317313-fade": {
       "at": "2026-12-25T00:27:12Z",
       "sha": "0d68678"
@@ -32305,7 +32309,9 @@
     "6560": "/t-dwarf-candidates-panstarrs-wise-spherex",
     "6561": "/iras-r16489-3452-infrared-light-of-september-1983",
     "6562": "/tic-9458494-triple-star-candidate#followup-third-star-seen-and-weighed",
-    "6563": "/tic-9458494-triple-star-candidate#followup-third-star-seen-and-weighed"
+    "6563": "/tic-9458494-triple-star-candidate#followup-third-star-seen-and-weighed",
+    "6565": "/ngc-2477-3170-orbit-and-companion",
+    "6566": "/decam-archive-32-tnos-landi"
   },
   "verifications": {
     "jws059": [
