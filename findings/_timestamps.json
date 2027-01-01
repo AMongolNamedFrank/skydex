@@ -13108,6 +13108,10 @@
       "at": "2026-12-24T23:42:45Z",
       "sha": "b40c6fd"
     },
+    "tess-blind-binary-asteroid-census": {
+      "at": "2027-01-01T01:51:17Z",
+      "sha": "6bd0204"
+    },
     "tess-chime-fast-radio-bursts-no-light": {
       "at": "2026-12-27T15:18:22Z",
       "sha": "c098420"
@@ -30010,6 +30014,7 @@
     "6208": "/toi-2673-dense-planet-second-signal#followup-second-signal-stays-in-step-for-470-days",
     "6209": "/lawd-37-two-passes-2029",
     "6210": "/sn-2026fov-spherex-co-fundamental-detection",
+    "6211": "/tess-blind-binary-asteroid-census",
     "6212": "/sfjc-archival-tno-precoveries",
     "6213": "/bd-07-3537-third-star",
     "6214": "/toi-2357-puffy-planet-mass#followup-own-dip-fit-makes-the-planet-puffier"
