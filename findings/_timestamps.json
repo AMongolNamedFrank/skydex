@@ -3260,6 +3260,10 @@
       "at": "2026-12-29T22:29:13Z",
       "sha": "8563f13"
     },
+    "eddington-ratios-black-hole-tables": {
+      "at": "2027-01-01T16:58:18Z",
+      "sha": "4104825"
+    },
     "edf-n-38": {
       "at": "2026-12-13T00:11:55Z",
       "sha": "d994c1e"
@@ -31170,7 +31174,8 @@
     "6416": "/cassiopeia-1612-schedir",
     "6417": "/koi-4193-94d#followup-no-grazing-star-on-a-round-orbit",
     "6418": "/cosmic-rays-earthquakes-after-2018",
-    "6421": "/vela-x-1-orbit-shrinking"
+    "6421": "/vela-x-1-orbit-shrinking",
+    "6422": "/eddington-ratios-black-hole-tables"
   },
   "verifications": {
     "jws059": [
