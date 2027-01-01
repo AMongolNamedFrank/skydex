@@ -6928,6 +6928,10 @@
       "at": "2026-12-28T03:21:51Z",
       "sha": "b519579"
     },
+    "gonggong-system-mass": {
+      "at": "2027-01-01T10:02:43Z",
+      "sha": "5469512"
+    },
     "goodss-jades429142-red-transient-candidate": {
       "at": "2026-12-29T20:07:27Z",
       "sha": "67b265b"
@@ -9511,6 +9515,10 @@
     "northern-tess-ztf-kilonova-search-42-84mpc": {
       "at": "2026-12-19T15:32:06Z",
       "sha": "a84d461"
+    },
+    "nova-circini-1940": {
+      "at": "2027-01-01T10:02:25Z",
+      "sha": "f228c28"
     },
     "nova-phoenicis-1939": {
       "at": "2026-12-29T09:59:25Z",
@@ -12699,6 +12707,10 @@
     "six-more-preregistered-tess-transit-forecasts-s110-s111": {
       "at": "2026-12-30T10:28:38Z",
       "sha": "7876943"
+    },
+    "six-novae-1914-1952-harvard-plates": {
+      "at": "2027-01-01T10:01:59Z",
+      "sha": "2eb94d7"
     },
     "six-published-orbit-tilts-against-gaia-dr4": {
       "at": "2026-12-31T14:32:07Z",
@@ -30440,7 +30452,11 @@
     "6302": "/hd-38283-b-not-seen-by-harps#followup-older-telescope-makes-yearly-waves-in-other-stars",
     "6303": "/don-quixote-carbon-dioxide-at-4-au",
     "6304": "/at-2025xvc-lmc-nova-spherex-dust-formation",
-    "6305": "/kondojiro-carbon-dioxide-june-2025#followup-how-rare-are-such-leaks"
+    "6305": "/kondojiro-carbon-dioxide-june-2025#followup-how-rare-are-such-leaks",
+    "6306": "/six-novae-1914-1952-harvard-plates",
+    "6307": "/nova-circini-1940",
+    "6308": "/gonggong-system-mass",
+    "6309": "/lynx-nova-1984"
   },
   "verifications": {
     "jws059": [
