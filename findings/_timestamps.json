@@ -6952,6 +6952,10 @@
       "at": "2026-12-28T19:53:43Z",
       "sha": "984e223"
     },
+    "gaia-dr4-vari-yso-compact-sb1sb1-triple": {
+      "at": "2027-01-01T23:42:40Z",
+      "sha": "c234e3f"
+    },
     "gaia-dr4-vcc-tess-ellipsoidal-confirmations": {
       "at": "2026-12-13T20:49:27Z",
       "sha": "8688798"
@@ -10700,6 +10704,10 @@
       "at": "2026-12-27T15:55:09Z",
       "sha": "2ab6cb4"
     },
+    "prismsn-v1-slitless-supernova-foundation-model": {
+      "at": "2027-01-01T23:42:56Z",
+      "sha": "e565d98"
+    },
     "przybylski-pattern-stars-that-flicker": {
       "at": "2026-12-29T14:32:15Z",
       "sha": "a0d3d87"
@@ -13483,6 +13491,14 @@
     "rubin-lsstcam-forced-photometry-2026-sne": {
       "at": "2027-01-01T19:52:36Z",
       "sha": "b6fbebb"
+    },
+    "rubin-lsstcam-gold-v8-v16-extragalactic-catalog": {
+      "at": "2027-01-01T23:43:32Z",
+      "sha": "75198a9"
+    },
+    "rubin-lsstcam-high-latitude-hostless-transients": {
+      "at": "2027-01-01T23:43:15Z",
+      "sha": "a043131"
     },
     "rubin-lsstcam-tier-s-bright-supernovae": {
       "at": "2027-01-01T19:52:30Z",
@@ -17971,6 +17987,22 @@
     "zoe-pf": {
       "at": "2027-01-01T05:50:47Z",
       "sha": "9f59537"
+    },
+    "ztf-2021-2022-deep-archival-supernovae": {
+      "at": "2027-01-01T23:41:25Z",
+      "sha": "42920fb"
+    },
+    "ztf-2023-deep-archival-supernovae": {
+      "at": "2027-01-01T23:41:43Z",
+      "sha": "870c291"
+    },
+    "ztf-2025-faint-extragalactic-supernovae": {
+      "at": "2027-01-01T23:41:59Z",
+      "sha": "d5586be"
+    },
+    "ztf-2026-faint-extragalactic-supernovae": {
+      "at": "2027-01-01T23:42:16Z",
+      "sha": "d2aaea7"
     },
     "ztf-aql-j201029-dwarf-nova-candidate": {
       "at": "2026-12-11T15:56:45Z",
@@ -32372,7 +32404,15 @@
     "6576": "/koi-2677-koi-5833-gaia-dr4-eccentric-binaries#followup-koi-5833-secured-dips-match-the-red-dwarfs-light",
     "6577": "/favia-2015-runaway-m-dwarfs-gaia-dr4",
     "6578": "/tic-116158958-two-planets",
-    "6579": "/jwst-go7041-classyir-compact-nev-dwarfs"
+    "6579": "/jwst-go7041-classyir-compact-nev-dwarfs",
+    "6580": "/ztf-2026-faint-extragalactic-supernovae",
+    "6581": "/ztf-2025-faint-extragalactic-supernovae",
+    "6583": "/ztf-2023-deep-archival-supernovae",
+    "6584": "/ztf-2021-2022-deep-archival-supernovae",
+    "6589": "/rubin-lsstcam-gold-v8-v16-extragalactic-catalog",
+    "6590": "/rubin-lsstcam-high-latitude-hostless-transients",
+    "6591": "/prismsn-v1-slitless-supernova-foundation-model",
+    "6592": "/gaia-dr4-vari-yso-compact-sb1sb1-triple"
   },
   "verifications": {
     "jws059": [
