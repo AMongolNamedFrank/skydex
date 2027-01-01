@@ -10368,6 +10368,10 @@
       "at": "2026-12-18T14:39:32Z",
       "sha": "fb745fd"
     },
+    "oppenheimer-2001-white-dwarfs-gaia-dr4": {
+      "at": "2027-01-01T23:02:14Z",
+      "sha": "3068dc2"
+    },
     "orbitsift31-id41-decam-5night-jupiter-l5-trojan": {
       "at": "2027-01-01T22:36:53Z",
       "sha": "5923076"
@@ -13687,6 +13691,10 @@
     "seoul-daylight-steps": {
       "at": "2026-12-23T18:31:32Z",
       "sha": "82b8762"
+    },
+    "seven-distant-objects-coias-tracklets": {
+      "at": "2027-01-01T23:02:40Z",
+      "sha": "89b6bda"
     },
     "seven-eso-paranal-kids-dr5-multi-opposition-tno-locks": {
       "at": "2026-12-23T20:07:25Z",
@@ -22181,6 +22189,10 @@
     "roman-1043-pooled-period-search/sid-549071-no-steady-period": {
       "at": "2026-12-31T22:10:51Z",
       "sha": "0414245"
+    },
+    "roman-1046-four-eclipsing-pairs/eb2-second-eclipse": {
+      "at": "2027-01-01T23:01:36Z",
+      "sha": "ddc44f8"
     },
     "roman-1049-j1002006p021644/third-date-15-december": {
       "at": "2026-12-29T01:04:34Z",
@@ -32326,7 +32338,10 @@
     "6566": "/decam-archive-32-tnos-landi",
     "6567": "/tic-116158958-two-planets",
     "6568": "/23-nearby-red-dwarf-systems-first-distances#followup-fourteen-more-near-systems",
-    "6569": "/shaya-olling-2011-wide-companions-gaia-dr4"
+    "6569": "/shaya-olling-2011-wide-companions-gaia-dr4",
+    "6570": "/seven-distant-objects-coias-tracklets",
+    "6571": "/oppenheimer-2001-white-dwarfs-gaia-dr4",
+    "6572": "/roman-1046-four-eclipsing-pairs#followup-eb2-second-eclipse"
   },
   "verifications": {
     "jws059": [
