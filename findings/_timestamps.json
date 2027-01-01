@@ -21806,6 +21806,10 @@
       "at": "2027-01-01T02:19:24Z",
       "sha": "440e6e1"
     },
+    "toi-1943-hot-neptune-mass/own-dips-and-speeds-confirm-the-planet": {
+      "at": "2027-01-01T02:49:02Z",
+      "sha": "65f80c9"
+    },
     "toi-2357-puffy-planet-mass/own-dip-fit-makes-the-planet-puffier": {
       "at": "2027-01-01T01:49:12Z",
       "sha": "cd96a70"
@@ -30037,7 +30041,9 @@
     "6219": "/roman-1098-stare-eclipsing-candidates",
     "6220": "/ngc-253-hsc-73317313-fade#followup-independent-analysis-failed-supernova",
     "6221": "/likely-six-solar-mass-black-hole",
-    "6222": "/gct0010#followup-ztf-cutout-mask-audit"
+    "6222": "/gct0010#followup-ztf-cutout-mask-audit",
+    "6223": "/ucac2-9255556-heaviest-neutron-star-or-lightest-black-hole",
+    "6224": "/toi-1943-hot-neptune-mass#followup-own-dips-and-speeds-confirm-the-planet"
   },
   "verifications": {
     "jws059": [
