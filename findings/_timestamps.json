@@ -1324,6 +1324,10 @@
       "at": "2026-12-29T08:30:00Z",
       "sha": "356d724"
     },
+    "cosmic-rays-earthquakes-after-2018": {
+      "at": "2027-01-01T16:33:04Z",
+      "sha": "739516e"
+    },
     "cosmos-6087-z845-nirspec-rescue": {
       "at": "2026-12-29T23:05:49Z",
       "sha": "8967b15"
@@ -31160,7 +31164,8 @@
     "6414": "/swift-burst-table-seven-wrong-rows",
     "6415": "/tess-independent-search-planet-candidates-2026",
     "6416": "/cassiopeia-1612-schedir",
-    "6417": "/koi-4193-94d#followup-no-grazing-star-on-a-round-orbit"
+    "6417": "/koi-4193-94d#followup-no-grazing-star-on-a-round-orbit",
+    "6418": "/cosmic-rays-earthquakes-after-2018"
   },
   "verifications": {
     "jws059": [
