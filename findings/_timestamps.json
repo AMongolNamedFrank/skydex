@@ -816,6 +816,10 @@
       "at": "2026-12-25T23:57:27Z",
       "sha": "ab6b91b"
     },
+    "ax-j1754-177-hz-pulsar": {
+      "at": "2027-01-01T02:04:41Z",
+      "sha": "20b206a"
+    },
     "ax0061-six-nights-beyond-neptune": {
       "at": "2026-12-28T02:56:59Z",
       "sha": "df22b09"
@@ -30018,7 +30022,8 @@
     "6212": "/sfjc-archival-tno-precoveries",
     "6213": "/bd-07-3537-third-star",
     "6214": "/toi-2357-puffy-planet-mass#followup-own-dip-fit-makes-the-planet-puffier",
-    "6215": "/tess-blind-binary-asteroid-census"
+    "6215": "/tess-blind-binary-asteroid-census",
+    "6216": "/ax-j1754-177-hz-pulsar"
   },
   "verifications": {
     "jws059": [
