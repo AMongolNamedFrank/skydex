@@ -7584,6 +7584,10 @@
       "at": "2026-12-13T16:30:00Z",
       "sha": "2d00319"
     },
+    "igr-j17361-201-hz-pulsar": {
+      "at": "2027-01-01T04:01:04Z",
+      "sha": "5352c76"
+    },
     "igwn-o4bc-113h-multiphysics-bbh-null-and-s240813d-audit": {
       "at": "2026-12-22T05:11:22Z",
       "sha": "1ecf26b"
@@ -30105,7 +30109,10 @@
     "6235": "/jgt31158",
     "6236": "/roman-j052048-692819-flare-candidate",
     "6237": "/f-star-month-long-outbursts",
-    "6238": "/toi-6618-likely-brown-dwarf#followup-dips-and-speeds-agree-on-a-brown-dwarf"
+    "6238": "/toi-6618-likely-brown-dwarf#followup-dips-and-speeds-agree-on-a-brown-dwarf",
+    "6239": "/contact-binary-timing-cycles-gaia-dr4",
+    "6240": "/igr-j17361-201-hz-pulsar",
+    "6241": "/sdss-dr20-compact-binaries-vlass41-racs-radio-transients#followup-nights-with-shifted-speeds"
   },
   "verifications": {
     "jws059": [
