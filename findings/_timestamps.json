@@ -20550,6 +20550,10 @@
       "at": "2027-01-01T09:58:45Z",
       "sha": "0b94615"
     },
+    "kondojiro-carbon-dioxide-june-2025/wise-saw-a-glow-in-2014-and-2015": {
+      "at": "2027-01-01T14:48:33Z",
+      "sha": "9f143aa"
+    },
     "kuv-21168-7338/the-drop-is-real-and-has-not-repeated-after-seven-years": {
       "at": "2026-12-30T13:28:58Z",
       "sha": "1068e59"
@@ -24176,6 +24180,9 @@
     ],
     "kondojiro-carbon-dioxide-june-2025/how-rare-are-such-leaks": [
       "findings/followups/kondojiro-carbon-dioxide-june-2025/assets/how-rare-are-such-leaks/dots.webp"
+    ],
+    "kondojiro-carbon-dioxide-june-2025/wise-saw-a-glow-in-2014-and-2015": [
+      "findings/followups/kondojiro-carbon-dioxide-june-2025/assets/wise-saw-a-glow-in-2014-and-2015/glow.webp"
     ],
     "lens-first-silent-lensed-grb-search/full54-allsky-extension": [
       "findings/followups/lens-first-silent-lensed-grb-search/assets/full54-allsky-extension/fig_full54_extension.webp"
@@ -31029,7 +31036,8 @@
     "6387": "/koi-2275-16d#followup-dip-is-on-the-star-with-a-hint-of-an-offset",
     "6388": "/tic-364393119-30d",
     "6389": "/tic-235271735-two-transits",
-    "6390": "/gaia-dr4-13-ultracool-companions-missing-from-lists"
+    "6390": "/gaia-dr4-13-ultracool-companions-missing-from-lists",
+    "6391": "/kondojiro-carbon-dioxide-june-2025"
   },
   "verifications": {
     "jws059": [
