@@ -1,0 +1,5 @@
+star,ra_deg,dec_deg,f146_ab,brighter_neighbour_ab,neighbour_distance_arcsec,dips_seen,scatter_pct,likely_orbit_h,note
+A,80.316725,-69.524907,23.89,23.14,0.47,1,4.4,,one whole dip
+B,80.296832,-69.541173,23.14,22.62,0.44,1,3.0,,one whole dip
+C,80.283154,-69.541594,23.18,22.13,0.29,2,3.0,16.49,two dips 16.5 h apart; orbit could be twice that
+D,80.297803,-69.538927,23.46,20.93,0.54,3,3.7,18.6,dips 9.3 h apart with alternating depth; the third is cut by the end of the data
