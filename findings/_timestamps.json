@@ -17918,6 +17918,10 @@
       "at": "2026-12-11T06:53:08Z",
       "sha": "71fed35"
     },
+    "epic-201115061-7d/all-eight-dips-confirmed-with-neighbour-stars": {
+      "at": "2027-01-01T11:56:31Z",
+      "sha": "a3d5738"
+    },
     "erass-j064449-gaia-dr4-decam-tde/superseded-by-allsky-triad": {
       "at": "2026-12-15T04:44:56Z",
       "sha": "d17a857"
@@ -30841,7 +30845,8 @@
     "6339": "/epic-201231402-6d",
     "6340": "/gaia-dr4-70-star-groups",
     "6341": "/jwst-miri-mrs-15nh3-ydwarf-candidates",
-    "6342": "/gct-archive-407-tnos"
+    "6342": "/gct-archive-407-tnos",
+    "6343": "/epic-201115061-7d#followup-all-eight-dips-confirmed-with-neighbour-stars"
   },
   "verifications": {
     "jws059": [
