@@ -278,6 +278,8 @@ reproduce:
     label: Fixed contrasts, splits and artificial sources
   - path: findings/code/uranus-subaru-2008-2024/d101_controls.csv
     label: D101 forward and reversed contrasts at 2,048 displacements
+  - path: findings/code/uranus-subaru-2008-2024/d101_motion.csv
+    label: D101 and u24108b fits at 48 displaced positions
   - path: findings/code/uranus-subaru-2008-2024/d101_check.py
     label: Recount the D101 holdouts and common controls
   - path: findings/code/uranus-subaru-2008-2024/check.py
@@ -365,6 +367,8 @@ I tracked each orbit through 36 Subaru exposures on November 27, 2024. I left th
 
 ### D101 and the 746-day alternative
 
+I also moved the four u24108b positions to 48 other places on the sky and refitted each path to D101. One shifted path fitted the ten positions better. When I used the motion measured within each night as well, the real track ranked first. Its χ² was 14.30, compared with 19.69 for the best shifted track. The lead narrowed when I increased the assumed errors. These controls test chance matches to this candidate.
+
 A longer orbit can fit a short arc almost as well. I used the three September 2008 nights and one provisional position from November 27, 2024, then held both December nights out of the fit. The training χ² values were 4.89 for D101 and 4.89 and 6.12 for two solutions near 746 days. Each fit had eight degrees of freedom.
 
 | Withheld night | D101 error | D101 contrast | Longer orbit A | Longer orbit B |
@@ -389,6 +393,8 @@ September 1 was the best lead in 2002. It weakened after sky subtraction. I adde
 For each season in the [2004 and 2007 stacks](https://github.com/dexes-org/skydex/blob/main/findings/assets/uranus-subaru-2008-2024/season-tests.png), I shifted both nights together and compared the weaker night. For u24112b and u24116a, none of 1,595–2,048 usable shifts per test matched the predicted location. These overlapping controls measure local contrast. The [test notes](https://github.com/dexes-org/skydex/blob/main/findings/code/uranus-subaru-2008-2024/tests.md) give the split results and limits.
 
 ## Corrections
+
+2027-01-01 UTC. Added the u24108b motion comparison at 48 sky displacements and the limits of the native Find_Orb check. The reference orbit and astrometry are unchanged.
 
 2027-01-01 UTC. Added the D101 comparison with two solutions near 746 days and the withheld December tests. The original four reference orbits and candidate status are unchanged.
 
