@@ -3368,6 +3368,10 @@
       "at": "2027-01-01T04:30:43Z",
       "sha": "30d86ef"
     },
+    "euclid-dr1-13-more-ultracool-companions": {
+      "at": "2027-01-01T07:36:52Z",
+      "sha": "a78a826"
+    },
     "euclid-dr1-beta0-13-distant-tnos": {
       "at": "2026-12-11T19:49:22Z",
       "sha": "0ae3be5"
@@ -30294,7 +30298,8 @@
     "6274": "/cd-31-1974-t6-brown-dwarf-companion",
     "6275": "/cd-31-1974-t6-brown-dwarf-companion",
     "6276": "/tess-toi-2824-3062-eclipse-sources#followup-neighbours-explain-all-the-lost-light",
-    "6277": "/ax-j1754-177-hz-pulsar"
+    "6277": "/ax-j1754-177-hz-pulsar",
+    "6278": "/euclid-dr1-13-more-ultracool-companions"
   },
   "verifications": {
     "jws059": [
