@@ -1,0 +1,112 @@
+samples 60 epochs 42 missing 81 close to Ca 0
+
+Sequential frequency search. Each row removes the leading term of the previous row.
+Calcium pixels 145
+  periods in days, in descending order of power 52.977353 3.052630 1.418871 1.526735
+  periods in days, in descending order of power 3.052880 1.526672 1.070227 1.571926
+  periods in days, in descending order of power 1.526672 1.571859 2.712699 1.064313
+Other pixels 741
+  periods in days, in descending order of power 52.977353 6.557768 5.134036 1.418980
+  periods in days, in descending order of power 1.526735 3.052880 1.484484 1.571926
+  periods in days, in descending order of power 3.053382 1.309326 1.619874 9.454952
+
+Velocity coefficients in km/s. Rows are A, B and C. Columns give the constant, then the cosine and sine for the fast term, slow term and second harmonic of the slow term.
+Calcium line 850.035 nm
+Early 40 transits
+[[-22.113  73.138   1.201 -23.44   -1.983   5.483  -5.708]
+ [-20.796 -84.287   0.724 -22.683  -4.235   5.349  -6.395]
+ [-21.579   1.587  -0.328  46.701   0.112 -10.713  10.588]]
+Late 20 transits
+[[-20.996  72.013  -0.158 -23.776   4.393   4.216  -3.527]
+ [-19.474 -83.751  -0.035 -21.367   7.71   -2.45   -8.82 ]
+ [-22.054  -3.258  -0.54   42.846  -8.557  -9.043  13.059]]
+Three CCDs 56 transits
+[[-22.461  72.288   0.248 -23.709   0.158   5.362  -4.97 ]
+ [-21.768 -86.579   0.564 -21.381  -1.414   4.991  -6.486]
+ [-20.785   1.913   0.102  45.459  -2.39  -12.851  10.842]]
+All 60 transits
+[[-22.748  72.353   0.142 -24.056   0.415   5.364  -4.845]
+ [-22.197 -86.372   0.49  -21.956  -1.728   4.77   -6.693]
+ [-20.89    1.84   -0.045  45.696  -2.839 -12.198  10.365]]
+Predicted late sum of squared residuals
+  Three components 0.21635
+  Two components seeded with AB  0.81872  groups favoring full model 15/15  minimum gain omitting one group 0.52235
+  Two components seeded with AC  0.37013  groups favoring full model 15/15  minimum gain omitting one group 0.12883
+  Two components seeded with BC  0.81872  groups favoring full model 15/15  minimum gain omitting one group 0.52235
+  No slow term for AB  0.74057  groups favoring full model 15/15  minimum gain omitting one group 0.42467
+  No slow term for C  0.66454  groups favoring full model 15/15  minimum gain omitting one group 0.36848
+  No slow term for B  0.25930  groups favoring full model 10/15  minimum gain omitting one group 0.03010
+Calcium line 854.444 nm
+Early 40 transits
+[[-19.885  73.099   0.768 -22.481  -1.756   5.094  -5.989]
+ [-20.391 -88.754  -1.042 -20.215   0.63    4.691  -5.359]
+ [-20.062   0.676   0.515  45.938  -0.134 -10.944  10.941]]
+Late 20 transits
+[[-20.379  73.724  -0.463 -23.041   3.265   2.943  -5.413]
+ [-20.626 -85.839   0.689 -23.224   0.413   5.947  -4.002]
+ [-20.76   -0.986   0.53   45.094  -6.663  -8.306  10.619]]
+Three CCDs 56 transits
+[[-20.605  72.399   0.008 -22.879  -0.158   4.729  -5.824]
+ [-20.565 -86.487  -1.492 -21.631  -0.886   5.159  -4.186]
+ [-19.417   1.532   0.71   45.936  -2.596 -10.802  11.103]]
+All 60 transits
+[[-20.779  72.299  -0.067 -23.158   0.341   4.761  -5.484]
+ [-19.919 -86.721  -0.556 -20.828  -1.348   5.522  -4.776]
+ [-19.198   1.51    1.047  46.415  -2.966 -10.589  10.648]]
+Predicted late sum of squared residuals
+  Three components 0.16739
+  Two components seeded with AB  0.29536  groups favoring full model 11/15  minimum gain omitting one group 0.09761
+  Two components seeded with AC  0.29537  groups favoring full model 11/15  minimum gain omitting one group 0.09761
+  Two components seeded with BC  0.29536  groups favoring full model 11/15  minimum gain omitting one group 0.09760
+  No slow term for AB  0.59347  groups favoring full model 15/15  minimum gain omitting one group 0.35549
+  No slow term for C  0.54260  groups favoring full model 15/15  minimum gain omitting one group 0.30680
+  No slow term for B  0.20703  groups favoring full model 10/15  minimum gain omitting one group 0.02844
+Calcium line 866.452 nm
+Early 40 transits
+[[-21.747  72.163   0.416 -23.314   0.434   5.636  -6.418]
+ [-22.818 -85.151  -0.96  -23.84   -2.364   4.56   -4.94 ]
+ [-20.024   0.992  -0.327  44.584   1.345  -9.189  11.54 ]]
+Late 20 transits
+[[-21.062  74.43   -1.275 -23.443   5.716   3.066  -5.468]
+ [-19.004 -81.446   0.706 -22.728  14.405  -2.083  -5.845]
+ [-22.065  -2.658  -3.244  45.297 -10.526  -5.87   11.653]]
+Three CCDs 56 transits
+[[-21.893  72.34   -0.132 -23.498   1.754   5.72   -5.509]
+ [-23.669 -85.497  -1.555 -22.445   0.452   5.75   -5.29 ]
+ [-19.838   0.936   0.002  44.648  -0.79  -10.217  10.759]]
+All 60 transits
+[[-22.125  72.312  -0.286 -23.81    2.098   5.692  -5.225]
+ [-23.73  -85.472  -1.427 -22.4     0.261   5.837  -5.415]
+ [-19.609   0.967   0.196  45.092  -1.104 -10.02   10.41 ]]
+Predicted late sum of squared residuals
+  Three components 0.19126
+  Two components seeded with AB  0.38882  groups favoring full model 15/15  minimum gain omitting one group 0.16842
+  Two components seeded with AC  0.38881  groups favoring full model 15/15  minimum gain omitting one group 0.16842
+  Two components seeded with BC  0.38882  groups favoring full model 15/15  minimum gain omitting one group 0.16842
+  No slow term for AB  0.72473  groups favoring full model 15/15  minimum gain omitting one group 0.43860
+  No slow term for C  0.69023  groups favoring full model 15/15  minimum gain omitting one group 0.41161
+  No slow term for B  0.24957  groups favoring full model 14/15  minimum gain omitting one group 0.04188
+
+Weak lines selected in 18 Sco
+Rest wavelengths in nm [847.071 851.641 852.901 855.912 858.461 860.117 861.415 862.395 865.082
+ 869.098]
+Component A was isolated by >80 km/s in 24 transits (10 late)
+Component B was isolated by >80 km/s in 20 transits (3 late)
+Component C was isolated by >80 km/s in 0 transits (0 late)
+Line depths fitted on early transits, in thousandths, for A, B and C [[30.433 16.856 19.55 ]
+ [27.631 17.308 16.207]
+ [10.955  8.271 12.804]
+ [35.529 19.131 20.397]
+ [13.613 13.447  4.277]
+ [ 9.416  4.39   8.023]
+ [22.114 14.455  7.543]
+ [11.969  8.728  9.127]
+ [42.7   22.391 28.128]
+ [39.419 23.865 28.054]]
+Three components, late loss 1.67801
+Ca binary free widths, late loss 1.79352, gain 0.11551, groups favoring three 11/15, minimum gain omitting one group 0.09108
+Ca binary common widths, late loss 1.80750, gain 0.12949, groups favoring three 14/15, minimum gain omitting one group 0.10541
+Using only AB, late loss 1.84360, gain 0.16559, groups favoring three 15/15, minimum gain omitting one group 0.14444
+Using only AC, late loss 1.82693, gain 0.14892, groups favoring three 14/15, minimum gain omitting one group 0.13114
+Using only BC, late loss 2.06527, gain 0.38726, groups favoring three 15/15, minimum gain omitting one group 0.34310
+Line depths refitted for every later spectrum. Two components with free widths 1.56974, with fixed widths 1.56771, three components 1.47179.
