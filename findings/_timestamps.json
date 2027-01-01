@@ -11268,6 +11268,10 @@
       "at": "2026-12-29T14:43:16Z",
       "sha": "966af04"
     },
+    "roman-j052048-692819-flare-candidate": {
+      "at": "2027-01-01T03:16:40Z",
+      "sha": "ac3dba0"
+    },
     "roman-j052051-691151-pulsating-white-dwarf-candidate": {
       "at": "2026-12-11T23:30:02Z",
       "sha": "8694238"
@@ -30049,7 +30053,8 @@
     "6223": "/ucac2-9255556-heaviest-neutron-star-or-lightest-black-hole",
     "6224": "/toi-1943-hot-neptune-mass#followup-own-dips-and-speeds-confirm-the-planet",
     "6225": "/roman-1028-red-star-two-hour-variation",
-    "6226": "/pa30-sn1181-jwst-miri-velocity-resolved-ionization"
+    "6226": "/pa30-sn1181-jwst-miri-velocity-resolved-ionization",
+    "6227": "/roman-j052048-692819-flare-candidate"
   },
   "verifications": {
     "jws059": [
