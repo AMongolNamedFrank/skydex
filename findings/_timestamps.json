@@ -20082,6 +20082,10 @@
       "at": "2026-12-31T11:05:05Z",
       "sha": "c7e009d"
     },
+    "kondojiro-carbon-dioxide-june-2025/how-rare-are-such-leaks": {
+      "at": "2027-01-01T09:58:45Z",
+      "sha": "0b94615"
+    },
     "kuv-21168-7338/the-drop-is-real-and-has-not-repeated-after-seven-years": {
       "at": "2026-12-30T13:28:58Z",
       "sha": "1068e59"
@@ -23665,6 +23669,9 @@
     ],
     "kic-9632829-self-lensing-binaries/joint-model-and-verdict": [
       "findings/followups/kic-9632829-self-lensing-binaries/assets/joint-model-and-verdict/figure.webp"
+    ],
+    "kondojiro-carbon-dioxide-june-2025/how-rare-are-such-leaks": [
+      "findings/followups/kondojiro-carbon-dioxide-june-2025/assets/how-rare-are-such-leaks/dots.webp"
     ],
     "lens-first-silent-lensed-grb-search/full54-allsky-extension": [
       "findings/followups/lens-first-silent-lensed-grb-search/assets/full54-allsky-extension/fig_full54_extension.webp"
@@ -30432,7 +30439,8 @@
     "6301": "/radio-sources-of-1986-beside-sun-like-stars",
     "6302": "/hd-38283-b-not-seen-by-harps#followup-older-telescope-makes-yearly-waves-in-other-stars",
     "6303": "/don-quixote-carbon-dioxide-at-4-au",
-    "6304": "/at-2025xvc-lmc-nova-spherex-dust-formation"
+    "6304": "/at-2025xvc-lmc-nova-spherex-dust-formation",
+    "6305": "/kondojiro-carbon-dioxide-june-2025#followup-how-rare-are-such-leaks"
   },
   "verifications": {
     "jws059": [
