@@ -21414,6 +21414,10 @@
       "at": "2026-12-22T05:28:54Z",
       "sha": "281d501"
     },
+    "tess-toi-2824-3062-eclipse-sources/neighbours-explain-all-the-lost-light": {
+      "at": "2027-01-01T07:25:53Z",
+      "sha": "3ad4fc2"
+    },
     "tess-toi-4844-source-and-depth/the-wrong-light-share-is-real-and-rare": {
       "at": "2026-12-30T22:25:46Z",
       "sha": "c626dd3"
@@ -30288,7 +30292,8 @@
     "6272": "/hd-197906-inner-pair#followup-three-stars-confirmed-and-weighed",
     "6273": "/lithium-rich-halo-stars",
     "6274": "/cd-31-1974-t6-brown-dwarf-companion",
-    "6275": "/cd-31-1974-t6-brown-dwarf-companion"
+    "6275": "/cd-31-1974-t6-brown-dwarf-companion",
+    "6276": "/tess-toi-2824-3062-eclipse-sources#followup-neighbours-explain-all-the-lost-light"
   },
   "verifications": {
     "jws059": [
