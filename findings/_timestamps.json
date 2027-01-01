@@ -3592,6 +3592,10 @@
       "at": "2026-12-29T14:10:02Z",
       "sha": "4c8131f"
     },
+    "epic-246065013-6d": {
+      "at": "2027-01-01T12:13:23Z",
+      "sha": "cdba213"
+    },
     "epic-247409339-second-planet-candidate": {
       "at": "2026-12-26T10:52:32Z",
       "sha": "8b69dd5"
@@ -30864,7 +30868,8 @@
     "6343": "/epic-201115061-7d#followup-all-eight-dips-confirmed-with-neighbour-stars",
     "6344": "/gaia-dr4-13-ultracool-companions-missing-from-lists",
     "6345": "/gaia-dr4-bh-impostor-triples#followup-three-stellar-spectra",
-    "6346": "/hydrogen-cloud-like-the-blue-ring-nebula"
+    "6346": "/hydrogen-cloud-like-the-blue-ring-nebula",
+    "6347": "/epic-246065013-6d"
   },
   "verifications": {
     "jws059": [
