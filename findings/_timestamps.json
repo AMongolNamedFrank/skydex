@@ -5736,6 +5736,10 @@
       "at": "2027-01-01T05:16:19Z",
       "sha": "1fb220c"
     },
+    "gaia-dr4-four-southern-galah-skymapper-dark-companions": {
+      "at": "2027-01-01T05:23:54Z",
+      "sha": "426e6ec"
+    },
     "gaia-dr4-four-uncataloged-extreme-outbursts": {
       "at": "2026-12-28T08:10:56Z",
       "sha": "ca6dcaa"
@@ -30202,6 +30206,7 @@
     "6245": "/ht-lup-faded-in-the-1940s",
     "6246": "/ceres-water-vapour-jwst-2023",
     "6247": "/berdyayev-and-17-hidden-asteroid-pairs",
+    "6248": "/gaia-dr4-four-southern-galah-skymapper-dark-companions",
     "6250": "/swift-j1922-443-hz-pulsar#followup-photon-audit",
     "6251": "/igr-j17361-201-hz-pulsar#followup-own-code-finds-the-same-pulsar",
     "6252": "/ax-j1754-177-hz-pulsar#followup-own-code-finds-the-same-pulsar",
