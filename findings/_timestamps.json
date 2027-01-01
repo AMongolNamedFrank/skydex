@@ -12880,6 +12880,10 @@
       "at": "2026-12-30T02:55:38Z",
       "sha": "46fc601"
     },
+    "sb9-grades-against-gaia-dr4": {
+      "at": "2027-01-01T17:18:13Z",
+      "sha": "f0c4630"
+    },
     "sculptor-outer-halo-five-model-ippp-dwarf-limits": {
       "at": "2026-12-19T15:33:36Z",
       "sha": "8594cfc"
@@ -31225,7 +31229,8 @@
     "6433": "/ten-new-members-young-clusters-close-doubles",
     "6434": "/v393-carinae-orbit-gaia-dr4",
     "6435": "/ned-d-distance-column-65-rows",
-    "6436": "/omega-cen-outskirts-erass3-xray-null"
+    "6436": "/omega-cen-outskirts-erass3-xray-null",
+    "6437": "/sb9-grades-against-gaia-dr4"
   },
   "verifications": {
     "jws059": [
