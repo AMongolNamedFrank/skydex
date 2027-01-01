@@ -1,0 +1,11 @@
+key,filename,bytes,sha256,url
+visit1,dr8_v1.0_622409104.fits.gz,328540,d997b061f58e4d11958b04a930bb5875d6ce17a5b684195bc80a3b480bce1299,https://www.lamost.org/dr8/v1.0/medspectrum/fits/622409104
+visit2,dr8_v1.0_622510078.fits.gz,331352,3289cb1fe605a1eb79949f09ff511927262241e05c07f1b4f5ad75daa000693c,https://www.lamost.org/dr8/v1.0/medspectrum/fits/622510078
+visit3,dr8_v1.0_684410146.fits.gz,331331,acca52cefb6c75a5eaa9eeaeafa4b4ee8e6a894acde615992c0b5cb9a1d10283,https://www.lamost.org/dr8/v1.0/medspectrum/fits/684410146
+solar,iag_telfree_solaratlas.fits,11658240,2ddd21b78582a7cb2efaf32ff41c98696c941cacf1a8de4cae5a4cd9d0794546,https://zenodo.org/api/records/3598136/files/iag_telfree_solaratlas.fits/content
+wave,WAVE_PHOENIX-ACES-AGSS-COND-2011.fits,12556800,9befb317a6d37bf8cf031e9ef1ba8a942f2f13786c953348f437aaffadf60f73,https://phoenix.astro.physik.uni-goettingen.de/data/HiResFITS/WAVE_PHOENIX-ACES-AGSS-COND-2011.fits
+5800,lte05800-4.50-0.0.PHOENIX-ACES-AGSS-COND-2011-HiRes.fits,6287040,cf182e56ee493b722f376f2a53a50ced00ed5e17898374aa29522ab48b9f95d3,https://phoenix.astro.physik.uni-goettingen.de/data/HiResFITS/PHOENIX-ACES-AGSS-COND-2011/Z-0.0/lte05800-4.50-0.0.PHOENIX-ACES-AGSS-COND-2011-HiRes.fits
+6600,lte06600-4.00-0.0.PHOENIX-ACES-AGSS-COND-2011-HiRes.fits,6287040,365005662afe6026258168c6ab8752e82ad7f4bac8d2ed0193427a2fedecb159,https://phoenix.astro.physik.uni-goettingen.de/data/HiResFITS/PHOENIX-ACES-AGSS-COND-2011/Z-0.0/lte06600-4.00-0.0.PHOENIX-ACES-AGSS-COND-2011-HiRes.fits
+7000,lte07000-4.00-0.0.PHOENIX-ACES-AGSS-COND-2011-HiRes.fits,6287040,1b16e0809316fea145e3e6cb0eb3ba37722401aee5e3177a7ce1aea8a243bc90,https://phoenix.astro.physik.uni-goettingen.de/data/HiResFITS/PHOENIX-ACES-AGSS-COND-2011/Z-0.0/lte07000-4.00-0.0.PHOENIX-ACES-AGSS-COND-2011-HiRes.fits
+6200,lte06200-4.00-0.0.PHOENIX-ACES-AGSS-COND-2011-HiRes.fits,6287040,e3e63e7c729bae8fc5571cc0979a24c5fd8fdba104df23c54405fce849194cd8,https://phoenix.astro.physik.uni-goettingen.de/data/HiResFITS/PHOENIX-ACES-AGSS-COND-2011/Z-0.0/lte06200-4.00-0.0.PHOENIX-ACES-AGSS-COND-2011-HiRes.fits
+5400,lte05400-4.50-0.0.PHOENIX-ACES-AGSS-COND-2011-HiRes.fits,6287040,a05f2f5d84855a321bf044c2134fbd3ffbe5bbb84215aa2e58a2130236fc5f79,https://phoenix.astro.physik.uni-goettingen.de/data/HiResFITS/PHOENIX-ACES-AGSS-COND-2011/Z-0.0/lte05400-4.50-0.0.PHOENIX-ACES-AGSS-COND-2011-HiRes.fits

@@ -1,0 +1,7 @@
+utc,http,bytes,sha256,url,file
+2027-01-01T08:33:22.108454+00:00,200,590167,c9e37e4cac5c780c3af4025b1a790feac88d2e0509a1aa2561a505b64ce29a93,https://asassn-v3.ifa.hawaii.edu/v3/stars/9872439/lc?format=csv&product=sub_ref,9872439_sub_ref.csv
+2027-01-01T08:33:25.560525+00:00,200,311935,47ad4e52c6fb1760bbad691ca3c6e8859ada5f36483f07e954d44e78b9bef93a,https://asassn-v3.ifa.hawaii.edu/v3/stars/9872439/lc?format=csv,9872439_default.csv
+2027-01-01T08:33:30.271800+00:00,200,1607219,f75008173619649391ed0ed5cc1f6299544493bb2ba0fc305afc053d06cdbe01,https://asassn-v3.ifa.hawaii.edu/v3/stars/30110733/lc?format=csv&product=sub_ref,30110733_sub_ref.csv
+2027-01-01T08:33:35.218132+00:00,200,808680,8ff992f217f83afb96ad3c007bca195463afd6af72a5365373fee78a2cdd9e49,https://asassn-v3.ifa.hawaii.edu/v3/stars/30110733/lc?format=csv,30110733_default.csv
+2027-01-01T08:33:39.613713+00:00,200,571918,7c653de01939a4c8a89f950b357dc0ac9adb5fbcae3c430376929c5c871ef832,https://asassn-v3.ifa.hawaii.edu/v3/stars/9016652/lc?format=csv&product=sub_ref,9016652_sub_ref.csv
+2027-01-01T08:33:42.721779+00:00,200,311576,106cc54588885a099f990ffc3806559bda4deb66e36abce7c3c55b23003b2c5b,https://asassn-v3.ifa.hawaii.edu/v3/stars/9016652/lc?format=csv,9016652_default.csv
