@@ -21874,6 +21874,10 @@
       "at": "2026-12-29T21:50:46Z",
       "sha": "81cd041"
     },
+    "toi-6618-likely-brown-dwarf/dips-and-speeds-agree-on-a-brown-dwarf": {
+      "at": "2027-01-01T03:56:14Z",
+      "sha": "27552bf"
+    },
     "tootie-dec2014-c33/decam-trail-remeasurement": {
       "at": "2026-12-16T22:49:20Z",
       "sha": "8e7d3a9"
@@ -30099,7 +30103,9 @@
     "6233": "/hl-del-outbursts-harvard",
     "6234": "/ceres-water-vapour-jwst-2023",
     "6235": "/jgt31158",
-    "6236": "/roman-j052048-692819-flare-candidate"
+    "6236": "/roman-j052048-692819-flare-candidate",
+    "6237": "/f-star-month-long-outbursts",
+    "6238": "/toi-6618-likely-brown-dwarf#followup-dips-and-speeds-agree-on-a-brown-dwarf"
   },
   "verifications": {
     "jws059": [
