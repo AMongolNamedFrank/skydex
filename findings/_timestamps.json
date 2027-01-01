@@ -4628,6 +4628,10 @@
       "at": "2026-12-20T21:34:11Z",
       "sha": "f65d20d"
     },
+    "gaia-dr4-13-ultracool-companions-missing-from-lists": {
+      "at": "2027-01-01T12:02:00Z",
+      "sha": "c710b6d"
+    },
     "gaia-dr4-1328877935244212608-dark-companion": {
       "at": "2026-12-21T08:17:47Z",
       "sha": "90ab6c0"
@@ -30846,7 +30850,8 @@
     "6340": "/gaia-dr4-70-star-groups",
     "6341": "/jwst-miri-mrs-15nh3-ydwarf-candidates",
     "6342": "/gct-archive-407-tnos",
-    "6343": "/epic-201115061-7d#followup-all-eight-dips-confirmed-with-neighbour-stars"
+    "6343": "/epic-201115061-7d#followup-all-eight-dips-confirmed-with-neighbour-stars",
+    "6344": "/gaia-dr4-13-ultracool-companions-missing-from-lists"
   },
   "verifications": {
     "jws059": [
