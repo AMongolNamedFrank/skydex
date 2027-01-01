@@ -8564,6 +8564,10 @@
       "at": "2026-12-16T20:21:06Z",
       "sha": "5a1326c"
     },
+    "jwst-miri-mrs-15nh3-ydwarf-candidates": {
+      "at": "2027-01-01T11:48:05Z",
+      "sha": "4b1e428"
+    },
     "jwst-mirror-dents-dated": {
       "at": "2026-12-26T17:19:49Z",
       "sha": "7ecd3a6"
@@ -30835,7 +30839,8 @@
     "6337": "/ztf-j013603-eclipsing-binary",
     "6338": "/ztf-j212737-eclipsing-binary",
     "6339": "/epic-201231402-6d",
-    "6340": "/gaia-dr4-70-star-groups"
+    "6340": "/gaia-dr4-70-star-groups",
+    "6341": "/jwst-miri-mrs-15nh3-ydwarf-candidates"
   },
   "verifications": {
     "jws059": [
