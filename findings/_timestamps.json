@@ -21782,6 +21782,10 @@
       "at": "2026-12-30T10:43:21Z",
       "sha": "97d456b"
     },
+    "toi-2673-dense-planet-second-signal/second-signal-stays-in-step-for-470-days": {
+      "at": "2027-01-01T01:13:17Z",
+      "sha": "7bc430c"
+    },
     "toi-4336-a-b-jwst/toi-4336-a-b-background-check": {
       "at": "2026-12-11T15:57:12Z",
       "sha": "c485cc6"
@@ -29986,7 +29990,8 @@
     "6190": "/gaia-dr4-new-asteroid-rotation-periods",
     "6191": "/xmm40d#followup-decam-precovery-2013-2014",
     "6192": "/gaia-dr4-outer-belt-basalt-candidates",
-    "6193": "/kic-8583770-pulsations-from-fainter-star"
+    "6193": "/kic-8583770-pulsations-from-fainter-star",
+    "6208": "/toi-2673-dense-planet-second-signal#followup-second-signal-stays-in-step-for-470-days"
   },
   "verifications": {
     "jws059": [
