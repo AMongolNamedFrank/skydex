@@ -18930,6 +18930,10 @@
       "at": "2026-12-12T21:33:09Z",
       "sha": "2dc3790"
     },
+    "gaia-dr4-bh-impostor-triples/three-stellar-spectra": {
+      "at": "2027-01-01T12:04:02Z",
+      "sha": "37f53c1"
+    },
     "gaia-dr4-bhoi-094-dormant-bh/halpha-hidden-be-star": {
       "at": "2026-12-23T23:35:10Z",
       "sha": "b3125d9"
@@ -23621,6 +23625,9 @@
     "gaia-dr4-bh-5256805503783961472/gaia-dr4-5256805503783961472-mass-rv-sensitivity": [
       "findings/followups/gaia-dr4-bh-5256805503783961472/assets/gaia-dr4-5256805503783961472-mass-rv-sensitivity/cutout.webp",
       "findings/followups/gaia-dr4-bh-5256805503783961472/assets/gaia-dr4-5256805503783961472-mass-rv-sensitivity/hero.webp"
+    ],
+    "gaia-dr4-bh-impostor-triples/three-stellar-spectra": [
+      "findings/followups/gaia-dr4-bh-impostor-triples/assets/three-stellar-spectra/doppler.webp"
     ],
     "gaia-dr4-bhoi-094-dormant-bh/halpha-hidden-be-star": [
       "findings/followups/gaia-dr4-bhoi-094-dormant-bh/assets/halpha-hidden-be-star/figure.webp"
@@ -30851,7 +30858,8 @@
     "6341": "/jwst-miri-mrs-15nh3-ydwarf-candidates",
     "6342": "/gct-archive-407-tnos",
     "6343": "/epic-201115061-7d#followup-all-eight-dips-confirmed-with-neighbour-stars",
-    "6344": "/gaia-dr4-13-ultracool-companions-missing-from-lists"
+    "6344": "/gaia-dr4-13-ultracool-companions-missing-from-lists",
+    "6345": "/gaia-dr4-bh-impostor-triples#followup-three-stellar-spectra"
   },
   "verifications": {
     "jws059": [
