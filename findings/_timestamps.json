@@ -17150,6 +17150,10 @@
       "at": "2026-12-24T01:37:59Z",
       "sha": "a6ae241"
     },
+    "decam-archive-32-tnos-landi/sllt-g35-independent-recovery": {
+      "at": "2027-01-01T06:00:17Z",
+      "sha": "bed4390"
+    },
     "decam-archive-32-tnos-landi/sllt-z1-z4-orbits-2019": {
       "at": "2026-12-30T11:17:51Z",
       "sha": "5eb3ab3"
@@ -22739,6 +22743,9 @@
     ],
     "decam-archival-supernova-candidates/hydrogen-rich-superluminous-test": [
       "findings/followups/decam-archival-supernova-candidates/assets/hydrogen-rich-superluminous-test/figure.webp"
+    ],
+    "decam-archive-32-tnos-landi/sllt-g35-independent-recovery": [
+      "findings/followups/decam-archive-32-tnos-landi/assets/sllt-g35-independent-recovery/figure.webp"
     ],
     "decam-archive-32-tnos-landi/sllt-z1-z4-orbits-2019": [
       "findings/followups/decam-archive-32-tnos-landi/assets/sllt-z1-z4-orbits-2019/figure.webp"
@@ -30242,7 +30249,8 @@
     "6261": "/sfjc-archival-tno-precoveries",
     "6262": "/euclid-t6-t3-companions-of-red-dwarfs",
     "6263": "/tic-250367029-tiny-star-not-warm-jupiter#followup-fifth-dip-confirms-the-27-day-orbit",
-    "6264": "/zoe-pf"
+    "6264": "/zoe-pf",
+    "6265": "/decam-archive-32-tnos-landi#followup-sllt-g35-independent-recovery"
   },
   "verifications": {
     "jws059": [
