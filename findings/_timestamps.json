@@ -14692,6 +14692,10 @@
       "at": "2026-12-31T15:58:45Z",
       "sha": "df1bfdf"
     },
+    "tic-364393119-30d": {
+      "at": "2027-01-01T14:32:24Z",
+      "sha": "cccbe70"
+    },
     "tic-364590247-true-period": {
       "at": "2026-12-27T20:30:10Z",
       "sha": "2ddfec5"
@@ -31018,7 +31022,8 @@
     "6384": "/hd-200531-three-spectra",
     "6385": "/roman-j052048-692819-flare-candidate",
     "6386": "/twelve-white-dwarfs-with-very-cool-companions",
-    "6387": "/koi-2275-16d#followup-dip-is-on-the-star-with-a-hint-of-an-offset"
+    "6387": "/koi-2275-16d#followup-dip-is-on-the-star-with-a-hint-of-an-offset",
+    "6388": "/tic-364393119-30d"
   },
   "verifications": {
     "jws059": [
