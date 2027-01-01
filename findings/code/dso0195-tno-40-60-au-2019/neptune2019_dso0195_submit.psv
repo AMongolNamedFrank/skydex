@@ -1,0 +1,33 @@
+# version=2022
+# observatory
+! mpcCode W84
+# submitter
+! name F. Liao
+# observers
+! name F. Liao
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Archival data: single 120 s DECam exposures of program 2019B-1010 (field at Neptune, 2019
+! line September 1 and 2; r, i), NOIRLab Community Pipeline calibrated images (public; fetched
+! line through the Legacy Surveys DR11 sky viewer).
+! line Each row is one exposure. obsTime is the UTC mid-exposure time (shutter-open time from
+! line the image table plus half the exposure time).
+! line Positions were re-registered on Gaia DR3 stars at the epoch of each exposure. remarks
+! line give the exposure number and CCD.
+! line Magnitudes use Pan-STARRS1 stars on the same CCD.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO0195|CCD|W84|2019-09-01T02:45:35.8Z|348.180175|-5.888006|0.11|0.11|Gaia3|23.88|0.17|r|PS1_DR1|120|0.81||DECam exp 892502 CCD S2; r 120s; S/N 6.4
+DSO0195|CCD|W84|2019-09-01T03:24:10.6Z|348.179791|-5.888161|0.11|0.11|Gaia3|23.41|0.18|i|PS1_DR1|120|0.78||DECam exp 892520 CCD S2; i 120s; S/N 6.0
+DSO0195|CCD|W84|2019-09-01T03:36:35.9Z|348.179581|-5.888309|0.11|0.11|Gaia3|23.44|0.18|i|PS1_DR1|120|0.78||DECam exp 892525 CCD S2; i 120s; S/N 6.0
+DSO0195|CCD|W84|2019-09-01T04:04:17.8Z|348.179248|-5.888410|0.11|0.11|Gaia3|23.48|0.18|i|PS1_DR1|120|0.79||DECam exp 892536 CCD S2; i 120s; S/N 6.2
+DSO0195|CCD|W84|2019-09-01T04:24:11.6Z|348.179022|-5.888540|0.10|0.10|Gaia3|23.42|0.16|i|PS1_DR1|120|0.85||DECam exp 892544 CCD S2; i 120s; S/N 7.1
+DSO0195|CCD|W84|2019-09-01T04:42:38.9Z|348.178755|-5.888610|0.11|0.11|Gaia3|23.83|0.19|i|PS1_DR1|120|0.77||DECam exp 892551 CCD S2; i 120s; S/N 5.9
+DSO0195|CCD|W84|2019-09-02T02:42:49.6Z|348.162509|-5.895640|0.11|0.11|Gaia3|24.22|0.18|r|PS1_DR1|120|0.80||DECam exp 892916 CCD S2; r 120s; S/N 6.2
+DSO0195|CCD|W84|2019-09-02T03:31:35.1Z|348.161938|-5.895908|0.11|0.11|Gaia3|23.61|0.20|i|PS1_DR1|120|0.75||DECam exp 892938 CCD S2; i 120s; S/N 5.6
+DSO0195|CCD|W84|2019-09-02T03:41:31.4Z|348.161831|-5.896039|0.11|0.11|Gaia3|23.54|0.18|i|PS1_DR1|120|0.78||DECam exp 892942 CCD S2; i 120s; S/N 6.0
+DSO0195|CCD|W84|2019-09-02T04:01:23.3Z|348.161574|-5.896087|0.11|0.11|Gaia3|23.78|0.19|i|PS1_DR1|120|0.77||DECam exp 892950 CCD S2; i 120s; S/N 5.8
