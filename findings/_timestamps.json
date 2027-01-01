@@ -7272,6 +7272,10 @@
       "at": "2026-12-13T21:42:45Z",
       "sha": "7a014c2"
     },
+    "hd-38283-b-not-seen-by-harps": {
+      "at": "2027-01-01T08:51:18Z",
+      "sha": "8befbb5"
+    },
     "hd-39979-companion-mass-gaia-dr4": {
       "at": "2026-12-31T18:45:28Z",
       "sha": "f825b67"
@@ -13747,6 +13751,10 @@
     "tic-163618403-01": {
       "at": "2026-12-27T10:02:47Z",
       "sha": "d16495d"
+    },
+    "tic-165793290-triple": {
+      "at": "2027-01-01T08:52:15Z",
+      "sha": "61b9746"
     },
     "tic-166760940": {
       "at": "2026-12-13T05:19:12Z",
@@ -30369,7 +30377,9 @@
     "6288": "/euclid-dr1-12-ultracool-companions",
     "6289": "/hd-16167-12d",
     "6290": "/2017-sl25-vst-recovery",
-    "6291": "/gaia-dr4-eleven-lensed-quasar-time-delays-h0#followup-false-alarms-from-4000-random-pairs"
+    "6291": "/gaia-dr4-eleven-lensed-quasar-time-delays-h0#followup-false-alarms-from-4000-random-pairs",
+    "6292": "/hd-38283-b-not-seen-by-harps",
+    "6293": "/tic-165793290-triple"
   },
   "verifications": {
     "jws059": [
