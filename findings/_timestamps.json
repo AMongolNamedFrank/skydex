@@ -21406,6 +21406,10 @@
       "at": "2026-12-16T22:48:42Z",
       "sha": "a9977eb"
     },
+    "tess-independent-search-2-more-candidates-2027/all-dips-confirmed-and-no-heavy-companion": {
+      "at": "2027-01-01T08:21:45Z",
+      "sha": "7db124e"
+    },
     "tess-independent-search-planet-candidates-2026/eight-candidates-checked": {
       "at": "2026-12-31T21:49:47Z",
       "sha": "43c7e41"
@@ -30329,7 +30333,8 @@
     "6281": "/two-giants-hidden-by-spinning-discs#followup-turning-gas-confirmed-and-fits-the-mass",
     "6282": "/dso0749-steep-tno-47-au-2006#followup-same-body-as-dso0740",
     "6283": "/hd-108236-b-c-same-mass",
-    "6284": "/one-orbit-for-two-names-beyond-neptune"
+    "6284": "/one-orbit-for-two-names-beyond-neptune",
+    "6285": "/tess-independent-search-2-more-candidates-2027#followup-all-dips-confirmed-and-no-heavy-companion"
   },
   "verifications": {
     "jws059": [
