@@ -20514,6 +20514,10 @@
       "at": "2026-12-30T20:39:19Z",
       "sha": "5cd3d86"
     },
+    "koi-2275-16d/dip-is-on-the-star-with-a-hint-of-an-offset": {
+      "at": "2027-01-01T14:22:29Z",
+      "sha": "5907f53"
+    },
     "koi-3226-4d/dip-confirmed-shallow-first-year-mostly-fades": {
       "at": "2026-12-31T11:05:11Z",
       "sha": "575b201"
@@ -31013,7 +31017,8 @@
     "6383": "/hd-27562-inner-pair",
     "6384": "/hd-200531-three-spectra",
     "6385": "/roman-j052048-692819-flare-candidate",
-    "6386": "/twelve-white-dwarfs-with-very-cool-companions"
+    "6386": "/twelve-white-dwarfs-with-very-cool-companions",
+    "6387": "/koi-2275-16d#followup-dip-is-on-the-star-with-a-hint-of-an-offset"
   },
   "verifications": {
     "jws059": [
