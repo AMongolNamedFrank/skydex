@@ -16970,6 +16970,10 @@
       "at": "2026-12-29T00:42:32Z",
       "sha": "70d016d"
     },
+    "abell370-giant-arc-variable-sources-jwst/go7345-o102-blind-prospective-confirmation": {
+      "at": "2027-01-01T11:07:20Z",
+      "sha": "1598211"
+    },
     "alfalfa-lsdr10-hi-udgs-and-dark-halos/agc-219134-stream": {
       "at": "2026-12-25T05:33:41Z",
       "sha": "04f422e"
@@ -22810,6 +22814,9 @@
     ],
     "5xmm-j174117-301637-hot-iron-line/line-already-there-in-2008-and-2009": [
       "findings/followups/5xmm-j174117-301637-hot-iron-line/assets/line-already-there-in-2008-and-2009/iron-line-2008-2009.webp"
+    ],
+    "abell370-giant-arc-variable-sources-jwst/go7345-o102-blind-prospective-confirmation": [
+      "findings/followups/abell370-giant-arc-variable-sources-jwst/assets/go7345-o102-blind-prospective-confirmation/fig_o102_blind_prospective_confirmation.webp"
     ],
     "alfalfa-lsdr10-hi-udgs-and-dark-halos/agc-219134-stream": [
       "findings/followups/alfalfa-lsdr10-hi-udgs-and-dark-halos/assets/agc-219134-stream/field.webp",
@@ -30501,7 +30508,8 @@
     "6322": "/sfjc-archival-tnos",
     "6323": "/tic-165793290-triple#followup-older-light-pins-the-period-near-2460-days",
     "6324": "/decam-archive-32-tnos-landi",
-    "6325": "/epic-201115061-7d"
+    "6325": "/epic-201115061-7d",
+    "6327": "/abell370-giant-arc-variable-sources-jwst#followup-go7345-o102-blind-prospective-confirmation"
   },
   "verifications": {
     "jws059": [
