@@ -21658,6 +21658,10 @@
       "at": "2026-12-24T20:23:04Z",
       "sha": "6aef766"
     },
+    "tic-77799457/eclipses-do-not-keep-steady-time": {
+      "at": "2027-01-01T00:04:50Z",
+      "sha": "8312744"
+    },
     "tic-83624200-eclipse-timing/gaia-clock-and-masses": {
       "at": "2026-12-28T10:45:12Z",
       "sha": "8b4daae"
@@ -29888,7 +29892,8 @@
     "6169": "/hd-197906-inner-pair",
     "6170": "/berdyayev-and-17-hidden-asteroid-pairs",
     "6171": "/berdyayev-and-17-hidden-asteroid-pairs",
-    "6172": "/asteroid-trails-in-old-sky-surveys"
+    "6172": "/asteroid-trails-in-old-sky-surveys",
+    "6173": "/tic-77799457#followup-eclipses-do-not-keep-steady-time"
   },
   "verifications": {
     "jws059": [
