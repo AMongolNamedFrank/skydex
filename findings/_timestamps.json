@@ -17594,6 +17594,10 @@
       "at": "2026-12-30T09:37:08Z",
       "sha": "402c931"
     },
+    "gaia-dr3-6177592959535821184-close-triple/all-three-stars-weighed-with-gaia-spectra": {
+      "at": "2027-01-01T00:41:59Z",
+      "sha": "a78f83c"
+    },
     "gaia-dr3-allwise-w3-screen-318425/w4-image-validation": {
       "at": "2026-12-18T09:35:38Z",
       "sha": "19ea008"
@@ -29919,7 +29923,8 @@
     "6175": "/tmts-blap-1-pulses-early",
     "6176": "/sdss-small-black-holes-in-desi",
     "6177": "/jupiter-forty-one-moon-candidates#followup-moonsearch-five-jupiter-arcs",
-    "6178": "/tic-461757698#followup-hidden-long-eclipses-show-lighter-twin-stars"
+    "6178": "/tic-461757698#followup-hidden-long-eclipses-show-lighter-twin-stars",
+    "6179": "/gaia-dr3-6177592959535821184-close-triple#followup-all-three-stars-weighed-with-gaia-spectra"
   },
   "verifications": {
     "jws059": [
