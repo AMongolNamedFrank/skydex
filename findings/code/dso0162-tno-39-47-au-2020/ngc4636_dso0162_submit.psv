@@ -1,0 +1,28 @@
+# version=2022
+# observatory
+! mpcCode W84
+# submitter
+! name F. Liao
+# observers
+! name F. Liao
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Archival data: single DECam exposures of program 2020A-0353 (NGC 4636 deep fields,
+! line 400 s, r), NOIRLab Community Pipeline calibrated images (public; fetched through the
+! line Legacy Surveys DR11 sky viewer).
+! line Each row is one exposure. obsTime is the UTC mid-exposure time (shutter-open time from
+! line the image table plus half the exposure time).
+! line Positions were re-registered on Gaia DR3 stars at the epoch of each exposure. remarks
+! line give the exposure number and CCD.
+! line Magnitudes use Pan-STARRS1 stars on the same CCD.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO0162|CCD|W84|2020-02-20T09:12:13.6Z|189.030257|+4.093594|0.08|0.08|Gaia3|24.22|0.12|r|PS1_DR1|400|0.97||DECam exp 936359 CCD S3; r 400s; S/N 9.4
+DSO0162|CCD|W84|2020-02-27T06:50:01.0Z|188.924996|+4.138501|0.06|0.06|Gaia3|24.13|0.09|r|PS1_DR1|400|1.11||DECam exp 939047 CCD S2; r 400s; S/N 12.8
+DSO0162|CCD|W84|2020-02-27T08:01:45.8Z|188.924181|+4.138832|0.06|0.06|Gaia3|24.19|0.10|r|PS1_DR1|400|1.05||DECam exp 939057 CCD S9; r 400s; S/N 11.2
+DSO0162|CCD|W84|2020-02-27T09:13:28.0Z|188.923353|+4.139141|0.08|0.08|Gaia3|24.29|0.12|r|PS1_DR1|400|0.96||DECam exp 939067 CCD S9; r 400s; S/N 9.1
+DSO0162|CCD|W84|2020-02-28T07:04:48.8Z|188.908695|+4.145252|0.08|0.08|Gaia3|24.26|0.12|r|PS1_DR1|400|0.96||DECam exp 939423 CCD S3; r 400s; S/N 9.2

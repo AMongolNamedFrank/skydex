@@ -1,0 +1,31 @@
+# version=2022
+# observatory
+! mpcCode W84
+# submitter
+! name F. Liao
+# observers
+! name F. Liao
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Archival data: single DECam exposures of program 2020A-0353 (NGC 4636 deep fields,
+! line 400 s, r), NOIRLab Community Pipeline calibrated images (public; fetched through the
+! line Legacy Surveys DR11 sky viewer).
+! line Each row is one exposure. obsTime is the UTC mid-exposure time (shutter-open time from
+! line the image table plus half the exposure time).
+! line Positions were re-registered on Gaia DR3 stars at the epoch of each exposure. remarks
+! line give the exposure number and CCD.
+! line Magnitudes use Pan-STARRS1 stars on the same CCD.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO0124|CCD|W84|2020-02-20T09:05:04.1Z|190.378861|+4.383173|0.08|0.08|Gaia3|24.25|0.11|r|PS1_DR1|400|1.00||DECam exp 936358 CCD N21; r 400s; S/N 10.0
+DSO0124|CCD|W84|2020-02-27T05:31:09.5Z|190.284156|+4.441327|0.07|0.07|Gaia3|24.42|0.12|r|PS1_DR1|400|0.97||DECam exp 939036 CCD N15; r 400s; S/N 9.3
+DSO0124|CCD|W84|2020-02-27T06:42:51.0Z|190.283425|+4.441736|0.10|0.10|Gaia3|24.72|0.16|r|PS1_DR1|400|0.85||DECam exp 939046 CCD N20; r 400s; S/N 7.1
+DSO0124|CCD|W84|2020-02-27T06:50:01.0Z|190.283353|+4.441750|0.10|0.10|Gaia3|24.65|0.15|r|PS1_DR1|400|0.87||DECam exp 939047 CCD S19; r 400s; S/N 7.4
+DSO0124|CCD|W84|2020-02-27T09:06:18.7Z|190.281913|+4.442609|0.11|0.11|Gaia3|24.70|0.17|r|PS1_DR1|400|0.80||DECam exp 939066 CCD N15; r 400s; S/N 6.3
+DSO0124|CCD|W84|2020-02-28T07:04:48.8Z|190.268461|+4.450533|0.12|0.12|Gaia3|24.74|0.19|r|PS1_DR1|400|0.77||DECam exp 939423 CCD S19; r 400s; S/N 5.9
+DSO0124|CCD|W84|2020-02-28T09:20:46.9Z|190.267048|+4.451364|0.09|0.09|Gaia3|24.13|0.14|r|PS1_DR1|400|0.92||DECam exp 939442 CCD N20; r 400s; S/N 8.2
+DSO0124|CCD|W84|2020-02-28T09:27:56.1Z|190.266912|+4.451397|0.14|0.14|Gaia3|24.49|0.22|r|PS1_DR1|400|0.70||DECam exp 939443 CCD S19; r 400s; S/N 5.0

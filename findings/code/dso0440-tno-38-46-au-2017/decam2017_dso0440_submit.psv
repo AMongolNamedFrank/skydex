@@ -1,0 +1,34 @@
+# version=2022
+# observatory
+! mpcCode W84
+# submitter
+! name F. Liao
+# observers
+! name F. Liao
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Archival data: single DECam exposures of programs 2017B-0907 and 2017B-0253 (r, 180 s;
+! line g, 240 s), 2017 August 27 to 31 UT, NOIRLab Community Pipeline calibrated images
+! line (public; fetched through the Legacy Surveys DR11 sky viewer).
+! line Each row is one exposure. obsTime is the UTC mid-exposure time (shutter-open time from
+! line the image table plus half the exposure time).
+! line Positions were re-registered on Gaia DR3 stars at the epoch of each exposure. No
+! line magnitudes are given (the fields lie south of Pan-STARRS1). remarks give the exposure
+! line number and CCD.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|exp|logSNR|notes|remarks
+DSO0440|CCD|W84|2017-08-27T01:25:21.1Z|318.123032|-34.116457|0.15|0.15|Gaia3|180|0.75||DECam exp 672285 CCD S5; r 180s; S/N 5.7
+DSO0440|CCD|W84|2017-08-27T02:22:52.1Z|318.122089|-34.116585|0.09|0.09|Gaia3|180|0.84||DECam exp 672301 CCD S5; r 180s; S/N 7.0
+DSO0440|CCD|W84|2017-08-27T04:39:28.8Z|318.119845|-34.116992|0.07|0.07|Gaia3|180|0.91||DECam exp 672335 CCD S5; r 180s; S/N 8.1
+DSO0440|CCD|W84|2017-08-27T05:43:05.0Z|318.118766|-34.117165|0.10|0.10|Gaia3|180|0.83||DECam exp 672355 CCD S5; r 180s; S/N 6.7
+DSO0440|CCD|W84|2017-08-28T02:03:56.5Z|318.099376|-34.120577|0.08|0.08|Gaia3|180|0.89||DECam exp 672646 CCD S5; r 180s; S/N 7.7
+DSO0440|CCD|W84|2017-08-28T04:17:35.7Z|318.097225|-34.120953|0.05|0.05|Gaia3|180|1.10||DECam exp 672678 CCD S5; r 180s; S/N 12.5
+DSO0440|CCD|W84|2017-08-29T02:23:49.0Z|318.076269|-34.124461|0.14|0.14|Gaia3|180|0.77||DECam exp 673017 CCD S5; r 180s; S/N 5.9
+DSO0440|CCD|W84|2017-08-29T03:23:13.0Z|318.075336|-34.124580|0.18|0.18|Gaia3|180|0.70||DECam exp 673033 CCD S5; r 180s; S/N 5.0
+DSO0440|CCD|W84|2017-08-29T04:21:00.8Z|318.074411|-34.124766|0.15|0.15|Gaia3|180|0.70||DECam exp 673049 CCD S5; r 180s; S/N 5.0
+DSO0440|CCD|W84|2017-08-29T05:17:55.5Z|318.073524|-34.124863|0.12|0.12|Gaia3|180|0.75||DECam exp 673065 CCD S5; r 180s; S/N 5.7
+DSO0440|CCD|W84|2017-08-31T03:01:08.5Z|318.030532|-34.131752|0.10|0.10|Gaia3|180|0.86||DECam exp 673640 CCD S5; r 180s; S/N 7.2
