@@ -13248,6 +13248,10 @@
       "at": "2026-12-13T09:36:42Z",
       "sha": "a3e2913"
     },
+    "skiff-name-position-disagreements": {
+      "at": "2027-01-01T19:09:21Z",
+      "sha": "9af8f48"
+    },
     "sky-001": {
       "at": "2026-12-13T04:12:17Z",
       "sha": "d66e66e"
@@ -31390,7 +31394,8 @@
     "6473": "/vsx-cepheids-too-faint",
     "6474": "/sfjc-archival-tnos",
     "6477": "/eleven-listed-cepheids-ellipsoidal-binaries",
-    "6479": "/gaia-dr4-single-lined-orbits-of-double-lined-stars"
+    "6479": "/gaia-dr4-single-lined-orbits-of-double-lined-stars",
+    "6482": "/skiff-name-position-disagreements"
   },
   "verifications": {
     "jws059": [
