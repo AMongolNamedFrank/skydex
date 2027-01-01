@@ -14368,6 +14368,10 @@
       "at": "2026-12-22T16:57:30Z",
       "sha": "88e64e6"
     },
+    "tic-269732375-eclipsing-binary": {
+      "at": "2027-01-01T11:25:32Z",
+      "sha": "7c9cc5d"
+    },
     "tic-270778428": {
       "at": "2026-12-31T12:59:32Z",
       "sha": "e294caa"
@@ -14675,6 +14679,10 @@
     "tic-381603265-dynamical-timing": {
       "at": "2026-12-10T18:42:40Z",
       "sha": "8e8daa1"
+    },
+    "tic-384284045-eclipsing-binary": {
+      "at": "2027-01-01T11:25:37Z",
+      "sha": "c046867"
     },
     "tic-38515255-transit-candidate": {
       "at": "2026-12-18T19:50:18Z",
@@ -17000,6 +17008,10 @@
       "at": "2026-12-26T17:04:24Z",
       "sha": "0354842"
     },
+    "ztf-j013603-eclipsing-binary": {
+      "at": "2027-01-01T11:25:27Z",
+      "sha": "e373117"
+    },
     "ztf-j0313-5206-onset": {
       "at": "2026-12-16T05:57:23Z",
       "sha": "8273d04"
@@ -17035,6 +17047,10 @@
     "ztf-j211151-cyg-rift-variable": {
       "at": "2026-12-13T05:22:33Z",
       "sha": "6a08746"
+    },
+    "ztf-j212737-eclipsing-binary": {
+      "at": "2027-01-01T11:25:04Z",
+      "sha": "0899e48"
     },
     "ztf-oph-j182542-eclipsing-hot-subdwarf-candidate": {
       "at": "2026-12-12T03:40:02Z",
@@ -30809,7 +30825,11 @@
     "6331": "/dso0020-tno-35-53-au-2014",
     "6332": "/quiet-cepheid-beat-tripled-2015-2019",
     "6333": "/gaia-dr4-cleaning-drops-microlensing-peaks",
-    "6334": "/gonggong-system-mass#followup-own-hubble-measurement-confirms-the-higher-mass"
+    "6334": "/gonggong-system-mass#followup-own-hubble-measurement-confirms-the-higher-mass",
+    "6335": "/tic-384284045-eclipsing-binary",
+    "6336": "/tic-269732375-eclipsing-binary",
+    "6337": "/ztf-j013603-eclipsing-binary",
+    "6338": "/ztf-j212737-eclipsing-binary"
   },
   "verifications": {
     "jws059": [
