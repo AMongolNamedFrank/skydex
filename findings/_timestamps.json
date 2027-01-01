@@ -532,6 +532,10 @@
       "at": "2026-12-29T03:20:25Z",
       "sha": "c6ebcac"
     },
+    "am1-roman-rubin-stream-and-variables": {
+      "at": "2027-01-01T19:52:43Z",
+      "sha": "16bb1a0"
+    },
     "an-cam-third-star": {
       "at": "2026-12-26T18:25:39Z",
       "sha": "fac4e68"
@@ -3292,6 +3296,10 @@
       "at": "2026-12-10T18:42:40Z",
       "sha": "8e8daa1"
     },
+    "eight-eclipsing-variables-from-missing-detections": {
+      "at": "2027-01-01T19:53:58Z",
+      "sha": "98b7e9e"
+    },
     "eight-white-dwarfs-that-faded-or-dropped-gaia-ztf-decam": {
       "at": "2026-12-26T11:29:15Z",
       "sha": "0a01d63"
@@ -4980,6 +4988,14 @@
       "at": "2026-12-14T04:39:24Z",
       "sha": "0109bb0"
     },
+    "gaia-dr4-3-eruptive-yso-outbursts": {
+      "at": "2027-01-01T19:51:56Z",
+      "sha": "918d8f0"
+    },
+    "gaia-dr4-3-mdwarf-superflares": {
+      "at": "2027-01-01T19:50:59Z",
+      "sha": "3d310c7"
+    },
     "gaia-dr4-30-accelerating-wd-binaries-250pc": {
       "at": "2026-12-11T03:54:32Z",
       "sha": "d72682b"
@@ -5175,6 +5191,10 @@
     "gaia-dr4-4074003632489440384": {
       "at": "2026-12-29T07:48:52Z",
       "sha": "7512e79"
+    },
+    "gaia-dr4-41-astrometry-only-supernovae": {
+      "at": "2027-01-01T19:51:47Z",
+      "sha": "2d7c488"
     },
     "gaia-dr4-4105390841170571136-eclipsing-431d": {
       "at": "2026-12-26T11:29:15Z",
@@ -5427,6 +5447,10 @@
     "gaia-dr4-5398325771365454336-eclipsing-wd-mdwarf": {
       "at": "2026-12-13T04:53:59Z",
       "sha": "ccebaa5"
+    },
+    "gaia-dr4-54-archival-microlensing-events": {
+      "at": "2027-01-01T19:52:05Z",
+      "sha": "e27805d"
     },
     "gaia-dr4-5415437921806122880-repeat-fade": {
       "at": "2026-12-13T16:30:38Z",
@@ -6467,6 +6491,10 @@
     "gaia-dr4-periastron-heartbeats": {
       "at": "2026-12-10T06:49:20Z",
       "sha": "f51a39a"
+    },
+    "gaia-dr4-photometric-archival-supernovae": {
+      "at": "2027-01-01T19:50:42Z",
+      "sha": "8c80e06"
     },
     "gaia-dr4-pi-sculptoris": {
       "at": "2026-12-10T18:26:26Z",
@@ -12376,6 +12404,10 @@
       "at": "2026-12-31T21:27:02Z",
       "sha": "c7cc656"
     },
+    "roman-p1084-at2026aubb-4band-supernova": {
+      "at": "2027-01-01T19:51:06Z",
+      "sha": "6f45968"
+    },
     "roman-p1089-j034418-470503": {
       "at": "2026-12-31T21:27:15Z",
       "sha": "d4314ad"
@@ -12824,6 +12856,10 @@
       "at": "2026-12-29T12:53:21Z",
       "sha": "f580f8e"
     },
+    "rubin-feb-jun-2026-fink-tag-audit": {
+      "at": "2027-01-01T19:51:39Z",
+      "sha": "85ac9f2"
+    },
     "rubin-fink-146-tno-recoveries": {
       "at": "2026-12-14T09:05:25Z",
       "sha": "9f133fe"
@@ -12868,6 +12904,18 @@
       "at": "2026-12-20T17:39:22Z",
       "sha": "0470272"
     },
+    "rubin-lsstcam-blank-template-live-transients": {
+      "at": "2027-01-01T19:51:32Z",
+      "sha": "43a0dce"
+    },
+    "rubin-lsstcam-forced-photometry-2026-sne": {
+      "at": "2027-01-01T19:52:36Z",
+      "sha": "b6fbebb"
+    },
+    "rubin-lsstcam-tier-s-bright-supernovae": {
+      "at": "2027-01-01T19:52:30Z",
+      "sha": "7e12e95"
+    },
     "rubin-nine-supernova-candidates-2026": {
       "at": "2026-12-24T18:40:50Z",
       "sha": "c59baf4"
@@ -12875,6 +12923,10 @@
     "rubin-repeated-flashes-cosmos": {
       "at": "2026-12-29T04:35:31Z",
       "sha": "218e748"
+    },
+    "rubin-roman-p1400-xmmlss-3-transients": {
+      "at": "2027-01-01T19:52:14Z",
+      "sha": "be266f8"
     },
     "rubin-six-distant-worlds-eight-refound": {
       "at": "2026-12-30T01:56:33Z",
@@ -13435,6 +13487,10 @@
     "sn-2026aphl-roman-prism-snia": {
       "at": "2027-01-01T19:11:57Z",
       "sha": "036cf0d"
+    },
+    "sn-2026appe-roman-grism-snia": {
+      "at": "2027-01-01T19:51:13Z",
+      "sha": "2bc1efe"
     },
     "sn-2026fov-spherex-co-fundamental-detection": {
       "at": "2027-01-01T01:21:02Z",
@@ -17367,6 +17423,10 @@
     "ztf-dr24-three-presupernova-outbursts": {
       "at": "2026-12-26T05:41:54Z",
       "sha": "5707856"
+    },
+    "ztf-epessto-bright-bogus-rescue": {
+      "at": "2027-01-01T19:52:50Z",
+      "sha": "c853eb7"
     },
     "ztf-galactic-plane-dimming-candidates-hendrik": {
       "at": "2026-12-25T04:56:55Z",
@@ -31472,7 +31532,22 @@
     "6494": "/gj-784-b-candidate-four-tests",
     "6495": "/decam-archive-32-tnos-landi",
     "6496": "/vsini-catalogue-declination-signs",
-    "6497": "/jupiter-moon-candidate-emv81"
+    "6497": "/jupiter-moon-candidate-emv81",
+    "6500": "/sn-2026appe-roman-grism-snia",
+    "6501": "/roman-p1084-at2026aubb-4band-supernova",
+    "6502": "/rubin-roman-p1400-xmmlss-3-transients",
+    "6503": "/gaia-dr4-54-archival-microlensing-events",
+    "6504": "/gaia-dr4-3-eruptive-yso-outbursts",
+    "6505": "/gaia-dr4-3-mdwarf-superflares",
+    "6506": "/gaia-dr4-photometric-archival-supernovae",
+    "6507": "/gaia-dr4-41-astrometry-only-supernovae",
+    "6508": "/ztf-epessto-bright-bogus-rescue",
+    "6509": "/am1-roman-rubin-stream-and-variables",
+    "6510": "/rubin-feb-jun-2026-fink-tag-audit",
+    "6511": "/rubin-lsstcam-blank-template-live-transients",
+    "6512": "/rubin-lsstcam-forced-photometry-2026-sne",
+    "6513": "/rubin-lsstcam-tier-s-bright-supernovae",
+    "6514": "/eight-eclipsing-variables-from-missing-detections"
   },
   "verifications": {
     "jws059": [
