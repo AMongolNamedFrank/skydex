@@ -7152,6 +7152,10 @@
       "at": "2026-12-31T13:20:11Z",
       "sha": "160c554"
     },
+    "hd-16167-12d": {
+      "at": "2027-01-01T08:42:10Z",
+      "sha": "30b212b"
+    },
     "hd-162635": {
       "at": "2026-12-12T15:43:27Z",
       "sha": "de1b826"
@@ -30351,7 +30355,8 @@
     "6285": "/tess-independent-search-2-more-candidates-2027#followup-all-dips-confirmed-and-no-heavy-companion",
     "6286": "/hst-f814w-faders-infrared-219#followup-warm-glow-2004",
     "6287": "/gaia-dr4-grav-lens-nine-new-quasar-time-delays#followup-test-with-4000-random-pairs",
-    "6288": "/euclid-dr1-12-ultracool-companions"
+    "6288": "/euclid-dr1-12-ultracool-companions",
+    "6289": "/hd-16167-12d"
   },
   "verifications": {
     "jws059": [
