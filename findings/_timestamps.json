@@ -10540,6 +10540,10 @@
       "at": "2026-12-29T05:11:49Z",
       "sha": "41051c6"
     },
+    "quiet-cepheid-beat-tripled-2015-2019": {
+      "at": "2027-01-01T11:16:27Z",
+      "sha": "937ec02"
+    },
     "quintuplet-emission-line-star-faded": {
       "at": "2026-12-24T11:28:50Z",
       "sha": "40ceaee"
@@ -30798,7 +30802,8 @@
     "6328": "/dso0018-tno-36-55-au-2017",
     "6329": "/d17n22-distant-object-26-31-au-2017",
     "6330": "/dso0189-tno-39-59-au-2019",
-    "6331": "/dso0020-tno-35-53-au-2014"
+    "6331": "/dso0020-tno-35-53-au-2014",
+    "6332": "/quiet-cepheid-beat-tripled-2015-2019"
   },
   "verifications": {
     "jws059": [
