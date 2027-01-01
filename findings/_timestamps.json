@@ -10340,6 +10340,10 @@
       "at": "2027-01-01T03:06:23Z",
       "sha": "d94b583"
     },
+    "palomar-2-radial-velocity": {
+      "at": "2027-01-01T17:42:01Z",
+      "sha": "abded86"
+    },
     "palomar-two-plate-vanishing-star-search-001": {
       "at": "2026-12-29T20:22:31Z",
       "sha": "aac4c42"
@@ -31262,7 +31266,8 @@
     "6442": "/roman-1046-four-eclipsing-pairs",
     "6443": "/gaia-dr4-3635262660092409856-six-year-dimming",
     "6444": "/ax-j1754-177-hz-pulsar",
-    "6445": "/gaia-dr3-3510296356072166528-1934-outburst"
+    "6445": "/gaia-dr3-3510296356072166528-1934-outburst",
+    "6446": "/palomar-2-radial-velocity"
   },
   "verifications": {
     "jws059": [
