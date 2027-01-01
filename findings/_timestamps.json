@@ -17128,6 +17128,10 @@
       "at": "2027-01-01T18:29:49Z",
       "sha": "c926de5"
     },
+    "wrong-host-positions-open-exoplanet-catalogue": {
+      "at": "2027-01-01T18:36:15Z",
+      "sha": "c377306"
+    },
     "wrong-star-rows-in-three-orbit-catalogues": {
       "at": "2027-01-01T18:08:47Z",
       "sha": "be06064"
@@ -31359,7 +31363,8 @@
     "6465": "/t24108",
     "6466": "/t24116",
     "6467": "/vhs-j1045-t-dwarf-spherex",
-    "6468": "/gj-784-b-candidate-four-tests"
+    "6468": "/gj-784-b-candidate-four-tests",
+    "6469": "/wrong-host-positions-open-exoplanet-catalogue"
   },
   "verifications": {
     "jws059": [
