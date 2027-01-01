@@ -1,0 +1,6 @@
+id,gaia_dr3,ra_deg,dec_deg,gaia_g,depth,period_d,period_from,eclipses_in_roman,gaia_dr4
+EB1,551628183408172544,64.931357,77.484441,15.77,0.24,0.80684,ZTF,2,"class ECL, no orbit"
+EB2,551576948741168128,65.534598,77.235818,17.25,0.13,6.64667,ZTF,1,"variable, no class"
+EB3,551627702371845376,64.670105,77.445731,18.31,0.34,6.7642,ZTF,1,"eclipsing, period 12.42 d"
+EB4,551651719827822080,64.619989,77.684106,20.16,0.26,,,1,"variable, no class"
+EB5,551608838875671296,66.24681,77.547867,18.54,0.035,0.8375,Roman,4,"class SOLARLIKE (spots), no eclipses"
