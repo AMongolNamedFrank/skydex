@@ -15012,6 +15012,10 @@
       "at": "2026-12-31T04:02:39Z",
       "sha": "ad4fca5"
     },
+    "two-giants-hidden-by-spinning-discs": {
+      "at": "2027-01-01T06:17:33Z",
+      "sha": "802a7ad"
+    },
     "two-heavy-white-dwarf-or-neutron-star-candidates-within-300-ly": {
       "at": "2026-12-11T20:43:22Z",
       "sha": "2676028"
@@ -30255,7 +30259,8 @@
     "6263": "/tic-250367029-tiny-star-not-warm-jupiter#followup-fifth-dip-confirms-the-27-day-orbit",
     "6264": "/zoe-pf",
     "6265": "/decam-archive-32-tnos-landi#followup-sllt-g35-independent-recovery",
-    "6266": "/v4334-sgr-sakurai-jwst-go6866-hcn-neiii"
+    "6266": "/v4334-sgr-sakurai-jwst-go6866-hcn-neiii",
+    "6267": "/two-giants-hidden-by-spinning-discs"
   },
   "verifications": {
     "jws059": [
