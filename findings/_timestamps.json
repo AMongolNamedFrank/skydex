@@ -20302,6 +20302,10 @@
       "at": "2027-01-01T05:12:31Z",
       "sha": "ebc67fa"
     },
+    "iras-r16489-3452-infrared-light-of-september-1983/star-like-light-on-4-august-1983": {
+      "at": "2027-01-01T12:43:38Z",
+      "sha": "6890869"
+    },
     "izanamisia-probable-isolated-black-hole-gaia-dr4/neighbour-test-galactic-mass-imaging": {
       "at": "2026-12-24T03:58:41Z",
       "sha": "5776d50"
@@ -24009,6 +24013,9 @@
     ],
     "igr-j16194-2810-gaia-mass/x-rays-drop-in-predicted-eclipse": [
       "findings/followups/igr-j16194-2810-gaia-mass/assets/x-rays-drop-in-predicted-eclipse/figure.webp"
+    ],
+    "iras-r16489-3452-infrared-light-of-september-1983/star-like-light-on-4-august-1983": [
+      "findings/followups/iras-r16489-3452-infrared-light-of-september-1983/assets/star-like-light-on-4-august-1983/figure.webp"
     ],
     "izanamisia-probable-isolated-black-hole-gaia-dr4/neighbour-test-galactic-mass-imaging": [
       "findings/followups/izanamisia-probable-isolated-black-hole-gaia-dr4/assets/neighbour-test-galactic-mass-imaging/figure.webp"
@@ -30896,7 +30903,8 @@
     "6351": "/answer-days-of-our-spacecraft-signals",
     "6353": "/hd-16167-12d#followup-all-fourteen-dips-confirmed",
     "6354": "/tic-446171342-01#followup-dips-confirmed-with-a-new-sector-mass-limit-weaker",
-    "6355": "/at-2010mg-outbursts-harvard"
+    "6355": "/at-2010mg-outbursts-harvard",
+    "6356": "/iras-r16489-3452-infrared-light-of-september-1983"
   },
   "verifications": {
     "jws059": [
