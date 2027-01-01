@@ -4344,6 +4344,10 @@
       "at": "2026-12-24T06:46:35Z",
       "sha": "3a54f3d"
     },
+    "gaia-dr4-1635929747144009600-dark-companion": {
+      "at": "2027-01-01T05:29:11Z",
+      "sha": "469ac21"
+    },
     "gaia-dr4-16762089125252736": {
       "at": "2026-12-11T06:41:25Z",
       "sha": "614e2f8"
@@ -30219,7 +30223,8 @@
     "6254": "/euclid-dr1-12-ultracool-companions",
     "6255": "/gaia-dr4-four-low-latitude-groups",
     "6256": "/gaia-dr4-four-low-latitude-groups",
-    "6257": "/at-2025aarm-spherex-jwst-silicate-dust-rise"
+    "6257": "/at-2025aarm-spherex-jwst-silicate-dust-rise",
+    "6258": "/gaia-dr4-1635929747144009600-dark-companion"
   },
   "verifications": {
     "jws059": [
