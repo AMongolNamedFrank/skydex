@@ -19690,6 +19690,10 @@
       "at": "2026-12-28T01:47:46Z",
       "sha": "e7d2430"
     },
+    "jupiter-forty-one-moon-candidates/moonsearch-five-jupiter-arcs": {
+      "at": "2027-01-01T00:13:04Z",
+      "sha": "c085b6b"
+    },
     "jupiter-irregular-moon-candidate-2003-2018/seen-in-2009": {
       "at": "2026-12-31T10:40:01Z",
       "sha": "3be231a"
@@ -29904,7 +29908,8 @@
     "6173": "/tic-77799457#followup-eclipses-do-not-keep-steady-time",
     "6174": "/lost-icy-28",
     "6175": "/tmts-blap-1-pulses-early",
-    "6176": "/sdss-small-black-holes-in-desi"
+    "6176": "/sdss-small-black-holes-in-desi",
+    "6177": "/jupiter-forty-one-moon-candidates#followup-moonsearch-five-jupiter-arcs"
   },
   "verifications": {
     "jws059": [
