@@ -1,0 +1,33 @@
+# version=2022
+# observatory
+! mpcCode W84
+# submitter
+! name F. Liao
+# observers
+! name F. Liao
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Archival data: single DECam exposures, NOIRLab Community Pipeline calibrated images
+! line (public; fetched through the Legacy Surveys DR11 sky viewer).
+! line Exposures of 2017 August 27 to September 1 UT are from DECam programs 2017B-0907 and
+! line 2017B-0253 (180 s r, 240 s g).
+! line Each row is one exposure. obsTime is the UTC mid-exposure time (shutter-open time from
+! line the image table plus half the exposure time).
+! line Positions were re-registered on Gaia DR3 stars at the epoch of each exposure. No
+! line magnitudes are given (the fields lie south of Pan-STARRS1); remarks give the exposure
+! line number and CCD.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|exp|logSNR|notes|remarks
+DSO0103|CCD|W84|2017-08-27T02:08:09.0Z|315.384869|-33.317786|0.07|0.07|Gaia3|180|0.99||DECam exp 672297 CCD S31; r 180s; S/N 9.7
+DSO0103|CCD|W84|2017-08-27T03:18:17.9Z|315.383837|-33.317881|0.20|0.20|Gaia3|240|1.03||DECam exp 672313 CCD S31; g 240s; S/N 10.7
+DSO0103|CCD|W84|2017-08-27T04:25:11.0Z|315.382831|-33.317927|0.06|0.06|Gaia3|180|1.05||DECam exp 672331 CCD S31; r 180s; S/N 11.3
+DSO0103|CCD|W84|2017-08-27T05:28:54.5Z|315.381789|-33.317931|0.08|0.08|Gaia3|180|0.95||DECam exp 672351 CCD S31; r 180s; S/N 9.0
+DSO0103|CCD|W84|2017-08-28T00:51:07.4Z|315.364302|-33.318868|0.08|0.08|Gaia3|180|0.99||DECam exp 672626 CCD S31; r 180s; S/N 9.9
+DSO0103|CCD|W84|2017-08-28T01:49:49.9Z|315.363415|-33.318875|0.06|0.06|Gaia3|180|1.06||DECam exp 672642 CCD S31; r 180s; S/N 11.5
+DSO0103|CCD|W84|2017-08-29T01:12:49.6Z|315.342374|-33.319787|0.09|0.09|Gaia3|180|0.90||DECam exp 672997 CCD S31; r 180s; S/N 8.0
+DSO0103|CCD|W84|2017-08-29T02:09:40.5Z|315.341584|-33.319851|0.11|0.11|Gaia3|180|0.86||DECam exp 673013 CCD S31; r 180s; S/N 7.2
+DSO0103|CCD|W84|2017-08-31T01:49:43.2Z|315.299213|-33.321294|0.20|0.20|Gaia3|180|0.85||DECam exp 673620 CCD S31; r 180s; S/N 7.0
