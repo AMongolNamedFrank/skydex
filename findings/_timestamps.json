@@ -5920,6 +5920,10 @@
       "at": "2026-12-19T21:28:05Z",
       "sha": "afab8ef"
     },
+    "gaia-dr4-new-asteroid-rotation-periods": {
+      "at": "2027-01-01T00:59:59Z",
+      "sha": "222cf0a"
+    },
     "gaia-dr4-nine-przybylski-star-analogs": {
       "at": "2026-12-29T16:17:05Z",
       "sha": "255a3f4"
@@ -5955,6 +5959,10 @@
     "gaia-dr4-ns-candidates-10": {
       "at": "2026-12-10T12:24:35Z",
       "sha": "bc0a247"
+    },
+    "gaia-dr4-outer-belt-basalt-candidates": {
+      "at": "2027-01-01T01:00:16Z",
+      "sha": "a9c2d79"
     },
     "gaia-dr4-outer-halo-6d-streams-null": {
       "at": "2026-12-16T21:11:17Z",
@@ -6423,6 +6431,10 @@
     "gaia-dr4-wide-ultracool-companions": {
       "at": "2026-12-11T17:03:33Z",
       "sha": "cae3ab9"
+    },
+    "gaia-dr4-wrong-asteroid-periods": {
+      "at": "2027-01-01T00:59:43Z",
+      "sha": "9da37a5"
     },
     "gaia-dr4-xp-lb2844-hot-subdwarf-confirmation": {
       "at": "2026-12-28T08:15:09Z",
@@ -22286,6 +22298,10 @@
       "at": "2026-12-24T13:13:51Z",
       "sha": "a54f005"
     },
+    "xmm40d/decam-precovery-2013-2014": {
+      "at": "2027-01-01T00:59:20Z",
+      "sha": "31459a1"
+    },
     "xmm40d/gct-catalogue-cross-identification": {
       "at": "2026-12-16T08:15:16Z",
       "sha": "8f7392b"
@@ -29961,7 +29977,11 @@
     "6185": "/roman-1098-stare-eclipsing-candidates",
     "6186": "/roman-1098-stare-shallow-dips",
     "6187": "/hd-75860-not-a-runaway",
-    "6188": "/roman-1097-four-cold-brown-dwarfs"
+    "6188": "/roman-1097-four-cold-brown-dwarfs",
+    "6189": "/gaia-dr4-wrong-asteroid-periods",
+    "6190": "/gaia-dr4-new-asteroid-rotation-periods",
+    "6191": "/xmm40d#followup-decam-precovery-2013-2014",
+    "6192": "/gaia-dr4-outer-belt-basalt-candidates"
   },
   "verifications": {
     "jws059": [
