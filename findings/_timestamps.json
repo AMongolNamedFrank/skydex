@@ -692,6 +692,10 @@
       "at": "2026-12-30T15:49:59Z",
       "sha": "b8a2e9d"
     },
+    "at-2010mg-outbursts-harvard": {
+      "at": "2027-01-01T12:37:18Z",
+      "sha": "d5cfa93"
+    },
     "at-2016aqe-luminous-nuclear-flare": {
       "at": "2026-12-27T14:12:16Z",
       "sha": "7c89cf1"
@@ -30891,7 +30895,8 @@
     "6350": "/gaia-dr4-1835958095104842496-dark-every-113-days",
     "6351": "/answer-days-of-our-spacecraft-signals",
     "6353": "/hd-16167-12d#followup-all-fourteen-dips-confirmed",
-    "6354": "/tic-446171342-01#followup-dips-confirmed-with-a-new-sector-mass-limit-weaker"
+    "6354": "/tic-446171342-01#followup-dips-confirmed-with-a-new-sector-mass-limit-weaker",
+    "6355": "/at-2010mg-outbursts-harvard"
   },
   "verifications": {
     "jws059": [
