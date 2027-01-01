@@ -7756,6 +7756,10 @@
       "at": "2026-12-29T03:40:57Z",
       "sha": "0d2226f"
     },
+    "hde-332077-heavier-companion": {
+      "at": "2027-01-01T17:27:19Z",
+      "sha": "4edec5e"
+    },
     "heavy-fast-spinners": {
       "at": "2026-12-22T21:39:25Z",
       "sha": "e4968ee"
@@ -31235,7 +31239,9 @@
     "6435": "/ned-d-distance-column-65-rows",
     "6436": "/omega-cen-outskirts-erass3-xray-null",
     "6437": "/sb9-grades-against-gaia-dr4",
-    "6438": "/hipparcos-orbits-against-gaia-dr4"
+    "6438": "/hipparcos-orbits-against-gaia-dr4",
+    "6439": "/hde-332077-heavier-companion",
+    "6440": "/tic-446171342-01"
   },
   "verifications": {
     "jws059": [
