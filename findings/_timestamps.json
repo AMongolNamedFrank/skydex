@@ -22510,6 +22510,10 @@
       "at": "2026-12-28T03:38:38Z",
       "sha": "87cc366"
     },
+    "tic-237201620-heavy-third-body-is-starlight/two-unequal-stars-with-a-14-7-day-orbit": {
+      "at": "2027-01-01T19:22:17Z",
+      "sha": "d8967bc"
+    },
     "tic-238868282-eclipses/host-weighed-companion-is-normal": {
       "at": "2026-12-25T15:13:21Z",
       "sha": "bca6146"
@@ -31455,7 +31459,8 @@
     "6489": "/euclid-dr1-edfs-7-rubin-hosts",
     "6490": "/spherex-dr1-at2025aney-ir-echo-limits",
     "6491": "/wrong-limb-darkened-diameters-jmdc-vizier",
-    "6492": "/23-nearby-red-dwarf-systems-first-distances"
+    "6492": "/23-nearby-red-dwarf-systems-first-distances",
+    "6493": "/tic-237201620-heavy-third-body-is-starlight#followup-two-unequal-stars-with-a-14-7-day-orbit"
   },
   "verifications": {
     "jws059": [
