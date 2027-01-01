@@ -254,6 +254,8 @@ reported_to: "Minor Planet Center, 25 to 31 December 2026 (submission IDs in pos
 
 ## Plain-language summary
 
+**[See the image evidence for all 222 candidates](https://github.com/dexes-org/skydex/blob/main/findings/code/decam-archive-32-tnos-landi/evidence.md)**
+
 Public telescope archives hold thousands of images taken for other purposes. I search them for faint points that move slowly from night to night: icy bodies beyond Neptune. So far I have 222 candidates with no earlier report that I could find. For 62 of them, images from different years are linked by a single orbit. The same search also found 17 objects that already had an official designation, without knowing about them. For 13 of these, my positions extend the published observations to other years.
 
 ## Introduction
@@ -606,6 +608,15 @@ Magnitudes are medians in different filters. All positions, with their errors, a
 In the 3D view, red is SLLTNN26, amber marks four orbits near resonances with Neptune, and grey-blue the others. The view includes the rediscovered objects. Each dot shows where an object was when it was first photographed. The images show SLLTNN26 on 30 April 2014: the stars stay in place, and the object moves by 4.9 arcsec in 1.7 hours.
 
 Search software, measurements and text were produced with the AI assistant Claude Code (Anthropic).
+
+## Names and citation
+Each object has an internal name, SLLTN plus a letter and a number, which is also the tracking name used in the reports to the Minor Planet Center. The full list is in catalog.csv and objects_group_B.csv, with the image cards in the [evidence gallery](https://github.com/dexes-org/skydex/blob/main/findings/code/decam-archive-32-tnos-landi/evidence.md).
+
+To cite this entry: Landi, S. (2026), "Landi survey: candidate Kuiper belt objects found in archival telescope images", Skydex, https://skydex.org/decam-archive-32-tnos-landi
+
+To cite the data: [doi:10.5281/zenodo.25679172](https://doi.org/10.5281/zenodo.25679172).
+
+New observations are welcome as a follow-up to this entry, above all images at the predicted places of the objects that have an orbit.
 
 ## Corrections
 
