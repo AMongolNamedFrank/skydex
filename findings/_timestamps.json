@@ -19350,6 +19350,10 @@
       "at": "2026-12-27T05:16:31Z",
       "sha": "4fa7449"
     },
+    "gaia-dr4-2191868389796910336-dark-companion/july-2014-and-the-stars-type": {
+      "at": "2027-01-01T22:02:23Z",
+      "sha": "f941fac"
+    },
     "gaia-dr4-2283891946759932032-dark-companion/independent-orbit-refit": {
       "at": "2026-12-23T23:31:07Z",
       "sha": "3312a59"
@@ -20941,6 +20945,10 @@
     "hd-119638-b/thirteen-years-fits-better-than-thirty-two": {
       "at": "2026-12-29T13:08:03Z",
       "sha": "9530abd"
+    },
+    "hd-131356-orbit-tilt-and-companion-mass/companion-seen-where-the-orbit-puts-it": {
+      "at": "2027-01-01T22:03:16Z",
+      "sha": "d567a86"
     },
     "hd-134407/dr4-dark-companion-scorecard": {
       "at": "2026-12-11T22:47:18Z",
@@ -32252,7 +32260,9 @@
     "6547": "/hd-39979-companion-mass-gaia-dr4#followup-pulse-timing-to-2025-settles-the-eccentricity",
     "6548": "/jwst-go8301-mdwarf-disks-c2h2-gas",
     "6549": "/g61-30-longer-orbit",
-    "6550": "/23-nearby-red-dwarf-systems-first-distances"
+    "6550": "/23-nearby-red-dwarf-systems-first-distances",
+    "6551": "/gaia-dr4-2191868389796910336-dark-companion#followup-july-2014-and-the-stars-type",
+    "6552": "/hd-131356-orbit-tilt-and-companion-mass#followup-companion-seen-where-the-orbit-puts-it"
   },
   "verifications": {
     "jws059": [
