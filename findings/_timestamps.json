@@ -16552,6 +16552,10 @@
       "at": "2026-12-28T01:51:41Z",
       "sha": "b8160f6"
     },
+    "zoe-pf": {
+      "at": "2027-01-01T05:50:47Z",
+      "sha": "9f59537"
+    },
     "ztf-aql-j201029-dwarf-nova-candidate": {
       "at": "2026-12-11T15:56:45Z",
       "sha": "f55c7fa"
@@ -30237,7 +30241,8 @@
     "6260": "/gct-archive-407-tnos",
     "6261": "/sfjc-archival-tno-precoveries",
     "6262": "/euclid-t6-t3-companions-of-red-dwarfs",
-    "6263": "/tic-250367029-tiny-star-not-warm-jupiter#followup-fifth-dip-confirms-the-27-day-orbit"
+    "6263": "/tic-250367029-tiny-star-not-warm-jupiter#followup-fifth-dip-confirms-the-27-day-orbit",
+    "6264": "/zoe-pf"
   },
   "verifications": {
     "jws059": [
