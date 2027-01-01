@@ -1064,6 +1064,10 @@
       "at": "2026-12-27T19:47:30Z",
       "sha": "cf36eb0"
     },
+    "cd-31-1974-t6-brown-dwarf-companion": {
+      "at": "2027-01-01T07:15:46Z",
+      "sha": "ad76da0"
+    },
     "cd-34-111": {
       "at": "2026-12-09T19:16:16Z",
       "sha": "9dc6be1"
@@ -30282,7 +30286,8 @@
     "6270": "/371-triple-stars-gaia-ztf",
     "6271": "/uranus-subaru-2008-2024",
     "6272": "/hd-197906-inner-pair#followup-three-stars-confirmed-and-weighed",
-    "6273": "/lithium-rich-halo-stars"
+    "6273": "/lithium-rich-halo-stars",
+    "6274": "/cd-31-1974-t6-brown-dwarf-companion"
   },
   "verifications": {
     "jws059": [
