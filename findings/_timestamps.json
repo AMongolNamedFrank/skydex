@@ -7520,6 +7520,10 @@
       "at": "2026-12-25T15:33:44Z",
       "sha": "2258f58"
     },
+    "hd-200531-three-spectra": {
+      "at": "2027-01-01T14:08:53Z",
+      "sha": "97a2bc2"
+    },
     "hd-208068-wide-wd-candidate": {
       "at": "2026-12-25T00:59:29Z",
       "sha": "16f326e"
@@ -7571,6 +7575,10 @@
     "hd-259440-compact-companion-mass": {
       "at": "2026-12-13T16:32:37Z",
       "sha": "a0d42b6"
+    },
+    "hd-27562-inner-pair": {
+      "at": "2027-01-01T14:08:30Z",
+      "sha": "5dc4b00"
     },
     "hd-28426-heavy-unseen-companion": {
       "at": "2026-12-13T20:44:19Z",
@@ -30997,7 +31005,9 @@
     "6379": "/roman-lmc-short-brightening-event-search#followup-wfi18-11128-light-on-star",
     "6380": "/cra-recurrent-nova-1905-1948",
     "6381": "/sn-2026acxa-jwst-go8105-day35-co-coii-miri",
-    "6382": "/hd-221402-17d"
+    "6382": "/hd-221402-17d",
+    "6383": "/hd-27562-inner-pair",
+    "6384": "/hd-200531-three-spectra"
   },
   "verifications": {
     "jws059": [
