@@ -11,7 +11,7 @@ uat:
   - Asteroids
   - Comet tails
 moving: true
-discoverer: "LINEAR (the asteroid, 1999); Alex Andru (@QuantGeekDev) (the tail)"
+discoverer: "LINEAR (the asteroid, 1999); Alexandr Andrushevich (aka Alex Andru) (@QuantGeekDev) (the tail)"
 discovered_date: "2026-12-30"
 viewer: data-plot
 images:
@@ -79,8 +79,8 @@ reproduce:
   data_inputs: "DECam exposures 1362683, 1362684, 1362686, 1362687, 1362689 and 1362690 from the NOIRLab archive, asteroid positions from JPL Horizons (site W84)"
 credit:
   observed_by: "Dark Energy Camera on the Blanco 4-meter telescope at Cerro Tololo, program 2024B-614257 (PI Monteiro-Oliveira)"
-  measured_by: "Alex Andru"
-  found_by: "Alex Andru"
+  measured_by: "Alexandr Andrushevich (aka Alex Andru)"
+  found_by: "Alexandr Andrushevich (aka Alex Andru)"
 data:
   survey: "DECam, ZTF"
   release: "NOIRLab archive, public since July 2026"
@@ -122,3 +122,7 @@ I tried ZTF as a second telescope and stacked its images from March to May 2025.
 I don't know how long it was active, or if it does this every time it gets close to the Sun. The next perihelion is in August 2031. If you have images of it from January to June 2025 I'd love to see them!
 
 AI was used as part of this project.
+
+## Corrections
+
+- 1 January 2027: my name now stands as Alexandr Andrushevich (aka Alex Andru).
