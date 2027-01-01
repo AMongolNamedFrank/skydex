@@ -8,6 +8,10 @@
       "at": "2026-12-29T22:05:42Z",
       "sha": "4ce69f6"
     },
+    "1999-jg29-dust-tail": {
+      "at": "2027-01-01T20:06:49Z",
+      "sha": "611cd40"
+    },
     "1h-1249-637-gaia-dr4-astrometric-orbit": {
       "at": "2026-12-13T21:46:05Z",
       "sha": "4e40e8c"
@@ -31562,7 +31566,8 @@
     "6514": "/eight-eclipsing-variables-from-missing-detections",
     "6515": "/tic-424993817-heartbeat#followup-third-star-seen-by-its-pull-and-its-light",
     "6516": "/achlys-hubble-prism#followup-orbit-sum-2007",
-    "6517": "/uranus-subaru-2008-2024"
+    "6517": "/uranus-subaru-2008-2024",
+    "6518": "/1999-jg29-dust-tail"
   },
   "verifications": {
     "jws059": [
