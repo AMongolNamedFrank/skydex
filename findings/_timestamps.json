@@ -9768,6 +9768,10 @@
       "at": "2026-12-21T02:24:22Z",
       "sha": "b858d3c"
     },
+    "pa30-sn1181-jwst-miri-velocity-resolved-ionization": {
+      "at": "2027-01-01T03:06:23Z",
+      "sha": "d94b583"
+    },
     "palomar-two-plate-vanishing-star-search-001": {
       "at": "2026-12-29T20:22:31Z",
       "sha": "aac4c42"
@@ -30044,7 +30048,8 @@
     "6222": "/gct0010#followup-ztf-cutout-mask-audit",
     "6223": "/ucac2-9255556-heaviest-neutron-star-or-lightest-black-hole",
     "6224": "/toi-1943-hot-neptune-mass#followup-own-dips-and-speeds-confirm-the-planet",
-    "6225": "/roman-1028-red-star-two-hour-variation"
+    "6225": "/roman-1028-red-star-two-hour-variation",
+    "6226": "/pa30-sn1181-jwst-miri-velocity-resolved-ionization"
   },
   "verifications": {
     "jws059": [
