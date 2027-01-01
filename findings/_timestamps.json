@@ -17084,6 +17084,10 @@
       "at": "2026-12-31T13:41:01Z",
       "sha": "14baf3b"
     },
+    "wrong-star-rows-in-three-orbit-catalogues": {
+      "at": "2027-01-01T18:08:47Z",
+      "sha": "be06064"
+    },
     "wt-490-a-photocentre-orbit": {
       "at": "2026-12-12T20:44:37Z",
       "sha": "e5a2659"
@@ -31299,7 +31303,8 @@
     "6451": "/kic-2436913-4d",
     "6453": "/decam-archive-32-tnos-landi",
     "6454": "/no-warm-region-of-stars-near-us",
-    "6455": "/simbad-velocity-table-faults"
+    "6455": "/simbad-velocity-table-faults",
+    "6456": "/wrong-star-rows-in-three-orbit-catalogues"
   },
   "verifications": {
     "jws059": [
