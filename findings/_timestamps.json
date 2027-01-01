@@ -4228,6 +4228,10 @@
       "at": "2026-12-26T14:56:05Z",
       "sha": "3d0dcff"
     },
+    "favia-2015-runaway-m-dwarfs-gaia-dr4": {
+      "at": "2027-01-01T23:36:36Z",
+      "sha": "9d36d59"
+    },
     "fdr0002": {
       "at": "2026-12-29T01:46:53Z",
       "sha": "7ff6f4f"
@@ -8747,6 +8751,10 @@
     "jwst-free-time-eclipses-toi849b-toi1075b": {
       "at": "2026-12-30T00:00:47Z",
       "sha": "de91642"
+    },
+    "jwst-go7041-classyir-compact-nev-dwarfs": {
+      "at": "2027-01-01T23:37:34Z",
+      "sha": "d6cc79e"
     },
     "jwst-go8301-mdwarf-disks-c2h2-gas": {
       "at": "2027-01-01T21:42:36Z",
@@ -32361,7 +32369,10 @@
     "6573": "/uvby-catalogue-positions",
     "6574": "/two-t-dwarfs-galactic-plane-wise-spherex",
     "6575": "/hip-40479-orbit-44-days-not-58",
-    "6576": "/koi-2677-koi-5833-gaia-dr4-eccentric-binaries#followup-koi-5833-secured-dips-match-the-red-dwarfs-light"
+    "6576": "/koi-2677-koi-5833-gaia-dr4-eccentric-binaries#followup-koi-5833-secured-dips-match-the-red-dwarfs-light",
+    "6577": "/favia-2015-runaway-m-dwarfs-gaia-dr4",
+    "6578": "/tic-116158958-two-planets",
+    "6579": "/jwst-go7041-classyir-compact-nev-dwarfs"
   },
   "verifications": {
     "jws059": [
