@@ -21358,6 +21358,10 @@
       "at": "2026-12-25T13:57:39Z",
       "sha": "04b7fae"
     },
+    "tic-13344668b-tess-s98-transit-ephemeris/third-dip-in-new-tess-data-confirms-the-period": {
+      "at": "2027-01-01T04:34:21Z",
+      "sha": "ca8fbce"
+    },
     "tic-134813099-gaia-dr4-6151196331055251712-triple/third-star-gives-half-the-light": {
       "at": "2026-12-26T06:44:03Z",
       "sha": "a8737b0"
@@ -30118,7 +30122,8 @@
     "6240": "/igr-j17361-201-hz-pulsar",
     "6241": "/sdss-dr20-compact-binaries-vlass41-racs-radio-transients#followup-nights-with-shifted-speeds",
     "6242": "/roman-xmm-lss-nine-distant",
-    "6243": "/euclid-dr1-12-ultracool-companions"
+    "6243": "/euclid-dr1-12-ultracool-companions",
+    "6244": "/tic-13344668b-tess-s98-transit-ephemeris#followup-third-dip-in-new-tess-data-confirms-the-period"
   },
   "verifications": {
     "jws059": [
