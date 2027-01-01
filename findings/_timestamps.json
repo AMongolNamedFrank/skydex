@@ -7768,6 +7768,10 @@
       "at": "2026-12-17T21:53:01Z",
       "sha": "28bb2f1"
     },
+    "hills-near-the-face-on-mars": {
+      "at": "2027-01-01T12:17:36Z",
+      "sha": "06dc091"
+    },
     "hip-11000-b": {
       "at": "2026-12-25T15:00:46Z",
       "sha": "d7f1578"
@@ -30869,7 +30873,8 @@
     "6344": "/gaia-dr4-13-ultracool-companions-missing-from-lists",
     "6345": "/gaia-dr4-bh-impostor-triples#followup-three-stellar-spectra",
     "6346": "/hydrogen-cloud-like-the-blue-ring-nebula",
-    "6347": "/epic-246065013-6d"
+    "6347": "/epic-246065013-6d",
+    "6348": "/hills-near-the-face-on-mars"
   },
   "verifications": {
     "jws059": [
