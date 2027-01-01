@@ -13756,6 +13756,10 @@
       "at": "2026-12-29T20:38:33Z",
       "sha": "5ee9360"
     },
+    "shaya-olling-2011-wide-companions-gaia-dr4": {
+      "at": "2027-01-01T22:58:35Z",
+      "sha": "22f4d5f"
+    },
     "shcg001-rubin-decam-subaru-tno": {
       "at": "2026-12-23T17:12:57Z",
       "sha": "ca250c7"
@@ -14831,6 +14835,10 @@
     "tic-115551601-01": {
       "at": "2026-12-24T04:56:16Z",
       "sha": "739fdc7"
+    },
+    "tic-116158958-two-planets": {
+      "at": "2027-01-01T22:58:54Z",
+      "sha": "333c7e0"
     },
     "tic-119301005-eclipsing-binary": {
       "at": "2026-12-30T06:06:34Z",
@@ -32316,7 +32324,9 @@
     "6563": "/tic-9458494-triple-star-candidate#followup-third-star-seen-and-weighed",
     "6565": "/ngc-2477-3170-orbit-and-companion",
     "6566": "/decam-archive-32-tnos-landi",
-    "6568": "/23-nearby-red-dwarf-systems-first-distances#followup-fourteen-more-near-systems"
+    "6567": "/tic-116158958-two-planets",
+    "6568": "/23-nearby-red-dwarf-systems-first-distances#followup-fourteen-more-near-systems",
+    "6569": "/shaya-olling-2011-wide-companions-gaia-dr4"
   },
   "verifications": {
     "jws059": [
