@@ -18418,6 +18418,10 @@
       "at": "2026-12-15T17:24:01Z",
       "sha": "5ab96c7"
     },
+    "bright-third-stars-two-eclipsing-triples/third-stars-confirmed-by-single-speeds": {
+      "at": "2027-01-01T21:04:13Z",
+      "sha": "b50a093"
+    },
     "carina-red-clump-background-group-candidate/red-sources-sit-on-small-dust-clouds": {
       "at": "2026-12-29T01:04:13Z",
       "sha": "e715b33"
@@ -32207,7 +32211,8 @@
     "6538": "/gaia-dr4-4360749599221880320-dark-companion#followup-positions-before-and-after-gaia",
     "6539": "/two-eclipsing-cvs-one-asynchronous-polar-candidate",
     "6540": "/j162109-394632-red-giant-at-1600-km-per-s-hendrik#followup-tdss-selection-and-calcium-line-checks",
-    "6541": "/j162109-394632-red-giant-at-1600-km-per-s-hendrik#followup-giant-in-spherex-not-from-galactic-centre-or-lmc"
+    "6541": "/j162109-394632-red-giant-at-1600-km-per-s-hendrik#followup-giant-in-spherex-not-from-galactic-centre-or-lmc",
+    "6542": "/bright-third-stars-two-eclipsing-triples#followup-third-stars-confirmed-by-single-speeds"
   },
   "verifications": {
     "jws059": [
