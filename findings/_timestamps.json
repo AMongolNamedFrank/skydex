@@ -200,6 +200,10 @@
       "at": "2026-12-13T21:43:37Z",
       "sha": "8fb428b"
     },
+    "2026-da94": {
+      "at": "2027-01-01T22:30:02Z",
+      "sha": "be91de8"
+    },
     "2026-du71-12yr-precovery": {
       "at": "2026-12-29T01:44:01Z",
       "sha": "b503b37"
@@ -32272,7 +32276,8 @@
     "6551": "/gaia-dr4-2191868389796910336-dark-companion#followup-july-2014-and-the-stars-type",
     "6552": "/hd-131356-orbit-tilt-and-companion-mass#followup-companion-seen-where-the-orbit-puts-it",
     "6553": "/himalia-nh-psf-diameter",
-    "6554": "/j162109-394632-red-giant-at-1600-km-per-s-hendrik#followup-giant-census-gaia-dr4-and-virac2"
+    "6554": "/j162109-394632-red-giant-at-1600-km-per-s-hendrik#followup-giant-census-gaia-dr4-and-virac2",
+    "6555": "/2026-da94"
   },
   "verifications": {
     "jws059": [
