@@ -20362,6 +20362,10 @@
       "at": "2026-12-27T15:04:54Z",
       "sha": "ec82c49"
     },
+    "nirps-nir-laser-line-search/eight-of-13-peaks-are-particle-hits": {
+      "at": "2027-01-01T09:26:59Z",
+      "sha": "9bcfd11"
+    },
     "nscn-v3-0182-0191-0196/nsc-decam-catalogue-precovery": {
       "at": "2026-12-16T08:15:16Z",
       "sha": "8f7392b"
@@ -23819,6 +23823,9 @@
     ],
     "nine-white-dwarfs-minute-periods-hendrik/five-white-dwarf-waveforms": [
       "findings/followups/nine-white-dwarfs-minute-periods-hendrik/assets/five-white-dwarf-waveforms/folds.webp"
+    ],
+    "nirps-nir-laser-line-search/eight-of-13-peaks-are-particle-hits": [
+      "findings/followups/nirps-nir-laser-line-search/assets/eight-of-13-peaks-are-particle-hits/particle-hits.webp"
     ],
     "nscn-v3-0182-0191-0196/tess-ztf-pan-starrs-arc-2010-2026-pixel-check": [
       "findings/followups/nscn-v3-0182-0191-0196/assets/tess-ztf-pan-starrs-arc-2010-2026-pixel-check/decam_z_2018-09-02.webp"
@@ -30408,7 +30415,8 @@
     "6296": "/lynx-nova-1984#followup-vsx-later-plate",
     "6297": "/hd-108236-b-c-same-mass#followup-own-speeds-confirm-the-equal-masses",
     "6298": "/star-vanishing-every-six-months-since-2020-hendrik#followup-clock-of-182-days-2026",
-    "6299": "/sfjc-archival-tno-precoveries"
+    "6299": "/sfjc-archival-tno-precoveries",
+    "6300": "/nirps-nir-laser-line-search#followup-eight-of-13-peaks-are-particle-hits"
   },
   "verifications": {
     "jws059": [
