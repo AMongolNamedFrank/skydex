@@ -22974,6 +22974,10 @@
       "at": "2026-12-31T07:30:22Z",
       "sha": "c587d35"
     },
+    "validated-planets-batch-006-part-1/credit-correction-2027-01-01": {
+      "at": "2027-01-01T15:48:10Z",
+      "sha": "488ae66"
+    },
     "validated-planets-batch-006-part-2/credit-correction-2026-12-31": {
       "at": "2026-12-31T13:13:41Z",
       "sha": "8b45cd3"
@@ -23129,6 +23133,10 @@
     "wdj2057-1131/ztf-pixel-check": {
       "at": "2026-12-24T22:42:09Z",
       "sha": "8bd4f43"
+    },
+    "webb-nircam-false-motion/second-image-beside-saturns-moons": {
+      "at": "2027-01-01T15:48:51Z",
+      "sha": "8f2b524"
     },
     "weighing-85-dark-companions/eleven-orbits-fail-and-23-hold": {
       "at": "2026-12-30T03:14:28Z",
@@ -25143,6 +25151,9 @@
     ],
     "wdj1926-0034/ps1-galex-ztf2026-phase-record": [
       "findings/followups/wdj1926-0034/assets/ps1-galex-ztf2026-phase-record/figure.webp"
+    ],
+    "webb-nircam-false-motion/second-image-beside-saturns-moons": [
+      "findings/followups/webb-nircam-false-motion/assets/second-image-beside-saturns-moons/five-moons.webp"
     ],
     "white-dwarf-weighed-by-bent-light/companions-neighbours-and-more-lenses": [
       "findings/followups/white-dwarf-weighed-by-bent-light/assets/companions-neighbours-and-more-lenses/sky-2018.webp",
@@ -31123,7 +31134,9 @@
     "6403": "/de-circini-1929-outburst",
     "6404": "/validated-planets-batch-014-part-1",
     "6405": "/twenty-white-dwarfs-beside-stars-with-hidden-companions",
-    "6406": "/kic-2437595-6d#followup-offset-fades-but-odd-and-even-dips-may-differ"
+    "6406": "/kic-2437595-6d#followup-offset-fades-but-odd-and-even-dips-may-differ",
+    "6407": "/validated-planets-batch-002-part-2",
+    "6408": "/webb-nircam-false-motion#followup-second-image-beside-saturns-moons"
   },
   "verifications": {
     "jws059": [
