@@ -13024,6 +13024,10 @@
       "at": "2026-12-27T08:14:09Z",
       "sha": "3d8d84d"
     },
+    "shcg009-subaru-decam-detached-tno": {
+      "at": "2027-01-01T15:12:44Z",
+      "sha": "6048860"
+    },
     "sheu26-dual-galaxy-lensed-quasar-time-delays": {
       "at": "2026-12-20T11:49:07Z",
       "sha": "6a0f3e4"
@@ -31063,7 +31067,8 @@
     "6390": "/gaia-dr4-13-ultracool-companions-missing-from-lists",
     "6391": "/kondojiro-carbon-dioxide-june-2025",
     "6392": "/gaia-dr4-dip-candidate-catalogue",
-    "6393": "/ceres-water-vapour-jwst-2023#followup-water-confirmed-and-its-ortho-para-ratio"
+    "6393": "/ceres-water-vapour-jwst-2023#followup-water-confirmed-and-its-ortho-para-ratio",
+    "6394": "/shcg009-subaru-decam-detached-tno"
   },
   "verifications": {
     "jws059": [
