@@ -16328,6 +16328,10 @@
       "at": "2026-12-27T04:41:51Z",
       "sha": "1ebbf72"
     },
+    "vela-x-1-orbit-shrinking": {
+      "at": "2027-01-01T16:49:12Z",
+      "sha": "1644238"
+    },
     "venus-co2-rotational-raman-comb-espresso-harps-espadons": {
       "at": "2026-12-23T12:34:23Z",
       "sha": "25913ee"
@@ -31165,7 +31169,8 @@
     "6415": "/tess-independent-search-planet-candidates-2026",
     "6416": "/cassiopeia-1612-schedir",
     "6417": "/koi-4193-94d#followup-no-grazing-star-on-a-round-orbit",
-    "6418": "/cosmic-rays-earthquakes-after-2018"
+    "6418": "/cosmic-rays-earthquakes-after-2018",
+    "6421": "/vela-x-1-orbit-shrinking"
   },
   "verifications": {
     "jws059": [
