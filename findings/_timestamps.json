@@ -16420,6 +16420,10 @@
       "at": "2026-12-28T20:49:13Z",
       "sha": "bddf07a"
     },
+    "two-t-dwarfs-galactic-plane-wise-spherex": {
+      "at": "2027-01-01T23:08:31Z",
+      "sha": "afc9ce1"
+    },
     "two-variable-orbit-tests": {
       "at": "2026-12-30T08:48:08Z",
       "sha": "8c77f95"
@@ -32346,7 +32350,8 @@
     "6570": "/seven-distant-objects-coias-tracklets",
     "6571": "/oppenheimer-2001-white-dwarfs-gaia-dr4",
     "6572": "/roman-1046-four-eclipsing-pairs#followup-eb2-second-eclipse",
-    "6573": "/uvby-catalogue-positions"
+    "6573": "/uvby-catalogue-positions",
+    "6574": "/two-t-dwarfs-galactic-plane-wise-spherex"
   },
   "verifications": {
     "jws059": [
