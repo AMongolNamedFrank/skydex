@@ -664,6 +664,10 @@
       "at": "2026-12-25T09:11:18Z",
       "sha": "cca6ab6"
     },
+    "asteroid-trails-in-old-sky-surveys": {
+      "at": "2027-01-01T00:02:01Z",
+      "sha": "1c12d7b"
+    },
     "asteroids-listed-as-stars-around-1900": {
       "at": "2026-12-31T13:08:18Z",
       "sha": "a22bfcc"
@@ -29883,7 +29887,8 @@
     "6168": "/canucs-dr1-tangential-magnification",
     "6169": "/hd-197906-inner-pair",
     "6170": "/berdyayev-and-17-hidden-asteroid-pairs",
-    "6171": "/berdyayev-and-17-hidden-asteroid-pairs"
+    "6171": "/berdyayev-and-17-hidden-asteroid-pairs",
+    "6172": "/asteroid-trails-in-old-sky-surveys"
   },
   "verifications": {
     "jws059": [
