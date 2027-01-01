@@ -8588,6 +8588,10 @@
       "at": "2026-12-30T22:57:47Z",
       "sha": "fa1fd65"
     },
+    "leavitt-cepheids-a-century-later": {
+      "at": "2027-01-01T10:35:45Z",
+      "sha": "4939566"
+    },
     "lens-first-silent-lensed-grb-search": {
       "at": "2026-12-14T16:30:57Z",
       "sha": "863288c"
@@ -21294,6 +21298,10 @@
       "at": "2026-12-27T17:14:36Z",
       "sha": "66bbd54"
     },
+    "sixty-stars-pattern-przybylskis-star/two-hundred-thirty-one-more-stars": {
+      "at": "2027-01-01T10:35:32Z",
+      "sha": "348d0dd"
+    },
     "sky-hunt-itf-links-2026-12/archive-tests-s252-l012-d001": {
       "at": "2026-12-21T01:56:06Z",
       "sha": "89c1f2b"
@@ -30477,7 +30485,10 @@
     "6312": "/kondojiro-carbon-dioxide-june-2025#followup-all-colors-and-forecast-2027",
     "6313": "/wise-j0404-6420-t9-companion-cpd-64-303",
     "6316": "/decam-archive-32-tnos-landi",
-    "6317": "/gonggong-system-mass"
+    "6317": "/gonggong-system-mass",
+    "6318": "/leavitt-cepheids-a-century-later",
+    "6319": "/gonggong-system-mass",
+    "6320": "/sixty-stars-pattern-przybylskis-star#followup-two-hundred-thirty-one-more-stars"
   },
   "verifications": {
     "jws059": [
