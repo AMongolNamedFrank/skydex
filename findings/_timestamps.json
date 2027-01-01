@@ -19106,6 +19106,10 @@
       "at": "2026-12-16T18:27:36Z",
       "sha": "f66e4ec"
     },
+    "gaia-dr4-southern-quasar-time-delays-h0/three-already-printed-one-open": {
+      "at": "2027-01-01T08:54:41Z",
+      "sha": "4830b19"
+    },
     "gaia-dr4-spherex-6012744383779376640-compact-binaries/masses-hold-if-dark": {
       "at": "2026-12-28T18:24:36Z",
       "sha": "525b9a4"
@@ -23304,6 +23308,9 @@
     ],
     "gaia-dr4-solar-acceleration-systematics/degree-ten-acceleration-and-redshift": [
       "findings/followups/gaia-dr4-solar-acceleration-systematics/assets/degree-ten-acceleration-and-redshift/audit.webp"
+    ],
+    "gaia-dr4-southern-quasar-time-delays-h0/three-already-printed-one-open": [
+      "findings/followups/gaia-dr4-southern-quasar-time-delays-h0/assets/three-already-printed-one-open/delays.webp"
     ],
     "gaia-dr4-substellar-orbits-velocity-test/orbits-that-are-not-there": [
       "findings/followups/gaia-dr4-substellar-orbits-velocity-test/assets/orbits-that-are-not-there/hero.webp",
@@ -30379,7 +30386,8 @@
     "6290": "/2017-sl25-vst-recovery",
     "6291": "/gaia-dr4-eleven-lensed-quasar-time-delays-h0#followup-false-alarms-from-4000-random-pairs",
     "6292": "/hd-38283-b-not-seen-by-harps",
-    "6293": "/tic-165793290-triple"
+    "6293": "/tic-165793290-triple",
+    "6294": "/gaia-dr4-southern-quasar-time-delays-h0#followup-three-already-printed-one-open"
   },
   "verifications": {
     "jws059": [
