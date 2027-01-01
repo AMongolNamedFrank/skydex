@@ -22054,6 +22054,10 @@
       "at": "2026-12-27T16:03:23Z",
       "sha": "e606638"
     },
+    "two-giants-hidden-by-spinning-discs/turning-gas-confirmed-and-fits-the-mass": {
+      "at": "2027-01-01T07:55:02Z",
+      "sha": "e1df152"
+    },
     "two-heavy-white-dwarf-or-neutron-star-candidates-within-300-ly/bd09-2310-3body-etv-confirmation": {
       "at": "2026-12-13T06:14:05Z",
       "sha": "fbefe54"
@@ -30309,7 +30313,8 @@
     "6277": "/ax-j1754-177-hz-pulsar",
     "6278": "/euclid-dr1-13-more-ultracool-companions",
     "6279": "/2010-dj117-itf-link",
-    "6280": "/parallax-175-asteroid-linkages"
+    "6280": "/parallax-175-asteroid-linkages",
+    "6281": "/two-giants-hidden-by-spinning-discs#followup-turning-gas-confirmed-and-fits-the-mass"
   },
   "verifications": {
     "jws059": [
