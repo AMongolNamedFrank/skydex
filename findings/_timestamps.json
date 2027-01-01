@@ -7984,6 +7984,10 @@
       "at": "2026-12-18T17:13:31Z",
       "sha": "4447b64"
     },
+    "hip-40479-orbit-44-days-not-58": {
+      "at": "2027-01-01T23:12:24Z",
+      "sha": "4c3fb2c"
+    },
     "hip-4754-hidden-pair": {
       "at": "2026-12-31T13:19:04Z",
       "sha": "331f067"
@@ -32351,7 +32355,8 @@
     "6571": "/oppenheimer-2001-white-dwarfs-gaia-dr4",
     "6572": "/roman-1046-four-eclipsing-pairs#followup-eb2-second-eclipse",
     "6573": "/uvby-catalogue-positions",
-    "6574": "/two-t-dwarfs-galactic-plane-wise-spherex"
+    "6574": "/two-t-dwarfs-galactic-plane-wise-spherex",
+    "6575": "/hip-40479-orbit-44-days-not-58"
   },
   "verifications": {
     "jws059": [
