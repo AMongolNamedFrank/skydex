@@ -1,0 +1,21 @@
+r 0.40-0.55 ( 703 km): Q 6.91 +- 1.31 [1e26 at .5 km/s], column 4.91e+13 cm-2, light 4849 MJy/sr
+r 0.55-0.70 ( 920 km): Q 6.66 +- 1.07 [1e26 at .5 km/s], column 3.62e+13 cm-2, light 1980 MJy/sr
+r 0.70-0.90 (1178 km): Q 8.40 +- 1.02 [1e26 at .5 km/s], column 3.57e+13 cm-2, light 972 MJy/sr
+r 0.90-1.10 (1469 km): Q 9.72 +- 1.18 [1e26 at .5 km/s], column 3.31e+13 cm-2, light 540 MJy/sr
+r 1.10-1.35 (1798 km): Q 9.98 +- 0.94 [1e26 at .5 km/s], column 2.77e+13 cm-2, light 296 MJy/sr
+r 1.35-1.60 (2158 km): Q 8.97 +- 0.92 [1e26 at .5 km/s], column 2.08e+13 cm-2, light 174 MJy/sr
+r 1.60-1.90 (2541 km): Q 11.20 +- 1.29 [1e26 at .5 km/s], column 2.20e+13 cm-2, light 112 MJy/sr
+r 1.90-2.30 (3007 km): Q 8.05 +- 1.59 [1e26 at .5 km/s], column 1.34e+13 cm-2, light 63 MJy/sr
+index -0.74 +- 0.11
+1/rho + uniform: uniform as fraction of 1/rho part at 1 arcsec 0.295 +- 0.133
+PA   0: Q 9.17 +- 1.00
+PA  45: Q 9.01 +- 1.16
+PA  90: Q 9.07 +- 1.67
+PA 135: Q 10.17 +- 1.29
+PA 180: Q 9.53 +- 1.24
+PA 225: Q 8.28 +- 1.35
+PA 270: Q 6.07 +- 1.18
+PA 315: Q 10.06 +- 1.24
+Pallas with 0 injected: recovered 0.27 +- 0.46
+Pallas with 3 injected: recovered 3.19 +- 0.55
+Pallas with 9 injected: recovered 9.05 +- 0.88

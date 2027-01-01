@@ -1,0 +1,9 @@
+Output of ctrl_s3d.py: the five cold-water lines fitted together, same instrument setting
+1-CERES    2023-01-18T22:27:32.332 ring 0.50-1.60 core/ring core light 346 MJy/sr, core 174062 | velosys 26.8 km/s | best |v|<150: 10.5 sigma at -45 km/s, peak 46.70 MJy/sr = 13.50% of ring light | 1 sigma 4.56 | false max 3.3 min -1.6
+2-PALLAS   2022-10-01T15:22:06.234 ring 0.50-1.60 core/ring core light 103 MJy/sr, core 103310 | velosys 4.8 km/s | best |v|<150: 2.4 sigma at +0 km/s, peak 4.65 MJy/sr = 4.52% of ring light | 1 sigma 2.02 | false max 3.3 min -2.2
+Astraea    2025-08-14T08:51:50.128 ring 0.30-1.60 core/ring core light 23 MJy/sr, core 12219 | velosys -18.3 km/s | best |v|<150: 1.5 sigma at +15 km/s, peak 1.08 MJy/sr = 4.71% of ring light | 1 sigma 0.67 | false max 2.5 min -2.5
+ENCELADUS  2022-11-09T23:13:23.577 ring 0.50-1.60 core/ring core light 5 MJy/sr, core 1288 | velosys 22.6 km/s | best |v|<150: 10.7 sigma at +15 km/s, peak 20.98 MJy/sr = 419.86% of ring light | 1 sigma 2.01 | false max 3.8 min -1.3
+EUROPA     2022-11-23T07:59:04.194 ring 0.70-1.60 core/ring core light 480 MJy/sr, core 118524 | velosys 26.7 km/s | best |v|<150: 1.3 sigma at +90 km/s, peak 2.99 MJy/sr = 0.62% of ring light | 1 sigma 2.57 | false max 2.0 min -2.2
+P330E      2022-08-07T12:39:51.668 ring 0.30-1.60 core/ring core light 0 MJy/sr, core 1905 | velosys 17.9 km/s | best |v|<150: 1.2 sigma at -15 km/s, peak 0.27 MJy/sr = 191.16% of ring light | 1 sigma 0.23 | false max 3.1 min -1.9
+PSYCHE     2023-03-05T05:46:30.811 ring 0.30-1.60 core/ring core light -12 MJy/sr, core 24353 | velosys 8.8 km/s | best |v|<150: 1.1 sigma at +15 km/s, peak 2.41 MJy/sr = -20.34% of ring light | 1 sigma 2.02 | false max 2.2 min -1.8
+UCD-736    2023-01-18T14:20:30.746 ring 0.30-1.60 core/ring core light 0 MJy/sr, core 28 | velosys -27.1 km/s | best |v|<150: 1.3 sigma at +15 km/s, peak 0.03 MJy/sr = 10.19% of ring light | 1 sigma 0.02 | false max 3.3 min -2.4

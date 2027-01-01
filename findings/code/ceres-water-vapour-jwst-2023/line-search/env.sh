@@ -1,0 +1,2 @@
+export TMPDIR="$PWD/.cache" XDG_CACHE_HOME="$PWD/.cache" MPLCONFIGDIR="$PWD/.cache/mpl" HOME="$PWD/.cache" PIP_DISABLE_PIP_VERSION_CHECK=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+source .venv/bin/activate

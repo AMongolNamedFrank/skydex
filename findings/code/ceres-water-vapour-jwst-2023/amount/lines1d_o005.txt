@@ -1,0 +1,45 @@
+Pallas false places n=443 rms 1.58 max 4.03 min -5.11
+rest um  transition  share(20K) | peak MJy/sr at 1000 km | SNR | model peak at Q=9.8 | own velocity km/s (pipeline frame, minus expected Ceres)
+2.6267 2 1 1 > 1 1 0      0.020 |  -10.8 +-  4.5 |  -2.4 |   8.5 | -
+2.6306 2 0 2 > 1 0 1      0.130 |    5.8 +-  4.5 |   1.3 |  54.6 | -
+2.6459 1 0 1 > 0 0 0      0.062 |    1.8 +-  4.9 |   0.4 |  28.0 | -
+2.6671 1 1 1 > 1 1 0      0.040 |   -3.2 +-  4.8 |  -0.7 |  17.2 | -
+2.6794 0 0 0 > 1 0 1      0.198 |    6.3 +-  5.0 |   1.3 |  90.9 | -
+2.6938 1 1 1 > 2 1 2      0.041 |   -4.4 +-  5.0 |  -0.9 |  17.9 | -
+2.6959 1 0 1 > 2 0 2      0.130 |    6.7 +-  5.2 |   1.3 |  57.3 | -
+2.7112 2 0 2 > 3 0 3      0.210 |    6.2 +-  5.4 |   1.1 |  94.0 | -
+2.7203 2 1 1 > 3 1 2      0.040 |  -14.3 +-  5.4 |  -2.7 |  18.0 | -
+no gas chi2 1142 / 674
+T  5 Q=0.58 +- 0.24 chi2 1128
+T  8 Q=0.58 +- 0.25 chi2 1129
+T 10 Q=0.58 +- 0.26 chi2 1129
+T 12 Q=0.58 +- 0.27 chi2 1130
+T 15 Q=0.57 +- 0.28 chi2 1132
+T 20 Q=0.56 +- 0.31 chi2 1134
+T 25 Q=0.53 +- 0.34 chi2 1136
+T 30 Q=0.50 +- 0.36 chi2 1137
+T 40 Q=0.42 +- 0.41 chi2 1139
+T 50 Q=0.34 +- 0.45 chi2 1141
+T 75 Q=0.13 +- 0.53 chi2 1142
+T100 Q=-0.07 +- 0.61 chi2 1142
+T200 Q=-0.71 +- 0.85 chi2 1140
+LSF 1.5 pix Q=0.47 chi2 1131
+LSF 1.8 pix Q=0.53 chi2 1131
+LSF 2.0 pix Q=0.55 chi2 1131
+LSF 2.2 pix Q=0.57 chi2 1132
+LSF 2.5 pix Q=0.58 chi2 1133
+LSF 3.0 pix Q=0.57 chi2 1135
+shift -60 Q=0.05 chi2 1142
+shift -50 Q=0.20 chi2 1141
+shift -40 Q=0.33 chi2 1139
+shift -30 Q=0.44 chi2 1136
+shift -20 Q=0.51 chi2 1134
+shift -10 Q=0.56 chi2 1132
+shift 0 Q=0.57 chi2 1132
+shift 10 Q=0.56 chi2 1132
+shift 20 Q=0.52 chi2 1134
+shift 30 Q=0.46 chi2 1135
+shift 40 Q=0.38 chi2 1137
+shift 50 Q=0.30 chi2 1139
+shift 60 Q=0.21 chi2 1141
+chi2 gain true 8; shuffled strengths (300): max 17, median -0

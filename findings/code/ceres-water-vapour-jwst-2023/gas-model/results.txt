@@ -1,0 +1,11 @@
+Main numbers (herschel.py, cases.py and a one-spot scan). Rates in 1e27 molecules per second. Herschel line shapes were read off published plots.
+JWST, falls stick: 150 K 0.72, 200 K 0.74, 240 K 0.79 (+-0.04 to 0.05); share escaping 0.44 0.59 0.67; fall-off misfit 7.4 5.0 4.0 (5 rings); sunlit side and noon patch within 0.04 of these.
+JWST, falls hop: 0.36 0.48 0.57; share escaping 0.92 0.95 0.96; falls per fresh molecule 1.11 0.62 0.44; misfit 9.6 6.2 5.0.
+Predicted sunward asymmetry: globe stick 0.00, day stick -0.00 +0.04 +0.05, day hop +0.09 +0.10 +0.10, globe hop +0.11 +0.09 +0.08, noon patch -0.04 to +0.09.
+Mix even globe + sunlit side: 0.32 +- 0.46 and 0.41 +- 0.47.
+Speed by fall-off (even globe; gain over 200 K): 100 K -53, 150 K -17, 300 K +8, 500 K +9, 1000 K +16, 4000 K +4 (noise 6 to 16). Rate 0.82 0.72 0.86 1.13 1.76 4.00.
+Herschel (11 Oct | 24 Oct | 6 Mar; best, 2 sigma range): globe stick 200 K 0.50 (0.22-1.00) | 0.28 (0.16-0.50) | 0.16 (0.09-0.28); globe hop 200 K 0.32 (0.13-0.63) | 0.18 (0.09-0.32) | 0.10 (0.05-0.18);
+ day stick 200 K 0.32 (0.09-0.79) | 0.07 (0.04-0.13) | 0.03 (0.01-0.06); day hop 200 K 0.20 (0.07-0.50) | 0.06 (0.03-0.11) | 0.03 (0.01-0.05). Trapped 557 GHz light changes these by under 20%.
+VLT 2018 2 sigma limit, 140 175 200 220 240 K: stick 1.20 1.11 1.10 1.03 1.02; hop 0.53 0.65 0.67 0.69 0.73; bound kept aloft 0.21 0.23 0.27 0.30 0.33 (printed by its authors: 0.18, 0.20, 0.23 at 140, 175, 220 K).
+One-spot scan (11 x 24 places, steady and sunlit, 150 K, 200 K, and narrow jets): every single place misses by 3.8 sigma or more as the only source. No place beats an even globe (84% of even-globe worlds do as well or better).
+ Largest share one steady spot can hold beside an even globe (95%): median 0.20, range 0.12 to 0.52 (200 K).
