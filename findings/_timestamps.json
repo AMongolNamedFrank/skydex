@@ -16856,6 +16856,10 @@
       "at": "2026-12-29T14:52:12Z",
       "sha": "07a565f"
     },
+    "uvby-catalogue-positions": {
+      "at": "2027-01-01T23:05:56Z",
+      "sha": "fa3e3b6"
+    },
     "uvudf-2d-pixel-model-highz-lyc-null": {
       "at": "2026-12-18T11:37:07Z",
       "sha": "8f00209"
@@ -32341,7 +32345,8 @@
     "6569": "/shaya-olling-2011-wide-companions-gaia-dr4",
     "6570": "/seven-distant-objects-coias-tracklets",
     "6571": "/oppenheimer-2001-white-dwarfs-gaia-dr4",
-    "6572": "/roman-1046-four-eclipsing-pairs#followup-eb2-second-eclipse"
+    "6572": "/roman-1046-four-eclipsing-pairs#followup-eb2-second-eclipse",
+    "6573": "/uvby-catalogue-positions"
   },
   "verifications": {
     "jws059": [
