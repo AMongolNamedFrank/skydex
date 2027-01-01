@@ -20546,6 +20546,10 @@
       "at": "2026-12-31T11:33:40Z",
       "sha": "34ea5ef"
     },
+    "kic-2437595-6d/offset-fades-but-odd-and-even-dips-may-differ": {
+      "at": "2027-01-01T15:43:00Z",
+      "sha": "8da7531"
+    },
     "kic-6448982-neutron-star-candidate/independent-blind-dr4-confirmation": {
       "at": "2026-12-19T03:29:35Z",
       "sha": "40a4602"
@@ -31118,7 +31122,8 @@
     "6402": "/gaia-dr4-13-ultracool-companions-missing-from-lists",
     "6403": "/de-circini-1929-outburst",
     "6404": "/validated-planets-batch-014-part-1",
-    "6405": "/twenty-white-dwarfs-beside-stars-with-hidden-companions"
+    "6405": "/twenty-white-dwarfs-beside-stars-with-hidden-companions",
+    "6406": "/kic-2437595-6d#followup-offset-fades-but-odd-and-even-dips-may-differ"
   },
   "verifications": {
     "jws059": [
