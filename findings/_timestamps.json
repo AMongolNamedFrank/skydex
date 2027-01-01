@@ -20910,6 +20910,10 @@
       "at": "2026-12-18T15:36:18Z",
       "sha": "c14c17d"
     },
+    "one-orbit-for-two-names-beyond-neptune/old-pictures-light-for-six-of-seven-pairs": {
+      "at": "2027-01-01T13:36:37Z",
+      "sha": "edeb733"
+    },
     "orthogon-w5-gaia-dr4-euclid-dark-remnants/the-giant-companion-is-not-shown-to-be-dark": {
       "at": "2026-12-29T01:16:30Z",
       "sha": "681265f"
@@ -24313,6 +24317,9 @@
     ],
     "old-novae-line-near-4-5-microns/magnesium-or-aluminum-eight-novae": [
       "findings/followups/old-novae-line-near-4-5-microns/assets/magnesium-or-aluminum-eight-novae/where-the-line-stands.webp"
+    ],
+    "one-orbit-for-two-names-beyond-neptune/old-pictures-light-for-six-of-seven-pairs": [
+      "findings/followups/one-orbit-for-two-names-beyond-neptune/assets/old-pictures-light-for-six-of-seven-pairs/old-pictures.webp"
     ],
     "pantheon-plus-repeat-variance/unite-delensing-variance": [
       "findings/followups/pantheon-plus-repeat-variance/assets/unite-delensing-variance/goods-s.webp",
@@ -30961,7 +30968,8 @@
     "6367": "/roman-1400-south-three-lens-candidates",
     "6368": "/toi-1036-b-mass",
     "6369": "/no-large-region-without-supernovae",
-    "6370": "/hd-22946-c-d-masses"
+    "6370": "/hd-22946-c-d-masses",
+    "6374": "/one-orbit-for-two-names-beyond-neptune"
   },
   "verifications": {
     "jws059": [
