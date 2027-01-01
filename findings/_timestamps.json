@@ -10544,6 +10544,10 @@
       "at": "2026-12-29T07:10:41Z",
       "sha": "27db820"
     },
+    "pulsar-black-hole-tables-nine-values": {
+      "at": "2027-01-01T17:02:24Z",
+      "sha": "149c052"
+    },
     "pulsar-jerk-constant-xi-audit": {
       "at": "2026-12-25T00:47:56Z",
       "sha": "418ed61"
@@ -11183,6 +11187,10 @@
     "roman-1400-j0225409m044643": {
       "at": "2026-12-24T10:10:53Z",
       "sha": "2c310ba"
+    },
+    "roman-1400-j022834-214322-arc-lens-candidate": {
+      "at": "2027-01-01T17:04:33Z",
+      "sha": "b98f416"
     },
     "roman-1400-n71-four-image-lens-candidates": {
       "at": "2026-12-31T15:58:18Z",
@@ -19305,6 +19313,10 @@
     "gaia-dr4-four-faint-non-nss-ellipsoidal-compact-companions/two-companions-are-sun-like-stars": {
       "at": "2026-12-28T15:46:34Z",
       "sha": "191eb42"
+    },
+    "gaia-dr4-four-southern-galah-skymapper-dark-companions/pulsation-masses-and-light-of-the-companions": {
+      "at": "2027-01-01T17:03:58Z",
+      "sha": "c2b66eb"
     },
     "gaia-dr4-four-uv-verified-detached-dark-companions/orbits-hold-but-hidden-pairs-of-dwarfs-pass-every-test": {
       "at": "2026-12-30T11:55:36Z",
@@ -31175,7 +31187,12 @@
     "6417": "/koi-4193-94d#followup-no-grazing-star-on-a-round-orbit",
     "6418": "/cosmic-rays-earthquakes-after-2018",
     "6421": "/vela-x-1-orbit-shrinking",
-    "6422": "/eddington-ratios-black-hole-tables"
+    "6422": "/eddington-ratios-black-hole-tables",
+    "6423": "/decam-archive-32-tnos-landi",
+    "6424": "/pulsar-black-hole-tables-nine-values",
+    "6425": "/roman-j052048-692819-flare-candidate",
+    "6426": "/roman-1400-j022834-214322-arc-lens-candidate",
+    "6427": "/gaia-dr4-four-southern-galah-skymapper-dark-companions#followup-pulsation-masses-and-light-of-the-companions"
   },
   "verifications": {
     "jws059": [
