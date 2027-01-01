@@ -19570,6 +19570,10 @@
       "at": "2026-12-22T05:28:59Z",
       "sha": "f56a9a8"
     },
+    "hd-108236-b-c-same-mass/own-speeds-confirm-the-equal-masses": {
+      "at": "2027-01-01T09:06:44Z",
+      "sha": "0f1d4d3"
+    },
     "hd-111406-long-period-binary/companion-is-an-eclipsing-pair": {
       "at": "2026-12-28T19:52:11Z",
       "sha": "ffda591"
@@ -30397,7 +30401,8 @@
     "6293": "/tic-165793290-triple",
     "6294": "/gaia-dr4-southern-quasar-time-delays-h0#followup-three-already-printed-one-open",
     "6295": "/cwise-j0730-l6-dwarf-companion-red-dwarf",
-    "6296": "/lynx-nova-1984#followup-vsx-later-plate"
+    "6296": "/lynx-nova-1984#followup-vsx-later-plate",
+    "6297": "/hd-108236-b-c-same-mass#followup-own-speeds-confirm-the-equal-masses"
   },
   "verifications": {
     "jws059": [
