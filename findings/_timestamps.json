@@ -1184,6 +1184,10 @@
       "at": "2026-12-31T12:57:44Z",
       "sha": "7de43f4"
     },
+    "cfht-d4tnom": {
+      "at": "2027-01-01T15:55:27Z",
+      "sha": "567a589"
+    },
     "cfht-wbl360c-faint-shift-and-stack-tno-and-24ccd-census": {
       "at": "2026-12-23T05:00:25Z",
       "sha": "f4722d0"
@@ -31136,7 +31140,8 @@
     "6405": "/twenty-white-dwarfs-beside-stars-with-hidden-companions",
     "6406": "/kic-2437595-6d#followup-offset-fades-but-odd-and-even-dips-may-differ",
     "6407": "/validated-planets-batch-002-part-2",
-    "6408": "/webb-nircam-false-motion#followup-second-image-beside-saturns-moons"
+    "6408": "/webb-nircam-false-motion#followup-second-image-beside-saturns-moons",
+    "6409": "/cfht-d4tnom"
   },
   "verifications": {
     "jws059": [
