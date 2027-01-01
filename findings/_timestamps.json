@@ -7928,6 +7928,10 @@
       "at": "2027-01-01T17:21:13Z",
       "sha": "7c2faf4"
     },
+    "hipparcos-runaways-2011-gaia-dr4": {
+      "at": "2027-01-01T17:49:08Z",
+      "sha": "c77a22a"
+    },
     "hl-del-outbursts-harvard": {
       "at": "2027-01-01T03:35:46Z",
       "sha": "8ce29d0"
@@ -16372,6 +16376,14 @@
       "at": "2027-01-01T15:39:06Z",
       "sha": "279c3f5"
     },
+    "validated-planets-batch-015-part-1": {
+      "at": "2027-01-01T17:46:59Z",
+      "sha": "88a6756"
+    },
+    "validated-planets-batch-015-part-2": {
+      "at": "2027-01-01T17:46:59Z",
+      "sha": "88a6756"
+    },
     "van-maanen-2-dr4-orbit-perspective-artefact": {
       "at": "2026-12-15T14:40:21Z",
       "sha": "a6e5f6e"
@@ -17633,6 +17645,10 @@
     "bd-plus20-1726/reply-to-scorecard": {
       "at": "2026-12-12T10:18:02Z",
       "sha": "b485ea1"
+    },
+    "berdyayev-and-17-hidden-asteroid-pairs/atlas-and-rock-densities-support-the-pairs": {
+      "at": "2027-01-01T17:48:06Z",
+      "sha": "d103e3a"
     },
     "binary-evolution-pulsators-gaia-dr4/combination-peaks-and-early-tess-delays": {
       "at": "2026-12-19T00:57:27Z",
@@ -31267,7 +31283,11 @@
     "6443": "/gaia-dr4-3635262660092409856-six-year-dimming",
     "6444": "/ax-j1754-177-hz-pulsar",
     "6445": "/gaia-dr3-3510296356072166528-1934-outburst",
-    "6446": "/palomar-2-radial-velocity"
+    "6446": "/palomar-2-radial-velocity",
+    "6447": "/validated-planets-batch-015-part-1",
+    "6448": "/145480-2005-tb190-moon-candidate",
+    "6449": "/berdyayev-and-17-hidden-asteroid-pairs#followup-atlas-and-rock-densities-support-the-pairs",
+    "6450": "/hipparcos-runaways-2011-gaia-dr4"
   },
   "verifications": {
     "jws059": [
