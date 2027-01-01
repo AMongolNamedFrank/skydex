@@ -15444,6 +15444,10 @@
       "at": "2027-01-01T14:17:27Z",
       "sha": "20dde64"
     },
+    "twenty-white-dwarfs-beside-stars-with-hidden-companions": {
+      "at": "2027-01-01T15:39:34Z",
+      "sha": "3e16060"
+    },
     "twin-red-dwarfs-future-flyby": {
       "at": "2026-12-27T06:50:55Z",
       "sha": "2a91afb"
@@ -16275,6 +16279,14 @@
     "validated-planets-batch-013-part-2": {
       "at": "2026-12-31T19:30:54Z",
       "sha": "7e67f9d"
+    },
+    "validated-planets-batch-014-part-1": {
+      "at": "2027-01-01T15:39:06Z",
+      "sha": "279c3f5"
+    },
+    "validated-planets-batch-014-part-2": {
+      "at": "2027-01-01T15:39:06Z",
+      "sha": "279c3f5"
     },
     "van-maanen-2-dr4-orbit-perspective-artefact": {
       "at": "2026-12-15T14:40:21Z",
@@ -31103,7 +31115,10 @@
     "6399": "/sips-j1840-4010-eclipsing-red-dwarfs",
     "6400": "/c-2000-a1-december-1999-sightings",
     "6401": "/euclid-dr1-ten-arcs-in-bright-galaxies",
-    "6402": "/gaia-dr4-13-ultracool-companions-missing-from-lists"
+    "6402": "/gaia-dr4-13-ultracool-companions-missing-from-lists",
+    "6403": "/de-circini-1929-outburst",
+    "6404": "/validated-planets-batch-014-part-1",
+    "6405": "/twenty-white-dwarfs-beside-stars-with-hidden-companions"
   },
   "verifications": {
     "jws059": [
