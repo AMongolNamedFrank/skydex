@@ -9764,6 +9764,10 @@
       "at": "2026-12-27T18:37:27Z",
       "sha": "a609d88"
     },
+    "one-orbit-for-two-names-beyond-neptune": {
+      "at": "2027-01-01T08:13:23Z",
+      "sha": "11609ab"
+    },
     "openiti-historical-astrophysics-catalog": {
       "at": "2026-12-18T14:39:32Z",
       "sha": "fb745fd"
@@ -30324,7 +30328,8 @@
     "6280": "/parallax-175-asteroid-linkages",
     "6281": "/two-giants-hidden-by-spinning-discs#followup-turning-gas-confirmed-and-fits-the-mass",
     "6282": "/dso0749-steep-tno-47-au-2006#followup-same-body-as-dso0740",
-    "6283": "/hd-108236-b-c-same-mass"
+    "6283": "/hd-108236-b-c-same-mass",
+    "6284": "/one-orbit-for-two-names-beyond-neptune"
   },
   "verifications": {
     "jws059": [
