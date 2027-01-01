@@ -21798,6 +21798,10 @@
       "at": "2026-12-21T17:56:30Z",
       "sha": "91f25ab"
     },
+    "toi-1036-b-mass/other-stars-hide-part-of-the-dips": {
+      "at": "2027-01-01T02:19:24Z",
+      "sha": "440e6e1"
+    },
     "toi-2357-puffy-planet-mass/own-dip-fit-makes-the-planet-puffier": {
       "at": "2027-01-01T01:49:12Z",
       "sha": "cd96a70"
@@ -30024,7 +30028,8 @@
     "6214": "/toi-2357-puffy-planet-mass#followup-own-dip-fit-makes-the-planet-puffier",
     "6215": "/tess-blind-binary-asteroid-census",
     "6216": "/ax-j1754-177-hz-pulsar",
-    "6217": "/sdss-small-black-holes-in-desi"
+    "6217": "/sdss-small-black-holes-in-desi",
+    "6218": "/toi-1036-b-mass#followup-other-stars-hide-part-of-the-dips"
   },
   "verifications": {
     "jws059": [
