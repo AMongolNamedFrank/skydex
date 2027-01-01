@@ -19834,6 +19834,10 @@
       "at": "2026-12-15T09:42:26Z",
       "sha": "f28be0d"
     },
+    "hst-f814w-faders-infrared-219/warm-glow-2004": {
+      "at": "2027-01-01T08:22:54Z",
+      "sha": "4c0c619"
+    },
     "hst-roman-22yr-cosmos-proper-motions-halo-wds-bds/webb-fourth-look": {
       "at": "2026-12-30T08:23:48Z",
       "sha": "a9c30c5"
@@ -23511,6 +23515,9 @@
     ],
     "hip-90717-ca-ii-335d/forecast-2027": [
       "findings/followups/hip-90717-ca-ii-335d/assets/forecast-2027/forecast.webp"
+    ],
+    "hst-f814w-faders-infrared-219/warm-glow-2004": [
+      "findings/followups/hst-f814w-faders-infrared-219/assets/warm-glow-2004/glow.webp"
     ],
     "hst-roman-22yr-cosmos-proper-motions-halo-wds-bds/webb-fourth-look": [
       "findings/followups/hst-roman-22yr-cosmos-proper-motions-halo-wds-bds/assets/webb-fourth-look/figure.webp"
@@ -30334,7 +30341,8 @@
     "6282": "/dso0749-steep-tno-47-au-2006#followup-same-body-as-dso0740",
     "6283": "/hd-108236-b-c-same-mass",
     "6284": "/one-orbit-for-two-names-beyond-neptune",
-    "6285": "/tess-independent-search-2-more-candidates-2027#followup-all-dips-confirmed-and-no-heavy-companion"
+    "6285": "/tess-independent-search-2-more-candidates-2027#followup-all-dips-confirmed-and-no-heavy-companion",
+    "6286": "/hst-f814w-faders-infrared-219#followup-warm-glow-2004"
   },
   "verifications": {
     "jws059": [
