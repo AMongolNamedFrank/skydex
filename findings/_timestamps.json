@@ -6956,6 +6956,10 @@
       "at": "2027-01-01T23:42:40Z",
       "sha": "c234e3f"
     },
+    "gaia-dr4-vari-yso-vim-dippers": {
+      "at": "2027-01-01T23:45:37Z",
+      "sha": "4b1c0a0"
+    },
     "gaia-dr4-vcc-tess-ellipsoidal-confirmations": {
       "at": "2026-12-13T20:49:27Z",
       "sha": "8688798"
@@ -13488,6 +13492,10 @@
       "at": "2027-01-01T19:51:32Z",
       "sha": "43a0dce"
     },
+    "rubin-lsstcam-ddf-dec2026-supernovae": {
+      "at": "2027-01-01T23:44:50Z",
+      "sha": "7f7ffaf"
+    },
     "rubin-lsstcam-forced-photometry-2026-sne": {
       "at": "2027-01-01T19:52:36Z",
       "sha": "b6fbebb"
@@ -13499,6 +13507,18 @@
     "rubin-lsstcam-high-latitude-hostless-transients": {
       "at": "2027-01-01T23:43:15Z",
       "sha": "a043131"
+    },
+    "rubin-lsstcam-offnuclear-psn-sweeps": {
+      "at": "2027-01-01T23:44:12Z",
+      "sha": "64fbcbd"
+    },
+    "rubin-lsstcam-tier-a-live-ddf-transients": {
+      "at": "2027-01-01T23:44:31Z",
+      "sha": "34a1b6b"
+    },
+    "rubin-lsstcam-tier-c-multinight-transients": {
+      "at": "2027-01-01T23:43:54Z",
+      "sha": "a6709ce"
     },
     "rubin-lsstcam-tier-s-bright-supernovae": {
       "at": "2027-01-01T19:52:30Z",
@@ -17995,6 +18015,10 @@
     "ztf-2023-deep-archival-supernovae": {
       "at": "2027-01-01T23:41:43Z",
       "sha": "870c291"
+    },
+    "ztf-2024-deep-archival-supernovae": {
+      "at": "2027-01-01T23:45:10Z",
+      "sha": "750d4f8"
     },
     "ztf-2025-faint-extragalactic-supernovae": {
       "at": "2027-01-01T23:41:59Z",
@@ -32407,12 +32431,18 @@
     "6579": "/jwst-go7041-classyir-compact-nev-dwarfs",
     "6580": "/ztf-2026-faint-extragalactic-supernovae",
     "6581": "/ztf-2025-faint-extragalactic-supernovae",
+    "6582": "/ztf-2024-deep-archival-supernovae",
     "6583": "/ztf-2023-deep-archival-supernovae",
     "6584": "/ztf-2021-2022-deep-archival-supernovae",
+    "6585": "/rubin-lsstcam-ddf-dec2026-supernovae",
+    "6586": "/rubin-lsstcam-tier-a-live-ddf-transients",
+    "6587": "/rubin-lsstcam-offnuclear-psn-sweeps",
+    "6588": "/rubin-lsstcam-tier-c-multinight-transients",
     "6589": "/rubin-lsstcam-gold-v8-v16-extragalactic-catalog",
     "6590": "/rubin-lsstcam-high-latitude-hostless-transients",
     "6591": "/prismsn-v1-slitless-supernova-foundation-model",
-    "6592": "/gaia-dr4-vari-yso-compact-sb1sb1-triple"
+    "6592": "/gaia-dr4-vari-yso-compact-sb1sb1-triple",
+    "6593": "/gaia-dr4-vari-yso-vim-dippers"
   },
   "verifications": {
     "jws059": [
