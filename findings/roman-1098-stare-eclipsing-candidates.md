@@ -81,10 +81,13 @@ known_check:
   - Gaia DR4 source table, eclipsing binary table and variability classes
   - All Skydex data tables, by position
   - The public roman-1400 lists on GitHub (phyous)
+  - AAVSO variable star index (VSX), all 29 positions, checked 2027-01-01 after publication
   result: None of the 29 is in the Gaia DR4 table of eclipsing binaries; stars that are were removed. Gaia DR4 flags
     six as variable. Its automatic classifier already sorts two of them, F2-9-117 and F2-15-77, under eclipsing
     stars, but gives no orbit. One star, F2-16-909, appears as an unnamed row in two Skydex search tables, without
-    a claim. SIMBAD, VizieR and the AAVSO variable star index (VSX) could not be reached and were not checked.
+    a claim. VSX lists three of the 29, all from Gaia DR3. F2-9-117 was already known there as an eclipsing star
+    with a period of 11.152 hours. F2-14-39 and F2-15-77 are listed as RS CVn variables, without a period. The
+    other 26 are not in VSX. SIMBAD could not be reached and was not checked.
 reported_to: not yet
 viewer_data:
   plot:
@@ -164,4 +167,5 @@ Fields like these would need only a few more hours of Roman or large-telescope t
 
 ## Corrections
 
-None so far.
+- 2027-01-01: F2-9-117 is not new. The AAVSO variable star index (VSX), which I could not reach before publishing, already lists it from Gaia DR3 as an eclipsing star with a period of 0.464672 days (11.152 hours). That agrees with the shorter of the two values in `catalog.csv` (`half_period_h`, 11.16 hours), so the 22.33 hours given as its period is probably twice the true value.
+- 2027-01-01: VSX also lists F2-14-39 and F2-15-77 from Gaia DR3 as variable stars of type RS CVn (active, spotted stars, often in close pairs), without a period and not as eclipsing. They were known as variable, and starspots may add to their changes in brightness. The other 26 stars have no VSX entry within 5 arcseconds.
