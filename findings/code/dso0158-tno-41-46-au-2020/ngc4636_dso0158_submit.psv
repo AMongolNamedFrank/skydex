@@ -1,0 +1,32 @@
+# version=2022
+# observatory
+! mpcCode W84
+# submitter
+! name F. Liao
+# observers
+! name F. Liao
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Archival data: single DECam exposures of program 2020A-0353 (NGC 4636 deep fields,
+! line 400 s, r), NOIRLab Community Pipeline calibrated images (public; fetched through the
+! line Legacy Surveys DR11 sky viewer).
+! line Each row is one exposure. obsTime is the UTC mid-exposure time (shutter-open time from
+! line the image table plus half the exposure time).
+! line Positions were re-registered on Gaia DR3 stars at the epoch of each exposure. remarks
+! line give the exposure number and CCD.
+! line Magnitudes use Pan-STARRS1 stars on the same CCD.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO0158|CCD|W84|2020-02-20T09:12:13.6Z|189.157666|+3.574678|0.07|0.07|Gaia3|24.17|0.11|r|PS1_DR1|400|1.01||DECam exp 936359 CCD N16; r 400s; S/N 10.3
+DSO0158|CCD|W84|2020-02-26T09:21:19.3Z|189.067537|+3.614855|0.08|0.08|Gaia3|24.29|0.12|r|PS1_DR1|400|0.96||DECam exp 938847 CCD N16; r 400s; S/N 9.2
+DSO0158|CCD|W84|2020-02-27T05:38:18.3Z|189.054246|+3.620638|0.08|0.08|Gaia3|24.41|0.12|r|PS1_DR1|400|0.96||DECam exp 939037 CCD N9; r 400s; S/N 9.2
+DSO0158|CCD|W84|2020-02-27T06:50:01.0Z|189.053463|+3.620996|0.07|0.07|Gaia3|24.26|0.10|r|PS1_DR1|400|1.05||DECam exp 939047 CCD N15; r 400s; S/N 11.1
+DSO0158|CCD|W84|2020-02-27T08:01:45.8Z|189.052655|+3.621308|0.07|0.07|Gaia3|24.34|0.12|r|PS1_DR1|400|0.99||DECam exp 939057 CCD N10; r 400s; S/N 9.7
+DSO0158|CCD|W84|2020-02-27T09:13:28.0Z|189.051851|+3.621683|0.08|0.08|Gaia3|24.19|0.11|r|PS1_DR1|400|1.00||DECam exp 939067 CCD N9; r 400s; S/N 9.9
+DSO0158|CCD|W84|2020-02-28T07:04:48.8Z|189.037327|+3.627952|0.07|0.07|Gaia3|24.17|0.11|r|PS1_DR1|400|1.02||DECam exp 939423 CCD N15; r 400s; S/N 10.5
+DSO0158|CCD|W84|2020-02-28T08:16:22.1Z|189.036502|+3.628301|0.10|0.10|Gaia3|24.13|0.14|r|PS1_DR1|400|0.90||DECam exp 939433 CCD N10; r 400s; S/N 8.0
+DSO0158|CCD|W84|2020-02-28T09:27:56.1Z|189.035682|+3.628624|0.11|0.11|Gaia3|24.31|0.17|r|PS1_DR1|400|0.80||DECam exp 939443 CCD N15; r 400s; S/N 6.3

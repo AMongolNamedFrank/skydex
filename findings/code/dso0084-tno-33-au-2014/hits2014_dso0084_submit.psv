@@ -1,0 +1,39 @@
+# version=2022
+# observatory
+! mpcCode W84
+# submitter
+! name F. Liao
+# observers
+! name F. Liao
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Archival data: single DECam exposures of program 2014A-0608 (HiTS; 160 s and 174 s, g;
+! line field at RA 156.2, Dec -9.6), NOIRLab Community Pipeline calibrated images (public;
+! line fetched through the Legacy Surveys DR11 sky viewer).
+! line Each row is one exposure. obsTime is the UTC mid-exposure time (shutter-open time from
+! line the image table plus half the exposure time).
+! line Positions were re-registered on Gaia DR3 stars at the epoch of each exposure. remarks
+! line give the exposure number and CCD.
+! line Magnitudes use Pan-STARRS1 stars on the same CCD.
+! line The isolated tracklet S017068 (W84, 2014 March 24) fits the same orbit as these rows;
+! line its exposures are not repeated here.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO0084|CCD|W84|2014-03-01T01:07:43.3Z|156.526972|-9.531066|0.09|0.09|Gaia3|23.64|0.12|g|PS1_DR1|174|0.96||DECam exp 288937 CCD S5; g 174s; S/N 9.1
+DSO0084|CCD|W84|2014-03-01T03:38:41.7Z|156.524479|-9.530044|0.07|0.07|Gaia3|24.03|0.12|g|PS1_DR1|174|0.96||DECam exp 288978 CCD S5; g 174s; S/N 9.1
+DSO0084|CCD|W84|2014-03-01T05:55:55.6Z|156.522186|-9.529212|0.09|0.09|Gaia3|23.95|0.13|g|PS1_DR1|174|0.93||DECam exp 289018 CCD S5; g 174s; S/N 8.5
+DSO0084|CCD|W84|2014-03-01T08:09:47.1Z|156.520085|-9.528401|0.11|0.11|Gaia3|23.53|0.13|g|PS1_DR1|160|0.92||DECam exp 289058 CCD S5; g 160s; S/N 8.2
+DSO0084|CCD|W84|2014-03-02T03:16:01.2Z|156.501532|-9.521372|0.15|0.15|Gaia3|23.77|0.17|g|PS1_DR1|160|0.81||DECam exp 289204 CCD S5; g 160s; S/N 6.4
+DSO0084|CCD|W84|2014-03-02T05:27:11.4Z|156.499330|-9.520587|0.10|0.10|Gaia3|23.93|0.14|g|PS1_DR1|160|0.89||DECam exp 289245 CCD S5; g 160s; S/N 7.7
+DSO0084|CCD|W84|2014-03-02T07:41:38.4Z|156.497127|-9.519777|0.19|0.19|Gaia3|23.97|0.22|g|PS1_DR1|160|0.70||DECam exp 289286 CCD S5; g 160s; S/N 5.0
+DSO0084|CCD|W84|2014-03-03T05:12:45.1Z|156.476322|-9.511759|0.08|0.08|Gaia3|24.09|0.14|g|PS1_DR1|160|0.90||DECam exp 289452 CCD S5; g 160s; S/N 7.9
+DSO0084|CCD|W84|2014-03-04T00:50:15.3Z|156.457351|-9.504234|0.10|0.10|Gaia3|23.60|0.13|g|PS1_DR1|160|0.91||DECam exp 289575 CCD S5; g 160s; S/N 8.1
+DSO0084|CCD|W84|2014-03-04T03:11:31.0Z|156.455121|-9.503394|0.10|0.10|Gaia3|23.93|0.15|g|PS1_DR1|160|0.87||DECam exp 289619 CCD S5; g 160s; S/N 7.4
+DSO0084|CCD|W84|2014-03-04T05:16:28.6Z|156.453026|-9.502597|0.09|0.09|Gaia3|23.72|0.12|g|PS1_DR1|160|0.95||DECam exp 289658 CCD S5; g 160s; S/N 8.9
+DSO0084|CCD|W84|2014-03-04T07:45:40.1Z|156.450571|-9.501642|0.12|0.12|Gaia3|23.90|0.17|g|PS1_DR1|160|0.81||DECam exp 289699 CCD S5; g 160s; S/N 6.5
+DSO0084|CCD|W84|2014-03-05T03:17:13.8Z|156.431864|-9.494143|0.30|0.30|Gaia3|23.85|0.13|g|PS1_DR1|160|0.91||DECam exp 289830 CCD S5; g 160s; S/N 8.1; faint fixed source under the spot, sigma widened
+DSO0084|CCD|W84|2014-03-05T07:52:21.7Z|156.427394|-9.492376|0.30|0.30|Gaia3|23.39|0.11|g|PS1_DR1|160|0.99||DECam exp 289916 CCD S5; g 160s; S/N 9.7; faint fixed source under the spot, sigma widened

@@ -1,0 +1,33 @@
+# version=2022
+# observatory
+! mpcCode W84
+# submitter
+! name F. Liao
+# observers
+! name F. Liao
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Archival data: single DECam exposures of programs 2017B-0907 and 2017B-0253 (r, 180 s;
+! line g, 240 s), 2017 August 27 to 31 UT, NOIRLab Community Pipeline calibrated images
+! line (public; fetched through the Legacy Surveys DR11 sky viewer).
+! line Each row is one exposure. obsTime is the UTC mid-exposure time (shutter-open time from
+! line the image table plus half the exposure time).
+! line Positions were re-registered on Gaia DR3 stars at the epoch of each exposure. No
+! line magnitudes are given (the fields lie south of Pan-STARRS1). remarks give the exposure
+! line number and CCD.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|exp|logSNR|notes|remarks
+DSO0442|CCD|W84|2017-08-27T01:39:47.9Z|308.873481|-33.714058|0.09|0.09|Gaia3|180|0.90||DECam exp 672289 CCD S16; r 180s; S/N 7.9
+DSO0442|CCD|W84|2017-08-27T02:40:58.5Z|308.872617|-33.714125|0.08|0.08|Gaia3|240|0.90||DECam exp 672305 CCD S16; g 240s; S/N 8.0
+DSO0442|CCD|W84|2017-08-27T03:56:46.9Z|308.871463|-33.714227|0.07|0.07|Gaia3|180|0.99||DECam exp 672323 CCD S16; r 180s; S/N 9.7
+DSO0442|CCD|W84|2017-08-27T05:00:37.3Z|308.870530|-33.714338|0.13|0.13|Gaia3|180|0.82||DECam exp 672343 CCD S16; r 180s; S/N 6.7
+DSO0442|CCD|W84|2017-08-28T01:19:35.8Z|308.853248|-33.716212|0.09|0.09|Gaia3|180|0.85||DECam exp 672634 CCD S16; r 180s; S/N 7.0
+DSO0442|CCD|W84|2017-08-28T02:21:47.5Z|308.852257|-33.716249|0.10|0.10|Gaia3|240|0.78||DECam exp 672650 CCD S16; g 240s; S/N 6.1
+DSO0442|CCD|W84|2017-08-29T01:41:17.4Z|308.832587|-33.718240|0.14|0.14|Gaia3|180|0.73||DECam exp 673005 CCD S16; r 180s; S/N 5.4
+DSO0442|CCD|W84|2017-08-29T02:38:26.0Z|308.831657|-33.718322|0.15|0.15|Gaia3|180|0.76||DECam exp 673021 CCD S16; r 180s; S/N 5.7
+DSO0442|CCD|W84|2017-08-29T04:35:21.6Z|308.830011|-33.718440|0.12|0.12|Gaia3|180|0.79||DECam exp 673053 CCD S16; r 180s; S/N 6.2
+DSO0442|CCD|W84|2017-08-31T01:21:13.3Z|308.792974|-33.721645|0.14|0.14|Gaia3|180|0.76||DECam exp 673612 CCD S16; r 180s; S/N 5.7
