@@ -1,0 +1,34 @@
+# version=2022
+# observatory
+! mpcCode W84
+# submitter
+! name F. Liao
+# observers
+! name F. Liao
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Archival data: single DECam exposures, NOIRLab Community Pipeline calibrated images
+! line (public; fetched through the Legacy Surveys DR11 sky viewer).
+! line Exposures of 2017 August 27 to September 1 UT are from DECam programs 2017B-0907 and
+! line 2017B-0253 (180 s r, 240 s g).
+! line Each row is one exposure. obsTime is the UTC mid-exposure time (shutter-open time from
+! line the image table plus half the exposure time).
+! line Positions were re-registered on Gaia DR3 stars at the epoch of each exposure. No
+! line magnitudes are given (the fields lie south of Pan-STARRS1); remarks give the exposure
+! line number and CCD.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|exp|logSNR|notes|remarks
+DSO0106|CCD|W84|2017-08-27T02:12:26.0Z|317.368534|-39.607524|0.09|0.09|Gaia3|180|0.90||DECam exp 672298 CCD S19; r 180s; S/N 8.0
+DSO0106|CCD|W84|2017-08-27T04:28:53.7Z|317.366062|-39.607639|0.08|0.08|Gaia3|180|0.92||DECam exp 672332 CCD S19; r 180s; S/N 8.4
+DSO0106|CCD|W84|2017-08-28T00:54:46.6Z|317.345010|-39.608379|0.08|0.08|Gaia3|180|0.97||DECam exp 672627 CCD S19; r 180s; S/N 9.3
+DSO0106|CCD|W84|2017-08-28T01:53:29.9Z|317.343913|-39.608413|0.07|0.07|Gaia3|180|0.99||DECam exp 672643 CCD S19; r 180s; S/N 9.8
+DSO0106|CCD|W84|2017-08-28T04:07:09.7Z|317.341601|-39.608469|0.05|0.05|Gaia3|180|1.10||DECam exp 672675 CCD S19; r 180s; S/N 12.7
+DSO0106|CCD|W84|2017-08-28T05:04:12.0Z|317.340608|-39.608523|0.05|0.05|Gaia3|180|1.13||DECam exp 672691 CCD S19; r 180s; S/N 13.6
+DSO0106|CCD|W84|2017-08-29T02:13:21.6Z|317.318913|-39.609113|0.10|0.10|Gaia3|180|0.86||DECam exp 673014 CCD S19; r 180s; S/N 7.3
+DSO0106|CCD|W84|2017-08-29T05:07:28.5Z|317.315947|-39.609119|0.10|0.10|Gaia3|180|0.88||DECam exp 673062 CCD S19; r 180s; S/N 7.5
+DSO0106|CCD|W84|2017-08-31T01:53:25.7Z|317.270594|-39.609723|0.20|0.20|Gaia3|180|0.85||DECam exp 673621 CCD S19; r 180s; S/N 7.0
+DSO0106|CCD|W84|2017-09-01T01:57:09.3Z|317.246554|-39.609723|0.20|0.20|Gaia3|180|0.70||DECam exp 673935 CCD S19; r 180s; S/N 5.1
