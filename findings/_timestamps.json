@@ -8564,6 +8564,10 @@
       "at": "2026-12-21T01:09:28Z",
       "sha": "b6cb70f"
     },
+    "jupiter-moon-candidate-emv81": {
+      "at": "2027-01-01T19:29:39Z",
+      "sha": "7d5ee32"
+    },
     "jupiter-saturn-itf-2003-2026": {
       "at": "2026-12-22T19:38:23Z",
       "sha": "8eb1304"
@@ -31467,7 +31471,8 @@
     "6493": "/tic-237201620-heavy-third-body-is-starlight#followup-two-unequal-stars-with-a-14-7-day-orbit",
     "6494": "/gj-784-b-candidate-four-tests",
     "6495": "/decam-archive-32-tnos-landi",
-    "6496": "/vsini-catalogue-declination-signs"
+    "6496": "/vsini-catalogue-declination-signs",
+    "6497": "/jupiter-moon-candidate-emv81"
   },
   "verifications": {
     "jws059": [
