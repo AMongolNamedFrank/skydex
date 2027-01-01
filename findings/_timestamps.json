@@ -16886,6 +16886,10 @@
       "at": "2026-12-26T21:43:04Z",
       "sha": "136bdb8"
     },
+    "ax-j1754-177-hz-pulsar/own-code-finds-the-same-pulsar": {
+      "at": "2027-01-01T05:12:26Z",
+      "sha": "a4a4958"
+    },
     "ay-muscae-eclipses-are-back/third-star-lights-and-clock": {
       "at": "2026-12-26T03:38:36Z",
       "sha": "d1e41fb"
@@ -19729,6 +19733,10 @@
     "igr-j16194-2810-gaia-mass/x-rays-drop-in-predicted-eclipse": {
       "at": "2026-12-28T17:14:32Z",
       "sha": "d0bc182"
+    },
+    "igr-j17361-201-hz-pulsar/own-code-finds-the-same-pulsar": {
+      "at": "2027-01-01T05:12:31Z",
+      "sha": "ebc67fa"
     },
     "izanamisia-probable-isolated-black-hole-gaia-dr4/neighbour-test-galactic-mass-imaging": {
       "at": "2026-12-24T03:58:41Z",
@@ -30138,7 +30146,9 @@
     "6245": "/ht-lup-faded-in-the-1940s",
     "6246": "/ceres-water-vapour-jwst-2023",
     "6247": "/berdyayev-and-17-hidden-asteroid-pairs",
-    "6250": "/swift-j1922-443-hz-pulsar#followup-photon-audit"
+    "6250": "/swift-j1922-443-hz-pulsar#followup-photon-audit",
+    "6251": "/igr-j17361-201-hz-pulsar#followup-own-code-finds-the-same-pulsar",
+    "6252": "/ax-j1754-177-hz-pulsar#followup-own-code-finds-the-same-pulsar"
   },
   "verifications": {
     "jws059": [
