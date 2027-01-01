@@ -20378,6 +20378,10 @@
       "at": "2026-12-29T02:53:40Z",
       "sha": "f962c2b"
     },
+    "harvard-plates-four-bh-outbursts/plates-rechecked": {
+      "at": "2027-01-01T20:35:38Z",
+      "sha": "74d4a70"
+    },
     "hd-103794-brightening-hendrik/harvard-plate-cycle": {
       "at": "2026-12-29T03:15:55Z",
       "sha": "8b81478"
@@ -24471,6 +24475,9 @@
     ],
     "grb-251115a-251214b-lensed/vlt-uvot-astrometry-sie-audit": [
       "findings/followups/grb-251115a-251214b-lensed/assets/vlt-uvot-astrometry-sie-audit/fig_vlt_uvot_sie_audit.webp"
+    ],
+    "harvard-plates-four-bh-outbursts/plates-rechecked": [
+      "findings/followups/harvard-plates-four-bh-outbursts/assets/plates-rechecked/plates.webp"
     ],
     "hd-103794-brightening-hendrik/harvard-plate-cycle": [
       "findings/followups/hd-103794-brightening-hendrik/assets/harvard-plate-cycle/comparison.webp"
@@ -31591,7 +31598,8 @@
     "6523": "/vhs-j1045-t-dwarf-spherex",
     "6524": "/tic-175399745-quadruple-eb#followup-star-a-orbit-confirmed-and-the-pair-weighed",
     "6525": "/eight-euclid-cluster-arc-candidates",
-    "6526": "/ztf-j2055-4651-anomalous-nonlinear-timing"
+    "6526": "/ztf-j2055-4651-anomalous-nonlinear-timing",
+    "6527": "/harvard-plates-four-bh-outbursts#followup-plates-rechecked"
   },
   "verifications": {
     "jws059": [
