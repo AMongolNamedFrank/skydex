@@ -7108,6 +7108,10 @@
       "at": "2026-12-13T06:14:44Z",
       "sha": "51c5516"
     },
+    "hd-108236-b-c-same-mass": {
+      "at": "2027-01-01T08:07:39Z",
+      "sha": "e5600e3"
+    },
     "hd-111406-long-period-binary": {
       "at": "2026-12-14T17:02:00Z",
       "sha": "641a0d8"
@@ -30319,7 +30323,8 @@
     "6279": "/2010-dj117-itf-link",
     "6280": "/parallax-175-asteroid-linkages",
     "6281": "/two-giants-hidden-by-spinning-discs#followup-turning-gas-confirmed-and-fits-the-mass",
-    "6282": "/dso0749-steep-tno-47-au-2006#followup-same-body-as-dso0740"
+    "6282": "/dso0749-steep-tno-47-au-2006#followup-same-body-as-dso0740",
+    "6283": "/hd-108236-b-c-same-mass"
   },
   "verifications": {
     "jws059": [
