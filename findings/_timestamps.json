@@ -19542,6 +19542,10 @@
       "at": "2026-12-29T17:04:27Z",
       "sha": "3dabd00"
     },
+    "hd-197906-inner-pair/three-stars-confirmed-and-weighed": {
+      "at": "2027-01-01T06:55:52Z",
+      "sha": "1ef968a"
+    },
     "hd-200143-b/spots-weaken-the-orbit-in-the-speeds": {
       "at": "2026-12-29T12:23:03Z",
       "sha": "450df3f"
@@ -30272,7 +30276,8 @@
     "6268": "/tic-162494262-23d#followup-own-light-curves-show-the-same-dips",
     "6269": "/tess-independent-search-2-more-candidates-2027",
     "6270": "/371-triple-stars-gaia-ztf",
-    "6271": "/uranus-subaru-2008-2024"
+    "6271": "/uranus-subaru-2008-2024",
+    "6272": "/hd-197906-inner-pair#followup-three-stars-confirmed-and-weighed"
   },
   "verifications": {
     "jws059": [
