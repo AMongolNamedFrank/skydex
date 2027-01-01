@@ -752,6 +752,10 @@
       "at": "2026-12-24T12:13:01Z",
       "sha": "5a1ac8c"
     },
+    "at-2025aarm-spherex-jwst-silicate-dust-rise": {
+      "at": "2027-01-01T05:22:15Z",
+      "sha": "a2b9307"
+    },
     "at-2026acwm": {
       "at": "2026-12-28T20:48:54Z",
       "sha": "780c77d"
@@ -30204,7 +30208,8 @@
     "6253": "/dso0053-tno-40-59-au-2013",
     "6254": "/euclid-dr1-12-ultracool-companions",
     "6255": "/gaia-dr4-four-low-latitude-groups",
-    "6256": "/gaia-dr4-four-low-latitude-groups"
+    "6256": "/gaia-dr4-four-low-latitude-groups",
+    "6257": "/at-2025aarm-spherex-jwst-silicate-dust-rise"
   },
   "verifications": {
     "jws059": [
