@@ -4476,6 +4476,10 @@
       "at": "2026-12-12T04:30:09Z",
       "sha": "33de835"
     },
+    "g61-30-longer-orbit": {
+      "at": "2027-01-01T21:45:16Z",
+      "sha": "46ef2d9"
+    },
     "gaia-083726-001811-candidate-triple": {
       "at": "2026-12-22T05:30:09Z",
       "sha": "0218067"
@@ -32242,7 +32246,8 @@
     "6545": "/j162109-394632-red-giant-at-1600-km-per-s-hendrik#followup-earlier-giant-candidates-in-gaia-dr4",
     "6546": "/fg-gruis-white-dwarf",
     "6547": "/hd-39979-companion-mass-gaia-dr4#followup-pulse-timing-to-2025-settles-the-eccentricity",
-    "6548": "/jwst-go8301-mdwarf-disks-c2h2-gas"
+    "6548": "/jwst-go8301-mdwarf-disks-c2h2-gas",
+    "6549": "/g61-30-longer-orbit"
   },
   "verifications": {
     "jws059": [
