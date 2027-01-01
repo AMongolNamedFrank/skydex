@@ -15,8 +15,8 @@ number,name,orbit_h,dip1,dip2,fast_spin_h,grade,dips_repeat_in_later_TESS,ZTF_al
 98530,2000 VR34,21.494,0.36,0.31,,high,not checked,partly (one-day alias of half the orbit),deep dips in ground data
 27543,2000 JC13,55.05,0.33,0.33,,high for 2018,no (2020 and 2023 flat),no,also seen from the ground in the same weeks of 2018; flat since
 43540,2001 EY13,34.183,0.26,0.25,,fair,not observed,yes,Gaia finds the same period
-34806,2001 SJ69,14.882,,,,likely,too faint to tell,near the top,10-20 h group
-41107,Ropakov,16.87,,,,likely,not observed,yes (at twice the orbit),10-20 h group
+34806,2001 SJ69,14.882,,,,possible,too faint to tell,near the top,not counted; dips too wide to rule out a single rock; 10-20 h group
+41107,Ropakov,16.87,,,,possible,not observed,yes (at twice the orbit),not counted; a single rock might explain the dips; 10-20 h group
 41830,2000 WT56,16.78,,,,possible,no,no,not counted
 46902,1998 RY60,16.2,,,,possible,not observed,no,not counted
 54732,2001 KH19,15.89,,,2.798,possible,dips not seen,no,not counted; spin repeats

@@ -1,8 +1,8 @@
 ---
 id: berdyayev-and-17-hidden-asteroid-pairs
-name: "Berdyayev and 17 more asteroids that look like hidden pairs"
+name: "Berdyayev and 15 more asteroids that look like hidden pairs"
 short_description: "Asteroids listed as single slow spinners seem to be two bodies taking turns to block each other's light"
-claim: "Eighteen main-belt asteroids listed as single rotators with periods of 14 to 55 hours are candidate binaries: their TESS light curves show two short dips per orbit, too short for one turning rock. For seven, including (4184) Berdyayev, the dips return in a later TESS season and ZTF alone finds the same orbit. About 3.2% (95% range 1.9 to 5.1%) of asteroids that look slow in TESS are pairs."
+claim: "Sixteen main-belt asteroids listed as single rotators with periods of 14 to 55 hours are candidate binaries: their TESS light curves show two short dips per orbit, too short for one turning rock. For seven, including (4184) Berdyayev, the dips return in a later TESS season and ZTF alone finds the same orbit. About 3.2% (95% range 1.9 to 5.1%) of asteroids that look slow in TESS are pairs."
 claim_type: new candidates
 kind: binary asteroid candidate
 uat: ["Asteroid satellites", "Main belt asteroids", "Eclipses", "Light curves"]
@@ -12,11 +12,11 @@ discovered_date: "2027-01-01"
 viewer: data-plot
 images:
   cutout: null
-identifiers: ["4184 Berdyayev", "16659", "47399", "115170", "16675 Torii", "15027", "35120", "16627", "20967", "12120 Rebeccagrella", "31472", "81152", "41753", "98530", "27543", "43540", "34806", "41107 Ropakov"]
+identifiers: ["4184 Berdyayev", "16659", "47399", "115170", "16675 Torii", "15027", "35120", "16627", "20967", "12120 Rebeccagrella", "31472", "81152", "41753", "98530", "27543", "43540"]
 summary_rows:
   - label: "New candidates"
-    value: "18"
-    dim: "7 very strong, 11 more graded in the table"
+    value: "16"
+    dim: "7 very strong, 9 more graded in the table"
   - label: "Clearest pair"
     value: "(4184) Berdyayev, 17.14 hours"
     dim: "Two bodies of nearly equal size"
@@ -59,7 +59,7 @@ reproduce:
     - path: findings/code/berdyayev-and-17-hidden-asteroid-pairs/chart.csv
       label: The numbers in the chart
     - path: findings/code/berdyayev-and-17-hidden-asteroid-pairs/pairs.csv
-      label: "All 18 candidates with grades, and 5 possible ones"
+      label: "All 16 candidates with grades, and 7 possible ones"
     - path: findings/code/berdyayev-and-17-hidden-asteroid-pairs/analyze.py
       label: "Folds Berdyayev's light on its orbit"
     - path: findings/code/berdyayev-and-17-hidden-asteroid-pairs/berdyayev_tess.csv
@@ -83,13 +83,13 @@ data:
 known_check:
   date: "2027-01-01"
   sources: ["Johnston's Archive", "Asteroid Lightcurve Database", "JPL Small-Body Database", "Gaia DR4 possible pairs", "Skydex", "arXiv", "web search"]
-  result: "None of the 18 is listed as a pair. The Minor Planet Bulletin was checked through lists and web searches, not in full."
+  result: "None of the 16 is listed as a pair. The Minor Planet Bulletin was checked through lists and web searches, not in full."
 reported_to: "not yet"
 ---
 
 ## Plain-language summary
 
-Some asteroids seem to turn very slowly, taking 10 hours to several days. We searched about 4,000 of them in NASA TESS data and found 18 that look like two asteroids circling each other instead. The clearest is Berdyayev, whose light dropped by 30 to 40% twice in every 17.1-hour orbit.
+Some asteroids seem to turn very slowly, taking 10 hours to several days. We searched about 4,000 of them in NASA TESS data and found 16 that look like two asteroids circling each other instead. The clearest is Berdyayev, whose light dropped by 30 to 40% twice in every 17.1-hour orbit.
 
 ## Introduction
 
@@ -113,7 +113,7 @@ Seven are the strongest. Their dips came back in a later TESS season, and ZTF al
 | (15027) 1998 UF8 | 23.98 hours | One body turns every 5.45 hours |
 | (35120) 1992 EN7 | 28.93 hours | One body turns every 2.86 hours |
 
-Eleven more are graded in the attached table, and ZTF finds the orbit of six of them. Five weaker cases are listed only as possible, because the other archives did not back them up. The search also recovered Takoyaki and three known pairs, and backs up (5420) Jancis, first suspected in 2020.
+Nine more are graded in the attached table, and ZTF finds the orbit of five of them. Seven weaker cases are listed only as possible. For five, the other archives did not back them up. The other two, (34806) 2001 SJ69 and (41107) Ropakov, have dips that are too wide or that a single rock might explain. The search also recovered Takoyaki and three known pairs, and backs up (5420) Jancis, first suspected in 2020.
 
 Allowing for the pairs we would miss, about 3.2% of asteroids that look slow in TESS are pairs (95% range 1.9 to 5.1%).
 
