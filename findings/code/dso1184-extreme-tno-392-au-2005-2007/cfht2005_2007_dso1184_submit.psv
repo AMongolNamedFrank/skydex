@@ -1,0 +1,42 @@
+# version=2022
+# observatory
+! mpcCode 568
+# submitter
+! name F. Liao
+# observers
+! name F. Liao
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 3.6
+! detector CCD
+# comment
+! line Archival data: CFHT MegaPrime exposures (r, 300 s; i, 360 and 520 s)
+! line of programmes 05BL01, 06AL01 and 07AL01
+! line (CFHT Legacy Survey, Deep field D2, RA 150.1, Dec +2.2),
+! line November 4, 2005 to May 17, 2007; Elixir images (CADC).
+! line Each row is the sum of the exposures in remarks (note K), shifted along the
+! line motion. obsTime is the mean UTC mid-exposure time (MJD-OBS plus half of
+! line EXPTIME). Positions were registered on Gaia DR3 stars of the same CCD at the epoch of each
+! line exposure. Magnitudes use Pan-STARRS1 stars on the same CCD.
+! line remarks give the exposure number and CCD.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO1184|CCD|568|2005-11-04T15:22:29.8Z|150.570084|2.560508|0.07|0.06|Gaia3|25.12|0.19|r|PS1_DR1|1801|0.77|K|stack of 6 CFHT exp 821547 to 821552p CCD 00; r 300s each; S/N 5.9
+DSO1184|CCD|568|2005-11-06T14:29:24.2Z|150.585847|2.549135|0.06|0.05|Gaia3|24.83|0.12|i|PS1_DR1|3640|0.96|K|stack of 7 CFHT exp 821787 to 821793p CCD 00; i 520s each; S/N 9.1
+DSO1184|CCD|568|2005-12-27T11:50:52.1Z|150.575015|2.406854|0.06|0.06|Gaia3|24.92|0.15|i|PS1_DR1|1800|0.85|K|stack of 5 CFHT exp 831440 to 831444p CCD 09; i 360s each; S/N 7.2
+DSO1184|CCD|568|2005-12-27T12:24:17.0Z|150.574806|2.406816|0.06|0.06|Gaia3|25.36|0.18|r|PS1_DR1|1500|0.79|K|stack of 5 CFHT exp 831445 to 831449p CCD 09; r 300s each; S/N 6.2
+DSO1184|CCD|568|2006-01-05T11:01:38.7Z|150.494278|2.415942|0.05|0.05|Gaia3|24.94|0.15|r|PS1_DR1|900|0.88|K|stack of 3 CFHT exp 832514, 832516 to 832517p CCD 10; r 300s each; S/N 7.5
+DSO1184|CCD|568|2006-01-07T10:46:24.7Z|150.473766|2.419340|0.05|0.06|Gaia3|24.81|0.14|i|PS1_DR1|3641|0.90|K|stack of 7 CFHT exp 832819 to 832825p CCD 10; i 520s each; S/N 7.9
+DSO1184|CCD|568|2006-01-07T11:35:47.3Z|150.473383|2.419422|0.05|0.05|Gaia3|24.74|0.17|r|PS1_DR1|1501|0.82|K|stack of 5 CFHT exp 832826 to 832830p CCD 10; r 300s each; S/N 6.6
+DSO1184|CCD|568|2006-01-31T10:14:37.1Z|150.167923|2.496399|0.05|0.05|Gaia3|24.78|0.20|i|PS1_DR1|1560|0.75|K|stack of 3 CFHT exp 835934 to 835935, 835938p CCD 04; i 520s each; S/N 5.6
+DSO1184|CCD|568|2006-01-31T10:55:46.9Z|150.167520|2.496526|0.05|0.05|Gaia3|25.02|0.16|r|PS1_DR1|900|0.84|K|stack of 3 CFHT exp 835939, 835941 to 835942p CCD 04; r 300s each; S/N 6.8
+DSO1184|CCD|568|2006-02-03T09:03:59.7Z|150.124818|2.509970|0.07|0.07|Gaia3|24.81|0.16|r|PS1_DR1|1501|0.85|K|stack of 5 CFHT exp 836450 to 836454p CCD 04; r 300s each; S/N 7.0
+DSO1184|CCD|568|2006-02-06T10:31:57.4Z|150.079319|2.524855|0.08|0.07|Gaia3|24.77|0.19|i|PS1_DR1|2081|0.75|K|stack of 4 CFHT exp 836962, 836964 to 836966p CCD 04; i 520s each; S/N 5.6
+DSO1184|CCD|568|2007-04-11T09:35:16.7Z|150.549979|2.520292|0.11|0.11|Gaia3|25.03|0.22|r|PS1_DR1|1500|0.69|K|stack of 5 CFHT exp 905624 to 905628p CCD 00; r 300s each; S/N 4.9
+DSO1184|CCD|568|2007-04-15T06:58:19.1Z|150.521087|2.541925|0.06|0.06|Gaia3|24.92|0.14|i|PS1_DR1|3641|0.90|K|stack of 7 CFHT exp 906067 to 906073p CCD 00; i 520s each; S/N 8.0
+DSO1184|CCD|568|2007-04-19T07:18:09.7Z|150.495475|2.563154|0.05|0.05|Gaia3|24.72|0.17|r|PS1_DR1|900|0.82|K|stack of 3 CFHT exp 906641, 906643 to 906644p CCD 01; r 300s each; S/N 6.5
+DSO1184|CCD|568|2007-04-23T07:20:52.5Z|150.474483|2.583119|0.06|0.05|Gaia3|24.80|0.17|i|PS1_DR1|2600|0.81|K|stack of 5 CFHT exp 907215 to 907216, 907219 to 907221p CCD 01; i 520s each; S/N 6.5
+DSO1184|CCD|568|2007-05-09T06:23:38.7Z|150.437418|2.648584|0.07|0.07|Gaia3|25.07|0.21|i|PS1_DR1|3640|0.73|K|stack of 7 CFHT exp 912164 to 912170p CCD 01; i 520s each; S/N 5.3
+DSO1184|CCD|568|2007-05-14T06:53:54.3Z|150.441733|2.663979|0.07|0.06|Gaia3|25.05|0.14|r|PS1_DR1|1500|0.89|K|stack of 5 CFHT exp 912435 to 912439p CCD 01; r 300s each; S/N 7.7
+DSO1184|CCD|568|2007-05-17T06:16:37.3Z|150.447946|2.671794|0.05|0.05|Gaia3|25.05|0.12|i|PS1_DR1|3640|0.97|K|stack of 7 CFHT exp 912596 to 912602p CCD 01; i 520s each; S/N 9.3
