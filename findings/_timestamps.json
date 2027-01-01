@@ -7272,6 +7272,10 @@
       "at": "2026-12-16T12:47:14Z",
       "sha": "66a6ace"
     },
+    "gj-784-b-candidate-four-tests": {
+      "at": "2027-01-01T18:34:36Z",
+      "sha": "7a8e224"
+    },
     "gj-836-rave-velocity-revision": {
       "at": "2026-12-10T18:42:40Z",
       "sha": "8e8daa1"
@@ -13704,6 +13708,30 @@
       "at": "2026-12-29T14:24:46Z",
       "sha": "0f3ca0c"
     },
+    "t221018": {
+      "at": "2027-01-01T18:32:36Z",
+      "sha": "e35ef1a"
+    },
+    "t24108": {
+      "at": "2027-01-01T18:33:32Z",
+      "sha": "429c879"
+    },
+    "t24116": {
+      "at": "2027-01-01T18:33:04Z",
+      "sha": "0427382"
+    },
+    "t261007": {
+      "at": "2027-01-01T18:32:41Z",
+      "sha": "db05e07"
+    },
+    "t261166": {
+      "at": "2027-01-01T18:33:17Z",
+      "sha": "c2f25f4"
+    },
+    "t270990": {
+      "at": "2027-01-01T18:33:10Z",
+      "sha": "79432b2"
+    },
     "tabby-q13-coverage": {
       "at": "2026-12-22T05:29:15Z",
       "sha": "0fd0c74"
@@ -16443,6 +16471,10 @@
     "venus-phosphine-frozen-family-2026": {
       "at": "2026-12-30T00:18:17Z",
       "sha": "1874713"
+    },
+    "vhs-j1045-t-dwarf-spherex": {
+      "at": "2027-01-01T18:34:20Z",
+      "sha": "057efce"
     },
     "victoria-plate-spectra-dates-and-times": {
       "at": "2026-12-28T05:56:22Z",
@@ -31319,7 +31351,15 @@
     "6456": "/wrong-star-rows-in-three-orbit-catalogues",
     "6457": "/bd38-1670-orbit-turning",
     "6458": "/cd-30-11223-orbital-decay-20yr-timing",
-    "6460": "/wrong-cross-identifications-gcvs"
+    "6460": "/wrong-cross-identifications-gcvs",
+    "6461": "/t261007",
+    "6462": "/t261166",
+    "6463": "/t270990",
+    "6464": "/t221018",
+    "6465": "/t24108",
+    "6466": "/t24116",
+    "6467": "/vhs-j1045-t-dwarf-spherex",
+    "6468": "/gj-784-b-candidate-four-tests"
   },
   "verifications": {
     "jws059": [
