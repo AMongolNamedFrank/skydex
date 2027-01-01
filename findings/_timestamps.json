@@ -3308,6 +3308,10 @@
       "at": "2026-12-26T05:41:48Z",
       "sha": "4a0f95b"
     },
+    "euclid-dr1-12-ultracool-companions": {
+      "at": "2027-01-01T04:30:43Z",
+      "sha": "30d86ef"
+    },
     "euclid-dr1-beta0-13-distant-tnos": {
       "at": "2026-12-11T19:49:22Z",
       "sha": "0ae3be5"
@@ -30113,7 +30117,8 @@
     "6239": "/contact-binary-timing-cycles-gaia-dr4",
     "6240": "/igr-j17361-201-hz-pulsar",
     "6241": "/sdss-dr20-compact-binaries-vlass41-racs-radio-transients#followup-nights-with-shifted-speeds",
-    "6242": "/roman-xmm-lss-nine-distant"
+    "6242": "/roman-xmm-lss-nine-distant",
+    "6243": "/euclid-dr1-12-ultracool-companions"
   },
   "verifications": {
     "jws059": [
