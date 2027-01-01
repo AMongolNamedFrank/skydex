@@ -7208,6 +7208,10 @@
       "at": "2026-12-30T23:00:01Z",
       "sha": "3cefd49"
     },
+    "hd-75860-not-a-runaway": {
+      "at": "2027-01-01T00:55:45Z",
+      "sha": "b4cc6cf"
+    },
     "hd-7977-missed-the-solar-system": {
       "at": "2026-12-25T04:16:33Z",
       "sha": "f251fc2"
@@ -10568,6 +10572,26 @@
       "at": "2026-12-10T23:29:16Z",
       "sha": "3c8fbe8"
     },
+    "roman-1097-four-cold-brown-dwarfs": {
+      "at": "2027-01-01T00:56:02Z",
+      "sha": "1232eec"
+    },
+    "roman-1098-stare-eclipsing-candidates": {
+      "at": "2027-01-01T00:54:29Z",
+      "sha": "0e2d2a4"
+    },
+    "roman-1098-stare-fast-variables": {
+      "at": "2027-01-01T00:54:13Z",
+      "sha": "5f311db"
+    },
+    "roman-1098-stare-flares": {
+      "at": "2027-01-01T00:54:38Z",
+      "sha": "8a27113"
+    },
+    "roman-1098-stare-shallow-dips": {
+      "at": "2027-01-01T00:54:53Z",
+      "sha": "3861dca"
+    },
     "roman-1400-035m06-tno-diffimg-audit-null": {
       "at": "2026-12-30T19:05:52Z",
       "sha": "1b2dec0"
@@ -11227,6 +11251,10 @@
     "roman-j052226-692032-hour-long-brightening": {
       "at": "2026-12-11T20:15:51Z",
       "sha": "7093691"
+    },
+    "roman-j090623-694549-2p2h-eclipsing-pair": {
+      "at": "2027-01-01T00:53:58Z",
+      "sha": "4afa5f8"
     },
     "roman-j092223-265148": {
       "at": "2026-12-29T15:51:44Z",
@@ -29924,7 +29952,16 @@
     "6176": "/sdss-small-black-holes-in-desi",
     "6177": "/jupiter-forty-one-moon-candidates#followup-moonsearch-five-jupiter-arcs",
     "6178": "/tic-461757698#followup-hidden-long-eclipses-show-lighter-twin-stars",
-    "6179": "/gaia-dr3-6177592959535821184-close-triple#followup-all-three-stars-weighed-with-gaia-spectra"
+    "6179": "/gaia-dr3-6177592959535821184-close-triple#followup-all-three-stars-weighed-with-gaia-spectra",
+    "6180": "/roman-j193814p463924-eclipsing-binary",
+    "6181": "/roman-j090623-694549-2p2h-eclipsing-pair",
+    "6182": "/roman-1098-stare-fast-variables",
+    "6183": "/gct-one-season-objects",
+    "6184": "/roman-1098-stare-flares",
+    "6185": "/roman-1098-stare-eclipsing-candidates",
+    "6186": "/roman-1098-stare-shallow-dips",
+    "6187": "/hd-75860-not-a-runaway",
+    "6188": "/roman-1097-four-cold-brown-dwarfs"
   },
   "verifications": {
     "jws059": [
