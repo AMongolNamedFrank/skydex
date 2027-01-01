@@ -7536,6 +7536,10 @@
       "at": "2026-12-26T18:23:38Z",
       "sha": "6150c89"
     },
+    "hd-221402-17d": {
+      "at": "2027-01-01T13:16:15Z",
+      "sha": "39b1d3c"
+    },
     "hd-22781-b-and-six-gaia-dr4-true-masses": {
       "at": "2026-12-15T06:14:44Z",
       "sha": "8616b83"
@@ -30939,7 +30943,9 @@
     "6361": "/two-giants-closing-in-since-1992",
     "6362": "/no-changed-region-among-355000-galaxies",
     "6363": "/lp-754-8-eclipsing-red-dwarfs",
-    "6364": "/quiet-cepheid-beat-tripled-2015-2019#followup-how-often-cepheids-pause"
+    "6364": "/quiet-cepheid-beat-tripled-2015-2019#followup-how-often-cepheids-pause",
+    "6365": "/decam-archive-32-tnos-landi",
+    "6366": "/hd-221402-17d"
   },
   "verifications": {
     "jws059": [
