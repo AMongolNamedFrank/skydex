@@ -23854,6 +23854,10 @@
       "at": "2027-01-01T15:48:10Z",
       "sha": "488ae66"
     },
+    "validated-planets-batch-006-part-1/credit-correction-2027-01-02": {
+      "at": "2027-01-01T21:18:02Z",
+      "sha": "69b38e7"
+    },
     "validated-planets-batch-006-part-2/credit-correction-2026-12-31": {
       "at": "2026-12-31T13:13:41Z",
       "sha": "8b45cd3"
@@ -23861,6 +23865,10 @@
     "validated-planets-batch-006-part-3/232-more-dips-hold-one-period-is-open": {
       "at": "2026-12-30T06:26:12Z",
       "sha": "b89e8f1"
+    },
+    "validated-planets-batch-006-part-4/credit-correction-2027-01-02": {
+      "at": "2027-01-01T21:18:02Z",
+      "sha": "69b38e7"
     },
     "validated-planets-batch-007-part-3/toi-7822-neighbor-check": {
       "at": "2026-12-30T17:21:04Z",
@@ -32213,6 +32221,7 @@
     "6540": "/j162109-394632-red-giant-at-1600-km-per-s-hendrik#followup-tdss-selection-and-calcium-line-checks",
     "6541": "/j162109-394632-red-giant-at-1600-km-per-s-hendrik#followup-giant-in-spherex-not-from-galactic-centre-or-lmc",
     "6542": "/bright-third-stars-two-eclipsing-triples#followup-third-stars-confirmed-by-single-speeds",
+    "6543": "/validated-planets-batch-002-part-1",
     "6544": "/decam-archive-32-tnos-landi"
   },
   "verifications": {
