@@ -3704,6 +3704,10 @@
       "at": "2026-12-15T08:35:23Z",
       "sha": "5ba33f7"
     },
+    "euclid-t6-t3-companions-of-red-dwarfs": {
+      "at": "2027-01-01T05:34:10Z",
+      "sha": "a393246"
+    },
     "euclid-transient-pair": {
       "at": "2026-12-16T06:26:37Z",
       "sha": "ed4e0b8"
@@ -30224,7 +30228,8 @@
     "6255": "/gaia-dr4-four-low-latitude-groups",
     "6256": "/gaia-dr4-four-low-latitude-groups",
     "6257": "/at-2025aarm-spherex-jwst-silicate-dust-rise",
-    "6258": "/gaia-dr4-1635929747144009600-dark-companion"
+    "6258": "/gaia-dr4-1635929747144009600-dark-companion",
+    "6259": "/euclid-t6-t3-companions-of-red-dwarfs"
   },
   "verifications": {
     "jws059": [
