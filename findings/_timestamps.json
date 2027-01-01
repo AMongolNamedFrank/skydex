@@ -17092,6 +17092,10 @@
       "at": "2026-12-31T13:41:01Z",
       "sha": "14baf3b"
     },
+    "wrong-cross-identifications-gcvs": {
+      "at": "2027-01-01T18:29:49Z",
+      "sha": "c926de5"
+    },
     "wrong-star-rows-in-three-orbit-catalogues": {
       "at": "2027-01-01T18:08:47Z",
       "sha": "be06064"
@@ -31314,7 +31318,8 @@
     "6455": "/simbad-velocity-table-faults",
     "6456": "/wrong-star-rows-in-three-orbit-catalogues",
     "6457": "/bd38-1670-orbit-turning",
-    "6458": "/cd-30-11223-orbital-decay-20yr-timing"
+    "6458": "/cd-30-11223-orbital-decay-20yr-timing",
+    "6460": "/wrong-cross-identifications-gcvs"
   },
   "verifications": {
     "jws059": [
