@@ -11188,6 +11188,10 @@
       "at": "2026-12-31T21:27:34Z",
       "sha": "ec60739"
     },
+    "roman-1400-south-three-lens-candidates": {
+      "at": "2027-01-01T13:17:57Z",
+      "sha": "c159b75"
+    },
     "roman-1400-t-dwarfs-proper-motion": {
       "at": "2026-12-27T19:49:34Z",
       "sha": "e91506d"
@@ -30945,7 +30949,8 @@
     "6363": "/lp-754-8-eclipsing-red-dwarfs",
     "6364": "/quiet-cepheid-beat-tripled-2015-2019#followup-how-often-cepheids-pause",
     "6365": "/decam-archive-32-tnos-landi",
-    "6366": "/hd-221402-17d"
+    "6366": "/hd-221402-17d",
+    "6367": "/roman-1400-south-three-lens-candidates"
   },
   "verifications": {
     "jws059": [
