@@ -1104,6 +1104,10 @@
       "at": "2026-12-22T16:47:38Z",
       "sha": "34f5ab6"
     },
+    "ceres-water-vapour-jwst-2023": {
+      "at": "2027-01-01T03:42:28Z",
+      "sha": "ec07dea"
+    },
     "cfht-2025-nm669-20p87yr-148au-extreme-tno-precovery": {
       "at": "2026-12-22T19:02:24Z",
       "sha": "fc5474b"
@@ -30088,7 +30092,8 @@
     "6230": "/toi-3185-toi-2526-two-giants-weighed#followup-new-gaia-distance-makes-toi-3185-bigger",
     "6231": "/roman-j052048-692819-flare-candidate",
     "6232": "/roman-1400-xmm-lss-tnos#followup-e1-rxl0158-13-year-orbit",
-    "6233": "/hl-del-outbursts-harvard"
+    "6233": "/hl-del-outbursts-harvard",
+    "6234": "/ceres-water-vapour-jwst-2023"
   },
   "verifications": {
     "jws059": [
