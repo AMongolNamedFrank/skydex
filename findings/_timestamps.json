@@ -19610,6 +19610,10 @@
       "at": "2026-12-12T09:15:04Z",
       "sha": "c2761c0"
     },
+    "hd-16167-12d/all-fourteen-dips-confirmed": {
+      "at": "2027-01-01T10:09:36Z",
+      "sha": "9b15e8e"
+    },
     "hd-162635/orbit-real-period-open": {
       "at": "2026-12-28T19:52:06Z",
       "sha": "d00d516"
@@ -20093,6 +20097,10 @@
     "koi-7770-4d/dip-confirmed-by-a-blind-search": {
       "at": "2026-12-31T11:05:05Z",
       "sha": "c7e009d"
+    },
+    "kondojiro-carbon-dioxide-june-2025/all-colors-and-forecast-2027": {
+      "at": "2027-01-01T10:09:55Z",
+      "sha": "d1b1626"
     },
     "kondojiro-carbon-dioxide-june-2025/how-rare-are-such-leaks": {
       "at": "2027-01-01T09:58:45Z",
@@ -23681,6 +23689,9 @@
     ],
     "kic-9632829-self-lensing-binaries/joint-model-and-verdict": [
       "findings/followups/kic-9632829-self-lensing-binaries/assets/joint-model-and-verdict/figure.webp"
+    ],
+    "kondojiro-carbon-dioxide-june-2025/all-colors-and-forecast-2027": [
+      "findings/followups/kondojiro-carbon-dioxide-june-2025/assets/all-colors-and-forecast-2027/spectrum.webp"
     ],
     "kondojiro-carbon-dioxide-june-2025/how-rare-are-such-leaks": [
       "findings/followups/kondojiro-carbon-dioxide-june-2025/assets/how-rare-are-such-leaks/dots.webp"
@@ -30457,7 +30468,9 @@
     "6307": "/nova-circini-1940",
     "6308": "/gonggong-system-mass",
     "6309": "/lynx-nova-1984",
-    "6310": "/gonggong-system-mass"
+    "6310": "/gonggong-system-mass",
+    "6311": "/hd-16167-12d#followup-all-fourteen-dips-confirmed",
+    "6312": "/kondojiro-carbon-dioxide-june-2025#followup-all-colors-and-forecast-2027"
   },
   "verifications": {
     "jws059": [
