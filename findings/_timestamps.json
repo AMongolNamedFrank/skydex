@@ -21790,6 +21790,10 @@
       "at": "2026-12-11T03:53:39Z",
       "sha": "dd8f75c"
     },
+    "spherex-dr1-qr3-comet-volatiles-outbursts/twelve-comets-measured-again": {
+      "at": "2027-01-01T15:16:37Z",
+      "sha": "431006f"
+    },
     "spherex-euclid-j042312-wd-ultracool-dust/energy-budget-and-archival-audit": {
       "at": "2026-12-20T20:11:10Z",
       "sha": "a6ad482"
@@ -31068,7 +31072,8 @@
     "6391": "/kondojiro-carbon-dioxide-june-2025",
     "6392": "/gaia-dr4-dip-candidate-catalogue",
     "6393": "/ceres-water-vapour-jwst-2023#followup-water-confirmed-and-its-ortho-para-ratio",
-    "6394": "/shcg009-subaru-decam-detached-tno"
+    "6394": "/shcg009-subaru-decam-detached-tno",
+    "6395": "/spherex-dr1-qr3-comet-volatiles-outbursts#followup-twelve-comets-measured-again"
   },
   "verifications": {
     "jws059": [
