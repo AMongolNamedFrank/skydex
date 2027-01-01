@@ -3508,6 +3508,10 @@
       "at": "2027-01-01T10:53:24Z",
       "sha": "27e73b0"
     },
+    "epic-201231402-6d": {
+      "at": "2027-01-01T11:27:59Z",
+      "sha": "b1abb77"
+    },
     "epic-206120023-planet-candidate": {
       "at": "2026-12-29T00:02:45Z",
       "sha": "a9c6b42"
@@ -30829,7 +30833,8 @@
     "6335": "/tic-384284045-eclipsing-binary",
     "6336": "/tic-269732375-eclipsing-binary",
     "6337": "/ztf-j013603-eclipsing-binary",
-    "6338": "/ztf-j212737-eclipsing-binary"
+    "6338": "/ztf-j212737-eclipsing-binary",
+    "6339": "/epic-201231402-6d"
   },
   "verifications": {
     "jws059": [
