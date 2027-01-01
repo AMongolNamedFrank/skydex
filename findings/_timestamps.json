@@ -12528,6 +12528,10 @@
       "at": "2026-12-18T14:48:44Z",
       "sha": "f3d54d0"
     },
+    "roman-lmc-four-blended-eclipsing-stars": {
+      "at": "2027-01-01T22:31:18Z",
+      "sha": "6d08121"
+    },
     "roman-lmc-gaia-dr4-new-match-search-limits": {
       "at": "2026-12-19T15:32:24Z",
       "sha": "7a18eb6"
@@ -32277,7 +32281,9 @@
     "6552": "/hd-131356-orbit-tilt-and-companion-mass#followup-companion-seen-where-the-orbit-puts-it",
     "6553": "/himalia-nh-psf-diameter",
     "6554": "/j162109-394632-red-giant-at-1600-km-per-s-hendrik#followup-giant-census-gaia-dr4-and-virac2",
-    "6555": "/2026-da94"
+    "6555": "/2026-da94",
+    "6556": "/roman-lmc-four-blended-eclipsing-stars",
+    "6557": "/gct-archive-407-tnos"
   },
   "verifications": {
     "jws059": [
