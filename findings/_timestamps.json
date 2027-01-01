@@ -18774,6 +18774,10 @@
       "at": "2026-12-19T15:41:11Z",
       "sha": "ca04a58"
     },
+    "gaia-dr4-grav-lens-nine-new-quasar-time-delays/test-with-4000-random-pairs": {
+      "at": "2027-01-01T08:33:33Z",
+      "sha": "238be18"
+    },
     "gaia-dr4-heavy-sb1-light-test/light-from-both-sides": {
       "at": "2026-12-25T03:35:54Z",
       "sha": "d497170"
@@ -23216,6 +23220,9 @@
     ],
     "gaia-dr4-galah-dr4-4clock-escaped-cluster-siblings/erass1-xray-and-3pot-confirmation-ngc2451b": [
       "findings/followups/gaia-dr4-galah-dr4-4clock-escaped-cluster-siblings/assets/erass1-xray-and-3pot-confirmation-ngc2451b/figure.webp"
+    ],
+    "gaia-dr4-grav-lens-nine-new-quasar-time-delays/test-with-4000-random-pairs": [
+      "findings/followups/gaia-dr4-grav-lens-nine-new-quasar-time-delays/assets/test-with-4000-random-pairs/pairs.webp"
     ],
     "gaia-dr4-heavy-sb1-light-test/light-from-both-sides": [
       "findings/followups/gaia-dr4-heavy-sb1-light-test/assets/light-from-both-sides/controls.webp",
@@ -30342,7 +30349,8 @@
     "6283": "/hd-108236-b-c-same-mass",
     "6284": "/one-orbit-for-two-names-beyond-neptune",
     "6285": "/tess-independent-search-2-more-candidates-2027#followup-all-dips-confirmed-and-no-heavy-companion",
-    "6286": "/hst-f814w-faders-infrared-219#followup-warm-glow-2004"
+    "6286": "/hst-f814w-faders-infrared-219#followup-warm-glow-2004",
+    "6287": "/gaia-dr4-grav-lens-nine-new-quasar-time-delays#followup-test-with-4000-random-pairs"
   },
   "verifications": {
     "jws059": [
