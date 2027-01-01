@@ -920,6 +920,10 @@
       "at": "2026-12-17T02:17:52Z",
       "sha": "a6ad2ff"
     },
+    "bd38-1670-orbit-turning": {
+      "at": "2027-01-01T18:11:27Z",
+      "sha": "25bca4c"
+    },
     "bd67-967-b-period-test": {
       "at": "2026-12-10T18:42:40Z",
       "sha": "8e8daa1"
@@ -31304,7 +31308,8 @@
     "6453": "/decam-archive-32-tnos-landi",
     "6454": "/no-warm-region-of-stars-near-us",
     "6455": "/simbad-velocity-table-faults",
-    "6456": "/wrong-star-rows-in-three-orbit-catalogues"
+    "6456": "/wrong-star-rows-in-three-orbit-catalogues",
+    "6457": "/bd38-1670-orbit-turning"
   },
   "verifications": {
     "jws059": [
