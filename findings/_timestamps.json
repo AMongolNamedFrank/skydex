@@ -540,6 +540,10 @@
       "at": "2026-12-29T07:24:28Z",
       "sha": "fc4b774"
     },
+    "answer-days-of-our-spacecraft-signals": {
+      "at": "2027-01-01T12:28:30Z",
+      "sha": "114976c"
+    },
     "ap-col-gaia-dr4-jwst-1184": {
       "at": "2026-12-16T20:11:57Z",
       "sha": "a51a313"
@@ -4719,6 +4723,10 @@
     "gaia-dr4-1833311158287283584-2017-fade": {
       "at": "2026-12-29T19:38:05Z",
       "sha": "46a39b9"
+    },
+    "gaia-dr4-1835958095104842496-dark-every-113-days": {
+      "at": "2027-01-01T12:27:40Z",
+      "sha": "f69c756"
     },
     "gaia-dr4-1838966599419646976-eclipsing-1438d": {
       "at": "2026-12-26T11:29:15Z",
@@ -22330,6 +22338,10 @@
       "at": "2026-12-27T22:47:57Z",
       "sha": "a54c13c"
     },
+    "tic-446171342-01/dips-confirmed-with-a-new-sector-mass-limit-weaker": {
+      "at": "2027-01-01T12:30:18Z",
+      "sha": "53b70b6"
+    },
     "tic-447960604-transit-candidate/second-set-of-dips": {
       "at": "2026-12-26T05:09:47Z",
       "sha": "4d195a3"
@@ -30875,7 +30887,11 @@
     "6346": "/hydrogen-cloud-like-the-blue-ring-nebula",
     "6347": "/epic-246065013-6d",
     "6348": "/hills-near-the-face-on-mars",
-    "6349": "/massive-star-episodic-ejections-cross-hr#followup-four-catalogue-positions"
+    "6349": "/massive-star-episodic-ejections-cross-hr#followup-four-catalogue-positions",
+    "6350": "/gaia-dr4-1835958095104842496-dark-every-113-days",
+    "6351": "/answer-days-of-our-spacecraft-signals",
+    "6353": "/hd-16167-12d#followup-all-fourteen-dips-confirmed",
+    "6354": "/tic-446171342-01#followup-dips-confirmed-with-a-new-sector-mass-limit-weaker"
   },
   "verifications": {
     "jws059": [
