@@ -844,6 +844,10 @@
       "at": "2026-12-14T00:00:57Z",
       "sha": "0746baf"
     },
+    "bd-07-3537-third-star": {
+      "at": "2027-01-01T01:49:44Z",
+      "sha": "c68a2e6"
+    },
     "bd-11-557": {
       "at": "2026-12-14T17:19:49Z",
       "sha": "b15f4b0"
@@ -21786,6 +21790,10 @@
       "at": "2026-12-21T17:56:30Z",
       "sha": "91f25ab"
     },
+    "toi-2357-puffy-planet-mass/own-dip-fit-makes-the-planet-puffier": {
+      "at": "2027-01-01T01:49:12Z",
+      "sha": "cd96a70"
+    },
     "toi-2438-eclipse-timing/clean-white-dwarf-eclipse-in-all-eight-sectors": {
       "at": "2026-12-30T10:43:21Z",
       "sha": "97d456b"
@@ -30002,7 +30010,9 @@
     "6208": "/toi-2673-dense-planet-second-signal#followup-second-signal-stays-in-step-for-470-days",
     "6209": "/lawd-37-two-passes-2029",
     "6210": "/sn-2026fov-spherex-co-fundamental-detection",
-    "6212": "/sfjc-archival-tno-precoveries"
+    "6212": "/sfjc-archival-tno-precoveries",
+    "6213": "/bd-07-3537-third-star",
+    "6214": "/toi-2357-puffy-planet-mass#followup-own-dip-fit-makes-the-planet-puffier"
   },
   "verifications": {
     "jws059": [
