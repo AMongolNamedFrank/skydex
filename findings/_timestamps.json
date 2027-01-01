@@ -3304,6 +3304,10 @@
       "at": "2027-01-01T19:53:58Z",
       "sha": "98b7e9e"
     },
+    "eight-euclid-cluster-arc-candidates": {
+      "at": "2027-01-01T20:29:32Z",
+      "sha": "d7827b4"
+    },
     "eight-white-dwarfs-that-faded-or-dropped-gaia-ztf-decam": {
       "at": "2026-12-26T11:29:15Z",
       "sha": "0a01d63"
@@ -31581,7 +31585,8 @@
     "6521": "/1999-jg29-dust-tail",
     "6522": "/venus-companions-checked-2001-ck32-capture-2034#followup-ck32-first-reversal-since-600",
     "6523": "/vhs-j1045-t-dwarf-spherex",
-    "6524": "/tic-175399745-quadruple-eb#followup-star-a-orbit-confirmed-and-the-pair-weighed"
+    "6524": "/tic-175399745-quadruple-eb#followup-star-a-orbit-confirmed-and-the-pair-weighed",
+    "6525": "/eight-euclid-cluster-arc-candidates"
   },
   "verifications": {
     "jws059": [
