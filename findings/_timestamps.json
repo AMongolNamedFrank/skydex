@@ -13148,6 +13148,10 @@
       "at": "2026-12-28T02:33:41Z",
       "sha": "e0b87e3"
     },
+    "simbad-measurement-table-faults": {
+      "at": "2027-01-01T18:48:34Z",
+      "sha": "f745c8a"
+    },
     "simbad-velocity-table-faults": {
       "at": "2027-01-01T18:04:23Z",
       "sha": "14dc379"
@@ -31369,7 +31373,8 @@
     "6467": "/vhs-j1045-t-dwarf-spherex",
     "6468": "/gj-784-b-candidate-four-tests",
     "6469": "/wrong-host-positions-open-exoplanet-catalogue",
-    "6471": "/hd-44596-companion-likely-two-stars#followup-two-stars-found-with-a-five-day-orbit"
+    "6471": "/hd-44596-companion-likely-two-stars#followup-two-stars-found-with-a-five-day-orbit",
+    "6472": "/simbad-measurement-table-faults"
   },
   "verifications": {
     "jws059": [
