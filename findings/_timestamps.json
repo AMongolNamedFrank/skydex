@@ -40,6 +40,10 @@
       "at": "2026-12-23T22:59:54Z",
       "sha": "4f17c7d"
     },
+    "2010-dj117-itf-link": {
+      "at": "2027-01-01T07:50:02Z",
+      "sha": "09188a5"
+    },
     "2010-lu108-dark-comet-candidate": {
       "at": "2026-12-11T04:50:23Z",
       "sha": "038c8e3"
@@ -9887,6 +9891,10 @@
     "pantheon-plus-repeat-variance": {
       "at": "2026-12-22T00:39:15Z",
       "sha": "9cb2a1a"
+    },
+    "parallax-175-asteroid-linkages": {
+      "at": "2027-01-01T07:50:34Z",
+      "sha": "39d0a6a"
     },
     "parallax-crn-kbo-f4-tno2-4opp": {
       "at": "2026-12-17T00:24:27Z",
@@ -30299,7 +30307,9 @@
     "6275": "/cd-31-1974-t6-brown-dwarf-companion",
     "6276": "/tess-toi-2824-3062-eclipse-sources#followup-neighbours-explain-all-the-lost-light",
     "6277": "/ax-j1754-177-hz-pulsar",
-    "6278": "/euclid-dr1-13-more-ultracool-companions"
+    "6278": "/euclid-dr1-13-more-ultracool-companions",
+    "6279": "/2010-dj117-itf-link",
+    "6280": "/parallax-175-asteroid-linkages"
   },
   "verifications": {
     "jws059": [
