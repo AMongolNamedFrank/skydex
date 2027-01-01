@@ -20546,6 +20546,10 @@
       "at": "2026-12-28T13:41:07Z",
       "sha": "393a574"
     },
+    "lithium-rich-halo-stars/lithium-confirmed-three-stars-with-hidden-partners": {
+      "at": "2027-01-01T13:49:38Z",
+      "sha": "8cd45ca"
+    },
     "lofar-dr3-j0902-4534-orc/live-lotss-flux-morphology-audit": {
       "at": "2026-12-15T22:07:03Z",
       "sha": "d011906"
@@ -30975,7 +30979,8 @@
     "6370": "/hd-22946-c-d-masses",
     "6374": "/one-orbit-for-two-names-beyond-neptune",
     "6375": "/uranus-subaru-2008-2024",
-    "6376": "/epic-246037733-10d"
+    "6376": "/epic-246037733-10d",
+    "6377": "/lithium-rich-halo-stars#followup-lithium-confirmed-three-stars-with-hidden-partners"
   },
   "verifications": {
     "jws059": [
