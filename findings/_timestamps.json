@@ -17188,6 +17188,10 @@
       "at": "2027-01-01T18:36:15Z",
       "sha": "c377306"
     },
+    "wrong-limb-darkened-diameters-jmdc-vizier": {
+      "at": "2027-01-01T19:16:12Z",
+      "sha": "a209bc0"
+    },
     "wrong-star-rows-in-three-orbit-catalogues": {
       "at": "2027-01-01T18:08:47Z",
       "sha": "be06064"
@@ -31445,7 +31449,8 @@
     "6487": "/ztf-at2026apnr-bulge-microlensing",
     "6488": "/roman-p1009-dec15-cdfs-rubin-followup",
     "6489": "/euclid-dr1-edfs-7-rubin-hosts",
-    "6490": "/spherex-dr1-at2025aney-ir-echo-limits"
+    "6490": "/spherex-dr1-at2025aney-ir-echo-limits",
+    "6491": "/wrong-limb-darkened-diameters-jmdc-vizier"
   },
   "verifications": {
     "jws059": [
