@@ -22798,6 +22798,10 @@
       "at": "2026-12-13T06:37:50Z",
       "sha": "fa79917"
     },
+    "tic-424993817-heartbeat/third-star-seen-by-its-pull-and-its-light": {
+      "at": "2027-01-01T19:55:20Z",
+      "sha": "c1ccf82"
+    },
     "tic-429286485/the-february-2027-transit-may-come-nine-hours-earlier": {
       "at": "2026-12-29T14:43:09Z",
       "sha": "4296011"
@@ -31547,7 +31551,8 @@
     "6511": "/rubin-lsstcam-blank-template-live-transients",
     "6512": "/rubin-lsstcam-forced-photometry-2026-sne",
     "6513": "/rubin-lsstcam-tier-s-bright-supernovae",
-    "6514": "/eight-eclipsing-variables-from-missing-detections"
+    "6514": "/eight-eclipsing-variables-from-missing-detections",
+    "6515": "/tic-424993817-heartbeat#followup-third-star-seen-by-its-pull-and-its-light"
   },
   "verifications": {
     "jws059": [
