@@ -14376,6 +14376,10 @@
       "at": "2026-12-29T14:24:46Z",
       "sha": "0f3ca0c"
     },
+    "t-dwarf-candidates-panstarrs-wise-spherex": {
+      "at": "2027-01-01T22:40:20Z",
+      "sha": "ffb9fa9"
+    },
     "t221018": {
       "at": "2027-01-01T18:32:36Z",
       "sha": "e35ef1a"
@@ -23542,6 +23546,10 @@
       "at": "2026-12-28T14:01:44Z",
       "sha": "2f611a5"
     },
+    "tic-9458494-triple-star-candidate/third-star-seen-and-weighed": {
+      "at": "2027-01-01T22:40:38Z",
+      "sha": "7354ee9"
+    },
     "tic-99363286-beer-compact-binary/gaia-g-amplitude-halves": {
       "at": "2026-12-16T04:47:35Z",
       "sha": "ae7966d"
@@ -32293,7 +32301,11 @@
     "6556": "/roman-lmc-four-blended-eclipsing-stars",
     "6557": "/gct-archive-407-tnos",
     "6558": "/five-infrared-faint-white-dwarfs-near-the-sun",
-    "6559": "/orbitsift31-id41-decam-5night-jupiter-l5-trojan"
+    "6559": "/orbitsift31-id41-decam-5night-jupiter-l5-trojan",
+    "6560": "/t-dwarf-candidates-panstarrs-wise-spherex",
+    "6561": "/iras-r16489-3452-infrared-light-of-september-1983",
+    "6562": "/tic-9458494-triple-star-candidate#followup-third-star-seen-and-weighed",
+    "6563": "/tic-9458494-triple-star-candidate#followup-third-star-seen-and-weighed"
   },
   "verifications": {
     "jws059": [
