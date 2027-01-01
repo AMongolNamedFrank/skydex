@@ -10,7 +10,7 @@ uat:
   - Cataclysmic variable stars
   - White dwarf stars
 moving: false
-discoverer: "Alex Andru (@QuantGeekDev)"
+discoverer: "Alexandr Andrushevich (aka Alex Andru) (@QuantGeekDev)"
 discovered_date: "2026-12-30"
 viewer: data-plot
 images:
@@ -141,8 +141,8 @@ reproduce:
   data_inputs: "ZTF light curves and exposure list from IRSA, TESS full frame images of sectors 54 and 81 from MAST"
 credit:
   observed_by: "Zwicky Transient Facility, NASA TESS, ESA Gaia / DPAC"
-  measured_by: "Alex Andru"
-  found_by: "Alex Andru"
+  measured_by: "Alexandr Andrushevich (aka Alex Andru)"
+  found_by: "Alexandr Andrushevich (aka Alex Andru)"
 data:
   survey: "ZTF, TESS"
   release: "ZTF public light curves, TESS full frame images"
@@ -186,3 +186,7 @@ I'm sure about the eclipse but less sure about the spin. I only see double the s
 Polarimetry or spectra over one full orbit would settle it. If you can take them, please get in touch!
 
 AI was used as part of this project.
+
+## Corrections
+
+- 1 January 2027: my name now stands as Alexandr Andrushevich (aka Alex Andru).

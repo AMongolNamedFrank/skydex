@@ -11,7 +11,7 @@ uat:
   - Cataclysmic variable stars
   - White dwarf stars
 moving: false
-discoverer: "Alex Andru (@QuantGeekDev)"
+discoverer: "Alexandr Andrushevich (aka Alex Andru) (@QuantGeekDev)"
 discovered_date: "2026-12-30"
 viewer: data-plot
 images:
@@ -167,8 +167,8 @@ reproduce:
   data_inputs: "ZTF light curves and exposure lists from IRSA, TESS full frame images of sectors 56 and 83 (Gaia22ebr) and 55 and 81 (ZTF18abtviwp) from MAST"
 credit:
   observed_by: "Zwicky Transient Facility, NASA TESS, ESA Gaia / DPAC"
-  measured_by: "Alex Andru"
-  found_by: "Alex Andru"
+  measured_by: "Alexandr Andrushevich (aka Alex Andru)"
+  found_by: "Alexandr Andrushevich (aka Alex Andru)"
 data:
   survey: "ZTF, TESS"
   release: "ZTF public light curves, TESS full frame images"
@@ -212,3 +212,7 @@ I'm sure about the orbits and the eclipses. The magnetic part is a guess based o
 Nobody has seen the bottom of these eclipses yet. When the stars are bright, a 1 metre telescope with 30 second exposures should be able to film one - if you try it, please let me know!
 
 AI was used as part of this project.
+
+## Corrections
+
+- 1 January 2027: my name now stands as Alexandr Andrushevich (aka Alex Andru).

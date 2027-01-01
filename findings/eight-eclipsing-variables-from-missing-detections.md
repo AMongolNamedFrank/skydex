@@ -11,7 +11,7 @@ uat:
   - Cataclysmic variable stars
   - White dwarf stars
 moving: false
-discoverer: "Alex Andru (@QuantGeekDev)"
+discoverer: "Alexandr Andrushevich (aka Alex Andru) (@QuantGeekDev)"
 discovered_date: "2026-12-30"
 viewer: data-plot
 images:
@@ -139,8 +139,8 @@ reproduce:
   data_inputs: "ZTF light curves from IRSA, TESS full frame images from MAST, Gaia DR4"
 credit:
   observed_by: "Zwicky Transient Facility, NASA TESS, ESA Gaia / DPAC"
-  measured_by: "Alex Andru"
-  found_by: "Alex Andru"
+  measured_by: "Alexandr Andrushevich (aka Alex Andru)"
+  found_by: "Alexandr Andrushevich (aka Alex Andru)"
 data:
   survey: "ZTF, TESS, Gaia"
   release: "Public ZTF light curves, TESS full frame images, Gaia DR4 positions"
@@ -191,3 +191,7 @@ I can't say how deep the eclipses are, only that the stars drop below what ZTF c
 I found ZTF18abhnsyy the same way, it has its own entry.
 
 AI was used as part of this project.
+
+## Corrections
+
+- 1 January 2027: my name now stands as Alexandr Andrushevich (aka Alex Andru).

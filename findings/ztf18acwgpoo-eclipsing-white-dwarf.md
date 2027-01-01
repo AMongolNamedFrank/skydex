@@ -10,7 +10,7 @@ uat:
   - White dwarf stars
   - Cataclysmic variable stars
 moving: false
-discoverer: "Alex Andru (@QuantGeekDev)"
+discoverer: "Alexandr Andrushevich (aka Alex Andru) (@QuantGeekDev)"
 discovered_date: "2026-12-30"
 viewer: data-plot
 images:
@@ -67,8 +67,8 @@ reproduce:
   data_inputs: "Gaia DR4 epoch photometry of the star, ZTF light curves and exposure list from IRSA, TESS full frame images from MAST"
 credit:
   observed_by: "ESA Gaia / DPAC, Zwicky Transient Facility, NASA TESS, Swift"
-  measured_by: "Alex Andru"
-  found_by: "Alex Andru"
+  measured_by: "Alexandr Andrushevich (aka Alex Andru)"
+  found_by: "Alexandr Andrushevich (aka Alex Andru)"
 data:
   survey: "Gaia, ZTF, TESS, Swift"
   release: "Gaia DR4 epoch photometry, ZTF public light curves, TESS full frame images, Swift LSXPS"
@@ -109,3 +109,7 @@ The two bright phases look like beams from a magnetic pole of the white dwarf, a
 One red spectrum in a bright phase and one outside of it would settle what this is. If you can take one, please get in touch!
 
 AI was used as part of this project.
+
+## Corrections
+
+- 1 January 2027: my name now stands as Alexandr Andrushevich (aka Alex Andru).

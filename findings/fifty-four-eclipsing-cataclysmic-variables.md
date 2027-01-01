@@ -11,7 +11,7 @@ uat:
   - Cataclysmic variable stars
   - White dwarf stars
 moving: false
-discoverer: "Alex Andru (@QuantGeekDev)"
+discoverer: "Alexandr Andrushevich (aka Alex Andru) (@QuantGeekDev)"
 discovered_date: "2026-12-30"
 viewer: data-plot
 images:
@@ -118,8 +118,8 @@ reproduce:
   data_inputs: "Gaia DR4 epoch photometry, ZTF light curves from IRSA, TESS full frame images from MAST"
 credit:
   observed_by: "ESA Gaia / DPAC, Zwicky Transient Facility, NASA TESS"
-  measured_by: "Alex Andru"
-  found_by: "Alex Andru"
+  measured_by: "Alexandr Andrushevich (aka Alex Andru)"
+  found_by: "Alexandr Andrushevich (aka Alex Andru)"
 data:
   survey: "Gaia, ZTF, TESS"
   release: "Gaia DR4 epoch photometry, public ZTF light curves, TESS full frame images"
@@ -166,3 +166,7 @@ I left out stars that VSX already lists as eclipsing, and a few where I'm not su
 Three of them have orbits between 2 and 3 hours, where few of these pairs are known. The brightest ones are within reach of an amateur telescope - if you film one of these eclipses, please let me know!
 
 AI was used as part of this project.
+
+## Corrections
+
+- 1 January 2027: my name now stands as Alexandr Andrushevich (aka Alex Andru).

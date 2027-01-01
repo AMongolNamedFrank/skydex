@@ -11,7 +11,7 @@ uat:
   - White dwarf stars
   - Close binary stars
 moving: false
-discoverer: "Alex Andru (@QuantGeekDev)"
+discoverer: "Alexandr Andrushevich (aka Alex Andru) (@QuantGeekDev)"
 discovered_date: "2026-12-29"
 viewer: data-plot
 images:
@@ -70,8 +70,8 @@ reproduce:
   data_inputs: "Gaia DR4 epoch photometry, TESS full frame images from MAST, Dark Energy Camera images from the NOIRLab archive, ZTF and SkyMapper images"
 credit:
   observed_by: "ESA Gaia / DPAC, NASA TESS, Dark Energy Camera (NOIRLab), Zwicky Transient Facility, SkyMapper"
-  measured_by: "Alex Andru"
-  found_by: "Alex Andru"
+  measured_by: "Alexandr Andrushevich (aka Alex Andru)"
+  found_by: "Alexandr Andrushevich (aka Alex Andru)"
 data:
   survey: "Gaia, TESS, DECam, ZTF, SkyMapper"
   release: "Gaia DR4 epoch photometry, TESS full frame images, public DECam, ZTF and SkyMapper images"
@@ -129,3 +129,7 @@ Xinghang Yu listed two of these stars before me as stars that dim, without a per
 What passes in front of them is still open. Spectra over one orbit would tell - if you can take them, please get in touch!
 
 AI was used as part of this project.
+
+## Corrections
+
+- 1 January 2027: my name now stands as Alexandr Andrushevich (aka Alex Andru).
