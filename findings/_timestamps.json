@@ -23326,6 +23326,10 @@
       "at": "2026-12-23T21:35:50Z",
       "sha": "b961799"
     },
+    "venus-companions-checked-2001-ck32-capture-2034/ck32-first-reversal-since-600": {
+      "at": "2027-01-01T20:19:16Z",
+      "sha": "d88e103"
+    },
     "vlass-askap-extragalactic-radio-variables/at2021out-in-mrk-296": {
       "at": "2026-12-24T01:41:57Z",
       "sha": "6264ff2"
@@ -31570,7 +31574,8 @@
     "6518": "/1999-jg29-dust-tail",
     "6519": "/decam-archive-32-tnos-landi",
     "6520": "/eight-eclipsing-variables-from-missing-detections",
-    "6521": "/1999-jg29-dust-tail"
+    "6521": "/1999-jg29-dust-tail",
+    "6522": "/venus-companions-checked-2001-ck32-capture-2034#followup-ck32-first-reversal-since-600"
   },
   "verifications": {
     "jws059": [
