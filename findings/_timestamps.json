@@ -1020,6 +1020,10 @@
       "at": "2026-12-24T15:16:49Z",
       "sha": "e794941"
     },
+    "c-2000-a1-december-1999-sightings": {
+      "at": "2027-01-01T15:32:02Z",
+      "sha": "4701f58"
+    },
     "c-2026-s1-euclid-july-2025-precovery": {
       "at": "2026-12-26T21:43:04Z",
       "sha": "136bdb8"
@@ -3935,6 +3939,10 @@
     "euclid-dr1-spe-reliability-audit": {
       "at": "2026-12-18T22:34:35Z",
       "sha": "ba5a42b"
+    },
+    "euclid-dr1-ten-arcs-in-bright-galaxies": {
+      "at": "2027-01-01T15:31:30Z",
+      "sha": "cfd4e39"
     },
     "euclid-dr1-three-broadline-dual-quasars": {
       "at": "2026-12-13T00:53:34Z",
@@ -12743,6 +12751,10 @@
     "rubin-six-distant-worlds-eight-refound": {
       "at": "2026-12-30T01:56:33Z",
       "sha": "92849c6"
+    },
+    "rubin-twelve-unnamed-comet-orbits": {
+      "at": "2027-01-01T15:32:02Z",
+      "sha": "4701f58"
     },
     "rubin-unlisted-near-earth-asteroids": {
       "at": "2026-12-29T06:08:12Z",
@@ -31088,7 +31100,9 @@
     "6396": "/shcg009-subaru-decam-detached-tno",
     "6397": "/gct-archive-407-tnos",
     "6398": "/iras-r16489-3452-infrared-light-of-september-1983",
-    "6399": "/sips-j1840-4010-eclipsing-red-dwarfs"
+    "6399": "/sips-j1840-4010-eclipsing-red-dwarfs",
+    "6400": "/c-2000-a1-december-1999-sightings",
+    "6401": "/euclid-dr1-ten-arcs-in-bright-galaxies"
   },
   "verifications": {
     "jws059": [
