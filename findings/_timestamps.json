@@ -19278,6 +19278,10 @@
       "at": "2026-12-28T21:47:30Z",
       "sha": "e1bf91a"
     },
+    "gct0010/ztf-cutout-mask-audit": {
+      "at": "2027-01-01T02:45:37Z",
+      "sha": "f0c7443"
+    },
     "gct0098/decam-precovery-2014-2019": {
       "at": "2026-12-11T06:52:31Z",
       "sha": "fca7e1a"
@@ -30031,7 +30035,9 @@
     "6217": "/sdss-small-black-holes-in-desi",
     "6218": "/toi-1036-b-mass#followup-other-stars-hide-part-of-the-dips",
     "6219": "/roman-1098-stare-eclipsing-candidates",
-    "6220": "/ngc-253-hsc-73317313-fade#followup-independent-analysis-failed-supernova"
+    "6220": "/ngc-253-hsc-73317313-fade#followup-independent-analysis-failed-supernova",
+    "6221": "/likely-six-solar-mass-black-hole",
+    "6222": "/gct0010#followup-ztf-cutout-mask-audit"
   },
   "verifications": {
     "jws059": [
