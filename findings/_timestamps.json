@@ -3300,6 +3300,10 @@
       "at": "2026-12-31T14:24:11Z",
       "sha": "139f8a2"
     },
+    "eleven-listed-cepheids-ellipsoidal-binaries": {
+      "at": "2027-01-01T18:58:39Z",
+      "sha": "a2a98e4"
+    },
     "eleven-multi-opp-archival-tno-locks-cfht-decam": {
       "at": "2026-12-20T16:11:43Z",
       "sha": "a1972a6"
@@ -6579,6 +6583,10 @@
     "gaia-dr4-sgra-ejection-asymmetry-null": {
       "at": "2026-12-20T04:01:28Z",
       "sha": "e6b7dae"
+    },
+    "gaia-dr4-single-lined-orbits-of-double-lined-stars": {
+      "at": "2027-01-01T19:02:43Z",
+      "sha": "00118cf"
     },
     "gaia-dr4-six-candidates-second-companion": {
       "at": "2026-12-29T11:28:17Z",
@@ -31380,7 +31388,9 @@
     "6471": "/hd-44596-companion-likely-two-stars#followup-two-stars-found-with-a-five-day-orbit",
     "6472": "/simbad-measurement-table-faults",
     "6473": "/vsx-cepheids-too-faint",
-    "6474": "/sfjc-archival-tnos"
+    "6474": "/sfjc-archival-tnos",
+    "6477": "/eleven-listed-cepheids-ellipsoidal-binaries",
+    "6479": "/gaia-dr4-single-lined-orbits-of-double-lined-stars"
   },
   "verifications": {
     "jws059": [
