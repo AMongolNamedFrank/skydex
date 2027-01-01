@@ -9812,6 +9812,10 @@
       "at": "2026-12-12T08:50:10Z",
       "sha": "99c671b"
     },
+    "no-changed-region-among-355000-galaxies": {
+      "at": "2027-01-01T13:04:41Z",
+      "sha": "952421b"
+    },
     "no-clear-laser-line-865698-stars": {
       "at": "2026-12-28T13:33:48Z",
       "sha": "af849fb"
@@ -15419,6 +15423,10 @@
     "two-giants-blue-outbursts-hendrik": {
       "at": "2026-12-27T07:28:59Z",
       "sha": "dca95f2"
+    },
+    "two-giants-closing-in-since-1992": {
+      "at": "2027-01-01T13:05:09Z",
+      "sha": "33f3c08"
     },
     "two-giants-heavier-hidden-partners": {
       "at": "2026-12-31T04:02:39Z",
@@ -30912,7 +30920,9 @@
     "6357": "/seven-plate-cameras-wrong-times#followup-supercosmos-times-a-day-off",
     "6358": "/roman-j052048-692819-flare-candidate",
     "6359": "/decam-archive-32-tnos-landi",
-    "6360": "/gaia-dr4-1820159654887120256-lamost-dr12-dark-companion#followup-lamost-speed-gap-solved-single-normal-star-excluded"
+    "6360": "/gaia-dr4-1820159654887120256-lamost-dr12-dark-companion#followup-lamost-speed-gap-solved-single-normal-star-excluded",
+    "6361": "/two-giants-closing-in-since-1992",
+    "6362": "/no-changed-region-among-355000-galaxies"
   },
   "verifications": {
     "jws059": [
