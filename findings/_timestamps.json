@@ -7424,6 +7424,10 @@
       "at": "2026-12-16T21:07:35Z",
       "sha": "13a6b4f"
     },
+    "hl-del-outbursts-harvard": {
+      "at": "2027-01-01T03:35:46Z",
+      "sha": "8ce29d0"
+    },
     "horizon1-2025nk560-2015ky418-mpc608-forensics": {
       "at": "2026-12-22T04:52:22Z",
       "sha": "e9eddf3"
@@ -30078,7 +30082,8 @@
     "6229": "/sn-2026sqf-jwst-dd12789-iron-group-core",
     "6230": "/toi-3185-toi-2526-two-giants-weighed#followup-new-gaia-distance-makes-toi-3185-bigger",
     "6231": "/roman-j052048-692819-flare-candidate",
-    "6232": "/roman-1400-xmm-lss-tnos#followup-e1-rxl0158-13-year-orbit"
+    "6232": "/roman-1400-xmm-lss-tnos#followup-e1-rxl0158-13-year-orbit",
+    "6233": "/hl-del-outbursts-harvard"
   },
   "verifications": {
     "jws059": [
