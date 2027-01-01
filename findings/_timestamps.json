@@ -8436,6 +8436,10 @@
       "at": "2026-12-31T09:14:22Z",
       "sha": "0c3311c"
     },
+    "lawd-37-two-passes-2029": {
+      "at": "2027-01-01T01:18:02Z",
+      "sha": "825c79f"
+    },
     "lds-191-wd-compact-quadruple": {
       "at": "2026-12-30T22:57:47Z",
       "sha": "fa1fd65"
@@ -29991,7 +29995,8 @@
     "6191": "/xmm40d#followup-decam-precovery-2013-2014",
     "6192": "/gaia-dr4-outer-belt-basalt-candidates",
     "6193": "/kic-8583770-pulsations-from-fainter-star",
-    "6208": "/toi-2673-dense-planet-second-signal#followup-second-signal-stays-in-step-for-470-days"
+    "6208": "/toi-2673-dense-planet-second-signal#followup-second-signal-stays-in-step-for-470-days",
+    "6209": "/lawd-37-two-passes-2029"
   },
   "verifications": {
     "jws059": [
