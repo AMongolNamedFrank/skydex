@@ -32442,7 +32442,8 @@
     "6590": "/rubin-lsstcam-high-latitude-hostless-transients",
     "6591": "/prismsn-v1-slitless-supernova-foundation-model",
     "6592": "/gaia-dr4-vari-yso-compact-sb1sb1-triple",
-    "6593": "/gaia-dr4-vari-yso-vim-dippers"
+    "6593": "/gaia-dr4-vari-yso-vim-dippers",
+    "6594": "/gaia-dr4-grav-lens-nine-new-quasar-time-delays"
   },
   "verifications": {
     "jws059": [
