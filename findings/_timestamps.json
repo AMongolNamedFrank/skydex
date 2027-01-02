@@ -8928,6 +8928,10 @@
       "at": "2027-01-01T21:42:36Z",
       "sha": "0af5278"
     },
+    "jwst-go8317-quiescent-galaxies-1p41um-band-excess": {
+      "at": "2027-01-02T06:45:14Z",
+      "sha": "8fe4804"
+    },
     "jwst-go9425-capers-uds-z11-miri-lrs": {
       "at": "2027-01-02T00:38:01Z",
       "sha": "080ffde"
@@ -13063,6 +13067,10 @@
     "roman-p1042-j174752-643851": {
       "at": "2026-12-30T20:50:11Z",
       "sha": "00a4528"
+    },
+    "roman-p1060-j032201-365809": {
+      "at": "2027-01-02T06:45:28Z",
+      "sha": "9e5ff13"
     },
     "roman-p1062-j035457-485831": {
       "at": "2026-12-31T21:26:32Z",
@@ -32890,7 +32898,9 @@
     "6674": "/gct-archive-407-tnos",
     "6675": "/2026-em138-independent-decam-recovery-2015",
     "6676": "/dk-pyxidis-eclipses-traded-depths#followup-both-stars-seen-and-not-equal",
-    "6677": "/ultracool-companions-hidden-beside-small-stars"
+    "6677": "/ultracool-companions-hidden-beside-small-stars",
+    "6678": "/jwst-go8317-quiescent-galaxies-1p41um-band-excess",
+    "6679": "/roman-p1060-j032201-365809"
   },
   "verifications": {
     "jws059": [
