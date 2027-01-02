@@ -11672,6 +11672,10 @@
       "at": "2026-12-25T22:28:45Z",
       "sha": "846a9b9"
     },
+    "roman-243-lens-candidates-wide-survey": {
+      "at": "2027-01-02T05:25:03Z",
+      "sha": "7abf996"
+    },
     "roman-337-60-main-belt-asteroid-link": {
       "at": "2027-01-02T01:41:50Z",
       "sha": "3720591"
@@ -32728,7 +32732,8 @@
     "6664": "/jwst-go5553-psj2107-1611-multiscale-spectroscopy",
     "6665": "/euclid-dr1-13-more-ultracool-companions",
     "6666": "/decam-archive-32-tnos-landi",
-    "6667": "/southern-t-dwarf-candidates-spherex"
+    "6667": "/southern-t-dwarf-candidates-spherex",
+    "6668": "/roman-243-lens-candidates-wide-survey"
   },
   "verifications": {
     "jws059": [
