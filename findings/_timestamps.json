@@ -16340,6 +16340,10 @@
       "at": "2026-12-21T08:35:20Z",
       "sha": "b817287"
     },
+    "tic-93316328-triple": {
+      "at": "2027-01-02T08:25:39Z",
+      "sha": "88add63"
+    },
     "tic-93546001-eclipse-source": {
       "at": "2026-12-14T19:02:57Z",
       "sha": "3d92220"
@@ -19541,6 +19545,10 @@
     "fashi-dr2-lsdr10-hi-udgs-and-dark-halos/galaxies-near-three-dark-halos": {
       "at": "2026-12-27T10:33:28Z",
       "sha": "1f18cc3"
+    },
+    "fashi-wallaby-twelve-hi-dark-and-almost-dark/dr2-blue-galaxy": {
+      "at": "2027-01-02T08:26:00Z",
+      "sha": "54a010a"
     },
     "fashi-zoa-465-galaxies/unqueried-catalogue-crossmatch": {
       "at": "2026-12-10T02:02:15Z",
@@ -33050,7 +33058,9 @@
     "6712": "/harvard-plate-header-dates#followup-dasch-dr7-base-mosaics",
     "6713": "/2026-ep148",
     "6714": "/decam-ds78-retrograde",
-    "6715": "/2026-ek137-precovery"
+    "6715": "/2026-ek137-precovery",
+    "6716": "/tic-93316328-triple",
+    "6717": "/fashi-wallaby-twelve-hi-dark-and-almost-dark#followup-dr2-blue-galaxy"
   },
   "verifications": {
     "jws059": [
