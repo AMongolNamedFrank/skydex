@@ -33198,7 +33198,8 @@
     "6748": "/decam-archive-32-tnos-landi",
     "6749": "/close-star-pairs-gaia-dr4-speeds-tess",
     "6750": "/desi-repeats-51-fast-changing-black-holes",
-    "6751": "/pantheon-group-redshift-conventions"
+    "6751": "/pantheon-group-redshift-conventions",
+    "6752": "/sfjc-archival-tnos"
   },
   "verifications": {
     "jws059": [
