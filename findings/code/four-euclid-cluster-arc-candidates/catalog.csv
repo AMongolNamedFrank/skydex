@@ -1,0 +1,5 @@
+id,ra_deg,dec_deg,cluster_z,ranking_position,streak,distance_from_galaxy_arcsec,length_arcsec,width_arcsec,bend_circle_is_1,bend_error,bend_range_over_cuts,shape_note,strict_shape_test
+E15,50.15041,-34.52153,0.3953,476,blue and orange curve at lower right,3.3,3.04,0.52,0.71,0.13,0.71 to 0.93,too short; merges with the galaxy at the two lower cuts unless the galaxy's light is removed,not passed
+E16,46.98248,-48.66198,0.4817,544,short curve at lower left,3.3,3.00,0.46,0.33,0.16,0.18 to 0.98,too short; the bend depends on the brightness cut,not passed
+E17,61.1103,-34.99128,0.3527,520,"two thin streaks at right, one above and one below",3.4,1.70,0.28,0.44,0.12,0.44 to 0.74,"lower streak too short, and seen at the lowest cut only; upper streak (3.9 arcsec out) not separable",not passed
+E18,59.93832,-34.80181,0.3435,446,wide shallow curve just below the galaxy,2.6,,,,,,not separable from the galaxy at any cut,not passed
