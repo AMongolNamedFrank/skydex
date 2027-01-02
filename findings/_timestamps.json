@@ -11012,6 +11012,14 @@
       "at": "2026-12-29T15:06:52Z",
       "sha": "36692c9"
     },
+    "red-giant-core-notes-radius-law": {
+      "at": "2027-01-02T05:40:47Z",
+      "sha": "37cc1a4"
+    },
+    "red-giant-core-surface-coupling-law": {
+      "at": "2027-01-02T05:40:47Z",
+      "sha": "37cc1a4"
+    },
     "red-giant-eclipses-harvard-plates-tess": {
       "at": "2026-12-30T17:53:16Z",
       "sha": "71d5f2e"
@@ -17919,6 +17927,10 @@
     "white-dwarf-pairs-gw-decay-factor-21-correction": {
       "at": "2026-12-11T20:45:25Z",
       "sha": "509a6ec"
+    },
+    "white-dwarf-pairs-missing-from-dr3-lists": {
+      "at": "2027-01-02T05:40:23Z",
+      "sha": "f342172"
     },
     "white-dwarf-periodic-candidates-gaia-dr4-ztf-tess": {
       "at": "2026-12-18T14:21:37Z",
@@ -32746,7 +32758,9 @@
     "6666": "/decam-archive-32-tnos-landi",
     "6667": "/southern-t-dwarf-candidates-spherex",
     "6668": "/roman-243-lens-candidates-wide-survey",
-    "6669": "/forty-six-new-rapid-pulsators-przybylski-pattern"
+    "6669": "/forty-six-new-rapid-pulsators-przybylski-pattern",
+    "6670": "/white-dwarf-pairs-missing-from-dr3-lists",
+    "6671": "/red-giant-core-notes-radius-law"
   },
   "verifications": {
     "jws059": [
