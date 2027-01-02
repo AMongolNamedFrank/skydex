@@ -8932,6 +8932,10 @@
       "at": "2027-01-02T06:45:14Z",
       "sha": "8fe4804"
     },
+    "jwst-go8887-high-mass-protostars-diacetylene-c4h2": {
+      "at": "2027-01-02T07:01:39Z",
+      "sha": "d5dae49"
+    },
     "jwst-go9425-capers-uds-z11-miri-lrs": {
       "at": "2027-01-02T00:38:01Z",
       "sha": "080ffde"
@@ -32912,7 +32916,8 @@
     "6680": "/red-dwarf-pairs-split-by-gaia-dr4",
     "6681": "/spherex-magellanic-carbon-c60-pah-spectrophotometry",
     "6682": "/decam-archive-32-tnos-landi",
-    "6683": "/decam-archive-32-tnos-landi"
+    "6683": "/decam-archive-32-tnos-landi",
+    "6684": "/jwst-go8887-high-mass-protostars-diacetylene-c4h2"
   },
   "verifications": {
     "jws059": [
