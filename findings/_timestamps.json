@@ -556,6 +556,10 @@
       "at": "2026-12-27T04:59:20Z",
       "sha": "1b1947a"
     },
+    "andromeda-x-ray-pulsar-394-ms": {
+      "at": "2027-01-02T09:17:28Z",
+      "sha": "425d360"
+    },
     "andromeda-xray-transient-j0043-4140": {
       "at": "2026-12-29T07:24:28Z",
       "sha": "fc4b774"
@@ -18922,6 +18926,10 @@
       "at": "2026-12-28T11:15:50Z",
       "sha": "96b2312"
     },
+    "bd-42-3880-eccentric-heartbeat-eb/swapped-stars-solve-the-puzzle-and-a-third-body-pulls": {
+      "at": "2027-01-02T09:17:23Z",
+      "sha": "281f705"
+    },
     "bd-48-95-neutron-star-candidate/v6-direct-refit-limits-giant-mass-caveat": {
       "at": "2026-12-17T07:56:03Z",
       "sha": "a814bbb"
@@ -33117,7 +33125,9 @@
     "6731": "/hd-146817-b-prediction-test",
     "6732": "/harvard-plate-colours#followup-tycho-scan-audit",
     "6733": "/validated-planets-batch-017",
-    "6734": "/sfjc-archival-tno-precoveries"
+    "6734": "/sfjc-archival-tno-precoveries",
+    "6735": "/andromeda-x-ray-pulsar-394-ms",
+    "6736": "/bd-42-3880-eccentric-heartbeat-eb#followup-swapped-stars-solve-the-puzzle-and-a-third-body-pulls"
   },
   "verifications": {
     "jws059": [
