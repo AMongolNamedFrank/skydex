@@ -8716,6 +8716,14 @@
       "at": "2026-12-19T12:17:35Z",
       "sha": "47397f3"
     },
+    "jwst-abell370-dayzero-core-transient-and-four-sne": {
+      "at": "2027-01-02T02:56:29Z",
+      "sha": "399d9b9"
+    },
+    "jwst-abell370-three-cosmic-dawn-galaxies": {
+      "at": "2027-01-02T02:56:46Z",
+      "sha": "7c0d65a"
+    },
     "jwst-beacon-lrd-census": {
       "at": "2026-12-15T17:43:35Z",
       "sha": "2ab4f1f"
@@ -8735,6 +8743,10 @@
     "jwst-cosmos-5-highz-transients": {
       "at": "2027-01-01T19:12:25Z",
       "sha": "060a6fe"
+    },
+    "jwst-cosmos-four-eor-galaxies-z8-z9": {
+      "at": "2027-01-02T02:56:09Z",
+      "sha": "01a38fa"
     },
     "jwst-cosmos-web-47-moving-object": {
       "at": "2026-12-11T10:20:53Z",
@@ -8824,6 +8836,10 @@
       "at": "2026-12-19T19:26:05Z",
       "sha": "ee066a3"
     },
+    "jwst-m1149-v16-sn1-highz-dropout-sn": {
+      "at": "2027-01-02T02:56:15Z",
+      "sha": "9d644da"
+    },
     "jwst-minerva-mirage-ms0451-z14-frontier-audit": {
       "at": "2026-12-19T17:34:39Z",
       "sha": "f1bfb10"
@@ -8879,6 +8895,10 @@
     "jwst-three-broad-halpha-agn-candidates": {
       "at": "2026-12-14T11:46:47Z",
       "sha": "5608093"
+    },
+    "jwst-three-highz-broadline-lrd-agn": {
+      "at": "2027-01-02T02:57:01Z",
+      "sha": "3eb383a"
     },
     "jwst-transmission-l98-59d-toi1468c-toi700d": {
       "at": "2026-12-31T11:41:02Z",
@@ -32557,7 +32577,12 @@
     "6621": "/two-ultracool-companions-j1715-lp-557-72",
     "6622": "/star-temperatures-filed-under-wrong-star",
     "6623": "/toi-3908-eclipses-tilting-into-view#followup-both-small-stars-seen-in-gaia-spectra",
-    "6624": "/decam-archive-32-tnos-landi"
+    "6624": "/decam-archive-32-tnos-landi",
+    "6625": "/jwst-m1149-v16-sn1-highz-dropout-sn",
+    "6626": "/jwst-three-highz-broadline-lrd-agn",
+    "6627": "/jwst-cosmos-four-eor-galaxies-z8-z9",
+    "6628": "/jwst-abell370-three-cosmic-dawn-galaxies",
+    "6629": "/jwst-abell370-dayzero-core-transient-and-four-sne"
   },
   "verifications": {
     "jws059": [
