@@ -43,6 +43,9 @@ summary_rows:
   - label: "Shape test in Euclid VIS"
     value: "E1 and E2 pass 1 of 3 cuts, E3, E4 and E5 0 of 3"
     dim: "at the faintest cut: 51% of expert arcs, 3% of control streaks"
+  - label: "Shape grade (A to D)"
+    value: "C: E1, E2, E3; D: E4, E5"
+    dim: "My own scale for Euclid; A needs a redshift or matching images, and none has one"
 reproduce:
   command: null
   files:
@@ -104,6 +107,28 @@ I then measured each arc with the same shape test used for [my earlier five cand
 | Sideways streaks from my own search, picked at random | 65 | 3% | 0 |
 
 The knot near the end of E5's streak has a Euclid grism redshift of 1.164 with a reliability of 0.82, which puts it behind the cluster at 0.712. I compared Euclid grism redshifts with DESI for galaxies beyond redshift 0.88: all 24 with a reliability above 0.5 agreed. Those galaxies are brighter than this knot. The streak itself has a value of 1.179, but its reliability is 0.09, too low to use.
+
+## Shape grades
+I graded these arcs on 2 January 2027 with my own scale for Euclid images. It is not the scale used by any published lens catalogue.
+
+| Grade | Meaning | Here |
+|---|---|---|
+| A | A redshift puts the streak behind the cluster, or matching images prove a lens | none |
+| B | Good arc shape at 2 or 3 of 3 brightness cuts | none |
+| C | Good arc shape at 1 cut | E1, E2, E3 |
+| D | Looks like an arc by eye only | E4, E5 |
+
+A good shape here means a bend of 0.5 to 1.6 (a circle around the galaxy gives 1) that is at least 3 times its error, a length of at least 2 arcsec, and a length at least 5 times the width. Each streak is measured with and without the central galaxy's light, and the better result counts. E3's C comes from a second faint piece at upper right, not the bottom arc in the table above.
+
+I tested the scale on pictures not used to set it. The expert grades are from Ma et al. (arXiv 2612.39596), for arcs 2 to 6.5 arcsec from the lens. The ordinary clusters are random ones from my own list that I had not looked at.
+
+| Group | Pictures | Grade B | Grade C | Grade D |
+|---|---|---|---|---|
+| Arcs graded A by experts | 39 | 19 | 5 | 15 |
+| Arcs graded B by experts | 30 | 8 | 9 | 13 |
+| Ordinary clusters | 50 | 2 | 6 | 42 |
+
+The grades have limits. They measure shape only, so a B is not proof of a lens. About 4% of ordinary clusters get a B, and I looked at several hundred clusters, so some B grades could be chance. Many real arcs get a D, so a D does not rule a lens out. I changed the scale once after seeing how these arcs scored, because removing the galaxy's light was breaking up faint arcs. The thresholds stayed the same, and the test above was run on new pictures after that change.
 
 ## Discussion
 E1 is the strongest case, because it has arcs on opposite sides and two pieces that match in colour and photometric redshift. E2 is next. E3 looks the most like a ring by eye, but none of its pieces can be measured well. E5 is the weakest.

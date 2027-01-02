@@ -52,6 +52,9 @@ summary_rows:
   - label: "Strict shape test in Euclid VIS"
     value: "0 of 8 pass"
     dim: "E7 and E8 have the bend of a circle around the galaxy, but are too short to pass"
+  - label: "Shape grade (A to D)"
+    value: "B: E7, E8, E10; C: E11; D: E9, E12, E13, E14"
+    dim: "My own scale for Euclid; A needs a redshift or matching images, and none has one"
 reproduce:
   command: null
   files:
@@ -115,6 +118,28 @@ Each streak went through the shape test used for the earlier candidates. To pass
 | E14 | 0.38 | 2.7 | 2.14 x 0.25 | 0.38 +- 0.39 | Merges with the galaxy at the two lower cuts |
 
 The Euclid catalogue does not split these streaks from the central galaxies well enough to give any of them a redshift.
+
+## Shape grades
+I graded these arcs on 2 January 2027 with my own scale for Euclid images. It is not the scale used by any published lens catalogue.
+
+| Grade | Meaning | Here |
+|---|---|---|
+| A | A redshift puts the streak behind the cluster, or matching images prove a lens | none |
+| B | Good arc shape at 2 or 3 of 3 brightness cuts | E7, E8, E10 |
+| C | Good arc shape at 1 cut | E11 |
+| D | Looks like an arc by eye only | E9, E12, E13, E14 |
+
+A good shape here means a bend of 0.5 to 1.6 (a circle around the galaxy gives 1) that is at least 3 times its error, a length of at least 2 arcsec, and a length at least 5 times the width. Each streak is measured with and without the central galaxy's light, and the better result counts. The strict test above was run with the central galaxy's light left in. With that light removed, E7 passes it at the lowest cut (5.1 x 0.50 arcsec, bend 0.85 +- 0.13) and E10 at the middle cut (4.4 x 0.52 arcsec, bend 1.30 +- 0.13).
+
+I tested the scale on pictures not used to set it. The expert grades are from Ma et al. (arXiv 2612.39596), for arcs 2 to 6.5 arcsec from the lens. The ordinary clusters are random ones from my own list that I had not looked at.
+
+| Group | Pictures | Grade B | Grade C | Grade D |
+|---|---|---|---|---|
+| Arcs graded A by experts | 39 | 19 | 5 | 15 |
+| Arcs graded B by experts | 30 | 8 | 9 | 13 |
+| Ordinary clusters | 50 | 2 | 6 | 42 |
+
+The grades have limits. They measure shape only, so a B is not proof of a lens. About 4% of ordinary clusters get a B, and I looked at several hundred clusters, so some B grades could be chance. Many real arcs get a D, so a D does not rule a lens out. I changed the scale once after seeing how these arcs scored, because removing the galaxy's light was breaking up faint arcs. The thresholds stayed the same, and the test above was run on new pictures after that change.
 
 ## Discussion
 E7 and E8 are the strongest. Their bends match a circle around the galaxy, and E7 has several blue pieces on the same side. E9 is long but straight, so it could be an edge-on galaxy. E13 and E14 are the faintest and least certain.
