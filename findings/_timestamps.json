@@ -3392,6 +3392,10 @@
       "at": "2026-12-26T20:36:45Z",
       "sha": "0d1e544"
     },
+    "ec-19249-7343-white-dwarf-19-parsecs": {
+      "at": "2027-01-02T08:49:01Z",
+      "sha": "46f3a2e"
+    },
     "eclipse-1488-cairo-delta-t": {
       "at": "2026-12-18T14:39:32Z",
       "sha": "fb745fd"
@@ -33074,7 +33078,8 @@
     "6720": "/qx-cas-eclipses-came-and-went#followup-heavy-third-body-in-512-days",
     "6721": "/fashi-zero-hour-pairs",
     "6722": "/f-star-month-long-outbursts",
-    "6723": "/decam-archive-32-tnos-landi"
+    "6723": "/decam-archive-32-tnos-landi",
+    "6724": "/ec-19249-7343-white-dwarf-19-parsecs"
   },
   "verifications": {
     "jws059": [
