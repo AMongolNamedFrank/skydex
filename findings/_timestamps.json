@@ -11504,6 +11504,10 @@
       "at": "2027-01-01T00:56:02Z",
       "sha": "1232eec"
     },
+    "roman-1098-slow-movers": {
+      "at": "2027-01-02T01:47:24Z",
+      "sha": "2ba9eaf"
+    },
     "roman-1098-stare-eclipsing-candidates": {
       "at": "2027-01-01T00:54:29Z",
       "sha": "0e2d2a4"
@@ -24042,6 +24046,10 @@
       "at": "2026-12-28T09:02:25Z",
       "sha": "2600e50"
     },
+    "v2896-cyg-eclipses-switched-on/the-orbit-is-tipping": {
+      "at": "2027-01-02T01:48:11Z",
+      "sha": "e35fc61"
+    },
     "v345-lac-tess-eclipsing-binary-candidates/interactive-3d-galactic-map": {
       "at": "2026-12-25T09:31:35Z",
       "sha": "8c023db"
@@ -32518,7 +32526,9 @@
     "6610": "/roman-j052048-692819-flare-candidate",
     "6611": "/thirty-seven-infrared-faint-white-dwarfs-among-known-stars",
     "6612": "/gaia-dr4-6240909779729601792-eclipsing-m-dwarf-triple",
-    "6613": "/roman-337-60-main-belt-asteroid-link"
+    "6613": "/roman-337-60-main-belt-asteroid-link",
+    "6614": "/roman-1098-slow-movers",
+    "6615": "/v2896-cyg-eclipses-switched-on#followup-the-orbit-is-tipping"
   },
   "verifications": {
     "jws059": [
