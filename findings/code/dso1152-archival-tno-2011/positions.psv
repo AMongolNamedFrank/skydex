@@ -1,0 +1,43 @@
+# version=2022
+# observatory
+! mpcCode 568
+# submitter
+! name F. Liao
+# observers
+! name P. Forshay
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 3.6
+! detector CCD
+# comment
+! line Archival CFHT MegaPrime, CADC programme 11BD92. Elixir images.
+! line Positions registered on Gaia DR3 stars at the exposure epoch. UTC at mid-exposure.
+! line Photometry tied to Pan-STARRS1 stars on the same detector.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO1152|CCD|568|2011-08-31T14:50:09.4Z|40.414427|13.060304|0.10|0.08|Gaia3|23.81|0.17|r|PS1_DR1|240|0.82||CFHT exp 1332276p CCD 19; r 240s; S/N 6.7
+DSO1152|CCD|568|2011-08-31T14:54:57.4Z|40.414330|13.060257|0.10|0.08|Gaia3|23.85|0.18|r|PS1_DR1|240|0.79||CFHT exp 1332277p CCD 19; r 240s; S/N 6.1
+DSO1152|CCD|568|2011-09-03T10:49:37.3Z|40.396966|13.050254|0.07|0.05|Gaia3|23.78|0.14|r|PS1_DR1|240|0.89||CFHT exp 1332631p CCD 19; r 240s; S/N 7.8
+DSO1152|CCD|568|2011-09-03T13:22:58.1Z|40.396213|13.049885|0.07|0.06|Gaia3|23.88|0.13|r|PS1_DR1|240|0.92||CFHT exp 1332652p CCD 19; r 240s; S/N 8.4
+DSO1152|CCD|568|2011-09-04T12:18:27.9Z|40.389637|13.046299|0.11|0.12|Gaia3|24.01|0.19|r|PS1_DR1|240|0.77||CFHT exp 1332800p CCD 19; r 240s; S/N 5.9
+DSO1152|CCD|568|2011-09-04T13:02:51.6Z|40.389477|13.046194|0.09|0.08|Gaia3|23.73|0.17|r|PS1_DR1|240|0.82||CFHT exp 1332806p CCD 19; r 240s; S/N 6.5
+DSO1152|CCD|568|2011-09-04T14:17:35.5Z|40.389117|13.046006|0.09|0.08|Gaia3|23.92|0.20|r|PS1_DR1|240|0.73||CFHT exp 1332813p CCD 19; r 240s; S/N 5.4
+# observatory
+! mpcCode 568
+# submitter
+! name F. Liao
+# observers
+! name A. Draginda
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 3.6
+! detector CCD
+# comment
+! line Archival CFHT MegaPrime, CADC programme 11BD92. Elixir images.
+! line Positions registered on Gaia DR3 stars at the exposure epoch. UTC at mid-exposure.
+! line Photometry tied to Pan-STARRS1 stars on the same detector.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO1152|CCD|568|2011-09-05T14:44:39.8Z|40.381770|13.042090|0.05|0.06|Gaia3|23.75|0.12|r|PS1_DR1|240|0.98||CFHT exp 1332988p CCD 19; r 240s; S/N 9.6

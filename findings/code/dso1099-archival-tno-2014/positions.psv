@@ -1,0 +1,25 @@
+# version=2022
+# observatory
+! mpcCode W84
+# submitter
+! name F. Liao
+# observers
+! name S. D. Barber
+! name C. Belardi
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Archival DECam, NOIRLab programme 2014A-0073. Community Pipeline images, g band.
+! line Motion-compensated stacks with independent parent sets for this target. Gaia DR3 positions.
+! line Weighted mean of UTC exposure midpoints. exp is total integration in seconds.
+! line Relative inverse-variance weights. Exposure numbers in remarks give bounds of a subset.
+! line No calibrated photometry.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|exp|notes|remarks
+DSO1099|CCD|W84|2014-02-04T06:36:55.177Z|135.4004438|-4.5493818|0.18|0.18|Gaia3|4270|K|DECam g, 61 frames within 281197-281342, CCD S3, moving stack
+DSO1099|CCD|W84|2014-02-05T06:25:30.241Z|135.3801188|-4.5435505|0.13|0.13|Gaia3|4200|K|DECam g, 60 frames within 281702-281845, CCD S3, moving stack
+DSO1099|CCD|W84|2014-02-06T06:15:10.981Z|135.3597947|-4.5374915|0.11|0.11|Gaia3|2100|K|DECam g, 30 frames within 282145-282230, CCD S3, moving stack
+DSO1099|CCD|W84|2014-02-07T06:51:16.104Z|135.3388201|-4.5311922|0.11|0.11|Gaia3|3360|K|DECam g, 48 frames within 282629-282767, CCD S3, moving stack

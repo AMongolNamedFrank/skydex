@@ -1,0 +1,43 @@
+# version=2022
+# observatory
+! mpcCode 568
+# submitter
+! name F. Liao
+# observers
+! name A. Draginda
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 3.6
+! detector CCD
+# comment
+! line Archival CFHT MegaPrime, CADC programme 06AL02. Elixir images.
+! line Positions registered on Gaia DR3 stars at the exposure epoch. UTC at mid-exposure.
+! line Photometry tied to Pan-STARRS1 stars on the same detector.
+! line K marks a moving stack. UTC is the mean of the exposure midpoints. exp is total seconds.
+! line Follow-up of DSO1017, prior submission 2026-12-31T08:36:34.898_0000CTTg.
+! line Please check a possible link with isolated tracklet H344452 at T09 on 2016 July 5.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO1017|CCD|568|2006-07-26T11:04:36.0Z|333.434930|0.979029|0.06|0.06|Gaia3|25.23|0.14|g|PS1_DR1|2500|0.90|K|stack of 5 CFHT exp 860077 to 860081p CCD 30; g 500s each; S/N 7.9
+# observatory
+! mpcCode 568
+# submitter
+! name F. Liao
+# observers
+! name A. Draginda
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 3.6
+! detector CCD
+# comment
+! line Archival CFHT MegaPrime, CADC programme 10BF23. Elixir images.
+! line Positions registered on Gaia DR3 stars at the exposure epoch. UTC at mid-exposure.
+! line Photometry tied to Pan-STARRS1 stars on the same detector.
+! line K marks a moving stack. UTC is the mean of the exposure midpoints. exp is total seconds.
+! line Follow-up of DSO1017, prior submission 2026-12-31T08:36:34.898_0000CTTg.
+! line Please check a possible link with isolated tracklet H344452 at T09 on 2016 July 5.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO1017|CCD|568|2010-10-04T08:50:22.3Z|337.539789|0.758673|0.05|0.05|Gaia3|24.56|0.13|i|PS1_DR1|820|0.93|K|stack of 2 CFHT exp 1248376 to 1248377p CCD 07; i 410s each; S/N 8.5

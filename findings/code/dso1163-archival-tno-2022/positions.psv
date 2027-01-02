@@ -1,0 +1,63 @@
+# version=2022
+# observatory
+! mpcCode 568
+# submitter
+! name F. Liao
+# observers
+! name C. Crowder
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 3.6
+! detector CCD
+# comment
+! line Archival CFHT MegaPrime, CADC programme 21BC13. Elixir images.
+! line Positions registered on Gaia DR3 stars at the exposure epoch. UTC at mid-exposure.
+! line Photometry tied to Pan-STARRS1 stars on the same detector.
+! line A bright star was subtracted on January 5.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO1163|CCD|568|2022-01-05T11:21:43.0Z|66.079715|16.015798|0.05|0.05|Gaia3|23.52|0.11|r|PS1_DR1|200|1.03|I|CFHT exp 2694994p CCD 20; r 200s; S/N 10.7; star at 2.6 arcsec subtracted
+DSO1163|CCD|568|2022-01-05T11:25:47.8Z|66.079658|16.015784|0.08|0.07|Gaia3|23.83|0.15|r|PS1_DR1|200|0.88|I|CFHT exp 2694995p CCD 20; r 200s; S/N 7.5; star at 2.8 arcsec subtracted
+DSO1163|CCD|568|2022-01-05T11:31:24.4Z|66.079574|16.015778|0.08|0.06|Gaia3|23.90|0.12|g|PS1_DR1|200|0.97|I|CFHT exp 2694996p CCD 20; g 200s; S/N 9.4; star at 3.1 arcsec subtracted
+# observatory
+! mpcCode 568
+# submitter
+! name F. Liao
+# observers
+! name L. Wells
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 3.6
+! detector CCD
+# comment
+! line Archival CFHT MegaPrime, CADC programme 21BC13. Elixir images.
+! line Positions registered on Gaia DR3 stars at the exposure epoch. UTC at mid-exposure.
+! line Photometry tied to Pan-STARRS1 stars on the same detector.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO1163|CCD|568|2022-02-03T05:47:10.4Z|65.755450|16.010637|0.06|0.06|Gaia3|23.84|0.10|g|PS1_DR1|200|1.07||CFHT exp 2701029p CCD 22; g 200s; S/N 11.7
+DSO1163|CCD|568|2022-02-03T05:51:15.2Z|65.755510|16.010597|0.09|0.09|Gaia3|23.85|0.12|g|PS1_DR1|200|0.97||CFHT exp 2701030p CCD 22; g 200s; S/N 9.4
+# observatory
+! mpcCode 568
+# submitter
+! name F. Liao
+# observers
+! name H. Januszewski
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 3.6
+! detector CCD
+# comment
+! line Archival CFHT MegaPrime, CADC programme 21BC13. Elixir images.
+! line Positions registered on Gaia DR3 stars at the exposure epoch. UTC at mid-exposure.
+! line Photometry tied to Pan-STARRS1 stars on the same detector.
+! line K marks a moving stack. UTC is the mean of the exposure midpoints. exp is total seconds.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO1163|CCD|568|2022-02-06T05:20:26.9Z|65.739226|16.013838|0.11|0.11|Gaia3|24.31|0.21|g|PS1_DR1|200|0.71||CFHT exp 2701568p CCD 23; g 200s; S/N 5.1
+DSO1163|CCD|568|2022-02-06T05:24:31.4Z|65.739159|16.013763|0.09|0.09|Gaia3|23.90|0.13|g|PS1_DR1|200|0.94||CFHT exp 2701569p CCD 23; g 200s; S/N 8.8
+DSO1163|CCD|568|2022-02-07T05:26:15.6Z|65.734506|16.014997|0.12|0.16|Gaia3|24.03|0.18|g|PS1_DR1|200|0.79||CFHT exp 2701772p CCD 23; g 200s; S/N 6.2
+DSO1163|CCD|568|2022-02-08T05:28:40.1Z|65.730271|16.016261|0.06|0.07|Gaia3|24.26|0.18|g|PS1_DR1|400|0.78|K|stack of 2 CFHT exp 2701990 to 2701991p CCD 23; g 200s each; S/N 6.0

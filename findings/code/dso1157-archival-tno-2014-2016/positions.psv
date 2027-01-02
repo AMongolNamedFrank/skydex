@@ -1,0 +1,172 @@
+# version=2022
+# observatory
+! mpcCode 568
+# submitter
+! name F. Liao
+# observers
+! name A. Draginda
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 3.6
+! detector CCD
+# comment
+! line Archival CFHT MegaPrime, CADC programme 14AP05. Elixir images.
+! line Positions registered on Gaia DR3 stars at the exposure epoch. UTC at mid-exposure.
+! line Photometry tied to Pan-STARRS1 stars on the same detector.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO1157|CCD|568|2014-05-29T08:19:43.6Z|231.226975|-13.285669|0.07|0.07|Gaia3|24.47|0.17|r|PS1_DR1|287|0.81||CFHT exp 1716492p CCD 24; r 287s; S/N 6.5
+DSO1157|CCD|568|2014-05-29T09:15:42.2Z|231.226300|-13.285512|0.05|0.06|Gaia3|24.17|0.18|r|PS1_DR1|287|0.79||CFHT exp 1716502p CCD 24; r 287s; S/N 6.1
+DSO1157|CCD|568|2014-05-29T10:11:37.5Z|231.225602|-13.285357|0.05|0.05|Gaia3|24.17|0.12|r|PS1_DR1|287|0.97||CFHT exp 1716512p CCD 24; r 287s; S/N 9.3
+# observatory
+! mpcCode 568
+# submitter
+! name F. Liao
+# observers
+! name P. Forshay
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 3.6
+! detector CCD
+# comment
+! line Archival CFHT MegaPrime, CADC programme 14AP05. Elixir images.
+! line Positions registered on Gaia DR3 stars at the exposure epoch. UTC at mid-exposure.
+! line Photometry tied to Pan-STARRS1 stars on the same detector.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO1157|CCD|568|2014-05-31T08:54:05.7Z|231.191358|-13.277928|0.08|0.10|Gaia3|23.85|0.18|r|PS1_DR1|287|0.79||CFHT exp 1716950p CCD 24; r 287s; S/N 6.2
+# observatory
+! mpcCode 568
+# submitter
+! name F. Liao
+# observers
+! name D. Woodworth
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 3.6
+! detector CCD
+# comment
+! line Archival CFHT MegaPrime, CADC programme 14AP05. Elixir images.
+! line Positions registered on Gaia DR3 stars at the exposure epoch. UTC at mid-exposure.
+! line Photometry tied to Pan-STARRS1 stars on the same detector.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO1157|CCD|568|2014-07-19T06:23:40.9Z|230.571117|-13.185866|0.08|0.05|Gaia3|24.14|0.16|r|PS1_DR1|287|0.84||CFHT exp 1728589p CCD 24; r 287s; S/N 6.9
+# observatory
+! mpcCode 568
+# submitter
+! name F. Liao
+# observers
+! name P. Forshay
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 3.6
+! detector CCD
+# comment
+! line Archival CFHT MegaPrime, CADC programme 15AP05. Elixir images.
+! line Positions registered on Gaia DR3 stars at the exposure epoch. UTC at mid-exposure.
+! line Photometry tied to Pan-STARRS1 stars on the same detector.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO1157|CCD|568|2015-02-20T15:39:43.1Z|233.670320|-13.995796|0.05|0.05|Gaia3|24.32|0.13|r|PS1_DR1|300|0.93||CFHT exp 1786436p CCD 31; r 300s; S/N 8.6
+# observatory
+! mpcCode 568
+# submitter
+! name F. Liao
+# observers
+! name P. Forshay
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 3.6
+! detector CCD
+# comment
+! line Archival CFHT MegaPrime, CADC programme 16AP05. Elixir images.
+! line Positions registered on Gaia DR3 stars at the exposure epoch. UTC at mid-exposure.
+! line Wide gri filter. G magnitudes calibrated to Gaia DR3.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO1157|CCD|568|2016-02-11T15:43:02.6Z|234.851375|-14.310621|0.05|0.06|Gaia3|24.56|0.09|G|Gaia3|300|1.10||CFHT exp 1893365p CCD 31; gri 300s; S/N 12.5
+# observatory
+! mpcCode 568
+# submitter
+! name F. Liao
+# observers
+! name C. Wipper
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 3.6
+! detector CCD
+# comment
+! line Archival CFHT MegaPrime, CADC programme 16AP05. Elixir images.
+! line Positions registered on Gaia DR3 stars at the exposure epoch. UTC at mid-exposure.
+! line Wide gri filter. G magnitudes calibrated to Gaia DR3.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO1157|CCD|568|2016-02-12T14:15:59.6Z|234.856303|-14.309969|0.08|0.08|Gaia3|24.70|0.15|G|Gaia3|300|0.87||CFHT exp 1893689p CCD 31; gri 300s; S/N 7.3
+# observatory
+! mpcCode 568
+# submitter
+! name F. Liao
+# observers
+! name C. Wipper
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 3.6
+! detector CCD
+# comment
+! line Archival CFHT MegaPrime, CADC programme 16AH03. Elixir images.
+! line Positions registered on Gaia DR3 stars at the exposure epoch. UTC at mid-exposure.
+! line Wide gri filter. G magnitudes calibrated to Gaia DR3.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO1157|CCD|568|2016-04-03T12:02:05.2Z|234.646450|-14.174256|0.06|0.08|Gaia3|24.25|0.14|G|Gaia3|180|0.90||CFHT exp 1916957p CCD 02; gri 180s; S/N 8.0
+DSO1157|CCD|568|2016-04-03T12:09:44.1Z|234.646405|-14.174228|0.06|0.10|Gaia3|24.36|0.13|G|Gaia3|180|0.93||CFHT exp 1916959p CCD 02; gri 180s; S/N 8.4
+DSO1157|CCD|568|2016-04-04T11:30:04.8Z|234.634265|-14.170227|0.08|0.11|Gaia3|24.53|0.17|G|Gaia3|180|0.80||CFHT exp 1917116p CCD 02; gri 180s; S/N 6.3
+DSO1157|CCD|568|2016-04-04T11:33:54.0Z|234.634253|-14.170188|0.06|0.08|Gaia3|24.51|0.15|G|Gaia3|180|0.85||CFHT exp 1917117p CCD 02; gri 180s; S/N 7.1
+DSO1157|CCD|568|2016-04-04T11:37:43.5Z|234.634199|-14.170192|0.07|0.09|Gaia3|24.49|0.16|G|Gaia3|180|0.84||CFHT exp 1917118p CCD 02; gri 180s; S/N 6.9
+DSO1157|CCD|568|2016-04-05T11:45:13.2Z|234.621403|-14.165972|0.06|0.08|Gaia3|24.33|0.16|G|Gaia3|180|0.83||CFHT exp 1917417p CCD 11; gri 180s; S/N 6.7
+DSO1157|CCD|568|2016-04-05T11:49:02.5Z|234.621378|-14.165925|0.07|0.09|Gaia3|24.36|0.17|G|Gaia3|180|0.81||CFHT exp 1917418p CCD 11; gri 180s; S/N 6.5
+DSO1157|CCD|568|2016-04-05T11:52:52.0Z|234.621368|-14.165978|0.06|0.09|Gaia3|24.48|0.13|G|Gaia3|180|0.92||CFHT exp 1917419p CCD 11; gri 180s; S/N 8.3
+# observatory
+! mpcCode 568
+# submitter
+! name F. Liao
+# observers
+! name P. Forshay
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 3.6
+! detector CCD
+# comment
+! line Archival CFHT MegaPrime, CADC programme 16AP05. Elixir images.
+! line Positions registered on Gaia DR3 stars at the exposure epoch. UTC at mid-exposure.
+! line Wide gri filter. G magnitudes calibrated to Gaia DR3.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO1157|CCD|568|2016-04-29T11:16:22.1Z|234.253576|-14.059271|0.05|0.07|Gaia3|24.16|0.13|G|Gaia3|300|0.95||CFHT exp 1925385p CCD 26; gri 300s; S/N 8.8
+# observatory
+! mpcCode 568
+# submitter
+! name F. Liao
+# observers
+! name C. Wipper
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 3.6
+! detector CCD
+# comment
+! line Archival CFHT MegaPrime, CADC programme 16AP05. Elixir images.
+! line Positions registered on Gaia DR3 stars at the exposure epoch. UTC at mid-exposure.
+! line Wide gri filter. G magnitudes calibrated to Gaia DR3.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO1157|CCD|568|2016-05-30T11:28:36.6Z|233.696315|-13.929036|0.06|0.07|Gaia3|24.33|0.13|G|Gaia3|300|0.93||CFHT exp 1936285p CCD 17; gri 300s; S/N 8.5

@@ -1,0 +1,67 @@
+# version=2022
+# observatory
+! mpcCode W84
+# submitter
+! name F. Liao
+# observers
+! name C. Belardi
+! name S. D. Barber
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Archival DECam, NOIRLab programme 2014A-0073. Community Pipeline images, g band.
+! line Motion-compensated stacks with independent parent sets for this target. Gaia DR3 positions.
+! line Weighted mean of UTC exposure midpoints. exp is total integration in seconds.
+! line Relative inverse-variance weights. Exposure numbers in remarks give bounds of a subset.
+! line No calibrated photometry.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|exp|notes|remarks
+DSO0678|CCD|W84|2014-02-03T06:07:52.657Z|135.8874746|-4.1134659|0.10|0.10|Gaia3|1960|K|DECam g, 28 frames within 280777-280842, CCD S17, moving stack
+DSO0678|CCD|W84|2014-02-03T07:50:17.486Z|135.8862319|-4.1131308|0.16|0.16|Gaia3|2040|K|DECam g, 28 frames within 280845-280917, CCD S17, moving stack
+# observatory
+! mpcCode W84
+# submitter
+! name F. Liao
+# observers
+! name S. D. Barber
+! name C. Belardi
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Archival DECam, NOIRLab programme 2014A-0073. Community Pipeline images, g band.
+! line Motion-compensated stacks with independent parent sets for this target. Gaia DR3 positions.
+! line Weighted mean of UTC exposure midpoints. exp is total integration in seconds.
+! line Relative inverse-variance weights. Exposure numbers in remarks give bounds of a subset.
+! line No calibrated photometry.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|exp|notes|remarks
+DSO0678|CCD|W84|2014-02-04T06:01:13.865Z|135.8706770|-4.1075453|0.10|0.10|Gaia3|2380|K|DECam g, 34 frames within 281197-281269, CCD S17, moving stack
+DSO0678|CCD|W84|2014-02-04T07:51:18.223Z|135.8693695|-4.1071218|0.16|0.16|Gaia3|2450|K|DECam g, 35 frames within 281270-281342, CCD S17, moving stack
+DSO0678|CCD|W84|2014-02-05T05:56:47.246Z|135.8538479|-4.1015113|0.10|0.10|Gaia3|2730|K|DECam g, 39 frames within 281702-281766, CCD S17, moving stack
+# observatory
+! mpcCode W84
+# submitter
+! name F. Liao
+# observers
+! name C. Belardi
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Archival DECam, NOIRLab programme 2014A-0073. Community Pipeline images, g band.
+! line Motion-compensated stacks with independent parent sets for this target. Gaia DR3 positions.
+! line Weighted mean of UTC exposure midpoints. exp is total integration in seconds.
+! line Relative inverse-variance weights. Exposure numbers in remarks give bounds of a subset.
+! line No calibrated photometry.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|exp|notes|remarks
+DSO0678|CCD|W84|2014-02-09T06:52:01.026Z|135.7859131|-4.0757813|0.14|0.14|Gaia3|4100|K|DECam g, 52 frames within 283451-283574, CCD S22, moving stack
+DSO0678|CCD|W84|2014-02-10T07:02:31.808Z|135.7690240|-4.0691180|0.10|0.10|Gaia3|5040|K|DECam g, 56 frames within 283864-283976, CCD S22, moving stack

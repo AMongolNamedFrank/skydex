@@ -1,0 +1,5 @@
+utc,station,ra_deg,dec_deg,sigma_east_as,sigma_north_as,predicted_minus_observed_east_as,predicted_minus_observed_north_as,radial_as,source
+2014-02-04T06:36:55.177Z,W84,135.4004438,-4.5493818,0.18,0.18,0.01606,-0.07199,0.07376,This submission
+2014-02-05T06:25:30.241Z,W84,135.3801188,-4.5435505,0.13,0.13,0.0034,0.10854,0.10859,This submission
+2014-02-06T06:15:10.981Z,W84,135.3597947,-4.5374915,0.11,0.11,-0.00647,-0.07813,0.0784,This submission
+2014-02-07T06:51:16.104Z,W84,135.3388201,-4.5311922,0.11,0.11,0.01208,0.02366,0.02656,This submission

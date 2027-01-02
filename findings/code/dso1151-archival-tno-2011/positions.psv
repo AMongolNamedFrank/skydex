@@ -1,0 +1,51 @@
+# version=2022
+# observatory
+! mpcCode 568
+# submitter
+! name F. Liao
+# observers
+! name P. Forshay
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 3.6
+! detector CCD
+# comment
+! line Archival CFHT MegaPrime, CADC programme 11BD92. Elixir images.
+! line Positions registered on Gaia DR3 stars at the exposure epoch. UTC at mid-exposure.
+! line Photometry tied to Pan-STARRS1 stars on the same detector.
+! line A nearby star may affect the positions of September 1.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO1151|CCD|568|2011-08-31T14:50:09.4Z|39.691100|13.300900|0.06|0.08|Gaia3|23.14|0.14|r|PS1_DR1|240|0.92||CFHT exp 1332276p CCD 16; r 240s; S/N 8.2
+DSO1151|CCD|568|2011-08-31T14:54:57.4Z|39.691093|13.300917|0.07|0.06|Gaia3|23.28|0.12|r|PS1_DR1|240|0.96||CFHT exp 1332277p CCD 16; r 240s; S/N 9.2
+DSO1151|CCD|568|2011-08-31T14:59:45.9Z|39.691081|13.300881|0.12|0.06|Gaia3|23.33|0.14|r|PS1_DR1|240|0.90||CFHT exp 1332278p CCD 16; r 240s; S/N 8.0
+DSO1151|CCD|568|2011-09-01T13:09:07.2Z|39.684240|13.298075|0.12|0.15|Gaia3|23.35|0.22|r|PS1_DR1|240|0.69|I|CFHT exp 1332437p CCD 16; r 240s; S/N 4.9
+DSO1151|CCD|568|2011-09-01T13:56:21.6Z|39.683991|13.298013|0.13|0.13|Gaia3|23.43|0.19|r|PS1_DR1|240|0.77|I|CFHT exp 1332449p CCD 16; r 240s; S/N 5.9
+DSO1151|CCD|568|2011-09-01T14:44:15.0Z|39.683706|13.297821|0.10|0.12|Gaia3|23.42|0.18|r|PS1_DR1|240|0.80|I|CFHT exp 1332456p CCD 16; r 240s; S/N 6.3
+DSO1151|CCD|568|2011-09-03T10:49:37.3Z|39.669145|13.291964|0.05|0.05|Gaia3|23.14|0.11|r|PS1_DR1|240|1.00||CFHT exp 1332631p CCD 16; r 240s; S/N 10.0
+DSO1151|CCD|568|2011-09-03T11:40:31.8Z|39.668843|13.291838|0.07|0.06|Gaia3|23.20|0.14|r|PS1_DR1|240|0.89||CFHT exp 1332638p CCD 16; r 240s; S/N 7.8
+DSO1151|CCD|568|2011-09-03T12:31:26.2Z|39.668533|13.291700|0.08|0.08|Gaia3|23.25|0.17|r|PS1_DR1|240|0.81||CFHT exp 1332645p CCD 16; r 240s; S/N 6.5
+DSO1151|CCD|568|2011-09-03T13:22:58.1Z|39.668243|13.291617|0.05|0.05|Gaia3|22.99|0.09|r|PS1_DR1|240|1.13||CFHT exp 1332652p CCD 16; r 240s; S/N 13.6
+DSO1151|CCD|568|2011-09-04T12:18:27.9Z|39.660147|13.288392|0.10|0.09|Gaia3|23.45|0.18|r|PS1_DR1|240|0.78||CFHT exp 1332800p CCD 16; r 240s; S/N 6.1
+DSO1151|CCD|568|2011-09-04T13:02:51.6Z|39.659823|13.288263|0.07|0.06|Gaia3|23.11|0.13|r|PS1_DR1|240|0.94||CFHT exp 1332806p CCD 16; r 240s; S/N 8.7
+DSO1151|CCD|568|2011-09-04T14:17:35.5Z|39.659364|13.288088|0.06|0.06|Gaia3|23.06|0.13|r|PS1_DR1|240|0.92||CFHT exp 1332813p CCD 16; r 240s; S/N 8.4
+# observatory
+! mpcCode 568
+# submitter
+! name F. Liao
+# observers
+! name A. Draginda
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 3.6
+! detector CCD
+# comment
+! line Archival CFHT MegaPrime, CADC programme 11BD92. Elixir images.
+! line Positions registered on Gaia DR3 stars at the exposure epoch. UTC at mid-exposure.
+! line Photometry tied to Pan-STARRS1 stars on the same detector.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO1151|CCD|568|2011-09-05T13:35:59.3Z|39.650722|13.284698|0.08|0.08|Gaia3|23.54|0.15|r|PS1_DR1|240|0.88||CFHT exp 1332977p CCD 16; r 240s; S/N 7.6
+DSO1151|CCD|568|2011-09-05T14:44:39.8Z|39.650255|13.284489|0.05|0.06|Gaia3|23.31|0.11|r|PS1_DR1|240|1.00||CFHT exp 1332988p CCD 16; r 240s; S/N 9.9

@@ -1,0 +1,60 @@
+# version=2022
+# observatory
+! mpcCode W84
+# submitter
+! name F. Liao
+# observers
+! name A. Miller
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Archival DECam, NOIRLab programme 2019A-0305. Legacy Surveys DR11 images.
+! line Positions registered on Gaia DR3 stars at the exposure epoch. UTC at mid-exposure.
+! line Photometry tied to Pan-STARRS1 stars on the same detector.
+! line Precovery observations of 2025 MH350.
+provID|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+2025 MH350|CCD|W84|2019-06-26T07:34:21.7Z|307.577648|-19.782321|0.09|0.09|Gaia3|22.98|0.17|i|PS1_DR1|90|0.81||DECam exp 866828 CCD N8; i 90s; S/N 6.5
+# observatory
+! mpcCode W84
+# submitter
+! name F. Liao
+# observers
+! name N. Sherman
+! name C. Y. Tan
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Archival DECam, NOIRLab programme 2019A-0305. Legacy Surveys DR11 images.
+! line Positions registered on Gaia DR3 stars at the exposure epoch. UTC at mid-exposure.
+! line Photometry tied to Pan-STARRS1 stars on the same detector.
+! line Precovery observations of 2025 MH350.
+provID|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+2025 MH350|CCD|W84|2023-07-16T04:13:29.1Z|312.573072|-14.857399|0.07|0.08|Gaia3|23.33|0.11|g|PS1_DR1|90|1.01||DECam exp 1222126 CCD S14; g 90s; S/N 10.2
+2025 MH350|CCD|W84|2023-07-17T05:12:13.9Z|312.552383|-14.859980|0.09|0.10|Gaia3|23.17|0.15|r|PS1_DR1|90|0.86||DECam exp 1222429 CCD S23; r 90s; S/N 7.3
+# observatory
+! mpcCode W84
+# submitter
+! name F. Liao
+# observers
+! name C. Tolley
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Archival DECam, NOIRLab programme 2014B-0404. Legacy Surveys DR11 images.
+! line Positions registered on Gaia DR3 stars at the exposure epoch. UTC at mid-exposure.
+! line Photometry tied to Pan-STARRS1 stars on the same detector.
+! line Precovery observations of 2025 MH350.
+provID|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+2025 MH350|CCD|W84|2023-07-28T06:12:22.4Z|312.326748|-14.890193|0.10|0.10|Gaia3|22.49|0.17|z|PS1_DR1|80|0.81||DECam exp 1225613 CCD S22; z 80s; S/N 6.5
