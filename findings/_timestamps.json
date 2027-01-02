@@ -2000,6 +2000,10 @@
       "at": "2026-12-24T09:08:06Z",
       "sha": "ee3e0b9"
     },
+    "desi-repeats-51-fast-changing-black-holes": {
+      "at": "2027-01-02T09:38:41Z",
+      "sha": "827d5d3"
+    },
     "desi-single-fiber-lens-list-audit": {
       "at": "2026-12-26T14:34:51Z",
       "sha": "4208011"
@@ -10843,6 +10847,10 @@
     "palomar-two-plate-vanishing-star-search-001": {
       "at": "2026-12-29T20:22:31Z",
       "sha": "aac4c42"
+    },
+    "pantheon-group-redshift-conventions": {
+      "at": "2027-01-02T09:39:29Z",
+      "sha": "d48d62e"
     },
     "pantheon-plus-repeat-variance": {
       "at": "2026-12-22T00:39:15Z",
@@ -33188,7 +33196,9 @@
     "6746": "/hipparcos-bent-paths-gaia-dr4",
     "6747": "/toi-941-c-orbit-settled",
     "6748": "/decam-archive-32-tnos-landi",
-    "6749": "/close-star-pairs-gaia-dr4-speeds-tess"
+    "6749": "/close-star-pairs-gaia-dr4-speeds-tess",
+    "6750": "/desi-repeats-51-fast-changing-black-holes",
+    "6751": "/pantheon-group-redshift-conventions"
   },
   "verifications": {
     "jws059": [
