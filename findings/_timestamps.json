@@ -8400,6 +8400,10 @@
       "at": "2026-12-28T09:18:06Z",
       "sha": "d515138"
     },
+    "ic443-filament-expansion": {
+      "at": "2027-01-02T08:19:21Z",
+      "sha": "155d66d"
+    },
     "icecube-2011-2012-event-times": {
       "at": "2026-12-28T12:34:13Z",
       "sha": "6aed21e"
@@ -8603,6 +8607,10 @@
     "j1121-1039-colour": {
       "at": "2026-12-27T05:05:36Z",
       "sha": "c13b602"
+    },
+    "j1124-pulsar-motion": {
+      "at": "2027-01-02T08:19:59Z",
+      "sha": "b691a15"
     },
     "j113315-612546": {
       "at": "2026-12-26T14:16:29Z",
@@ -11855,6 +11863,10 @@
     "roman-1400-xmm-lss-tnos": {
       "at": "2026-12-25T22:28:45Z",
       "sha": "846a9b9"
+    },
+    "roman-2023-fy54": {
+      "at": "2027-01-02T08:17:27Z",
+      "sha": "c6fa22c"
     },
     "roman-243-lens-candidates-wide-survey": {
       "at": "2027-01-02T05:25:03Z",
@@ -21446,6 +21458,10 @@
       "at": "2027-01-02T07:57:24Z",
       "sha": "669d7ac"
     },
+    "harvard-plate-header-dates/dasch-dr7-base-mosaics": {
+      "at": "2027-01-02T08:18:45Z",
+      "sha": "d8d8954"
+    },
     "harvard-plates-four-bh-outbursts/plates-rechecked": {
       "at": "2027-01-01T20:35:38Z",
       "sha": "74d4a70"
@@ -25647,6 +25663,10 @@
     ],
     "grb-251115a-251214b-lensed/vlt-uvot-astrometry-sie-audit": [
       "findings/followups/grb-251115a-251214b-lensed/assets/vlt-uvot-astrometry-sie-audit/fig_vlt_uvot_sie_audit.webp"
+    ],
+    "harvard-plate-header-dates/dasch-dr7-base-mosaics": [
+      "findings/followups/harvard-plate-header-dates/assets/dasch-dr7-base-mosaics/comparison.webp",
+      "findings/followups/harvard-plate-header-dates/assets/dasch-dr7-base-mosaics/three-plates.webp"
     ],
     "harvard-plates-four-bh-outbursts/plates-rechecked": [
       "findings/followups/harvard-plates-four-bh-outbursts/assets/plates-rechecked/plates.webp"
@@ -33023,7 +33043,14 @@
     "6705": "/decam-archive-32-tnos-landi",
     "6706": "/four-euclid-cluster-arc-candidates",
     "6707": "/gaia-dr4-active-dwarf-velocity-bias",
-    "6708": "/hot-jupiter-tilted-orbits-companion-stars#followup-tides-and-tilt-precision"
+    "6708": "/hot-jupiter-tilted-orbits-companion-stars#followup-tides-and-tilt-precision",
+    "6709": "/roman-2023-fy54",
+    "6710": "/ic443-filament-expansion",
+    "6711": "/j1124-pulsar-motion",
+    "6712": "/harvard-plate-header-dates#followup-dasch-dr7-base-mosaics",
+    "6713": "/2026-ep148",
+    "6714": "/decam-ds78-retrograde",
+    "6715": "/2026-ek137-precovery"
   },
   "verifications": {
     "jws059": [
