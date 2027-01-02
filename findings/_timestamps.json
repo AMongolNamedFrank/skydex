@@ -14288,6 +14288,10 @@
       "at": "2026-12-24T10:00:39Z",
       "sha": "b752029"
     },
+    "star-catalogue-equator-signs": {
+      "at": "2027-01-02T00:42:32Z",
+      "sha": "79e8db2"
+    },
     "star-engines-gaia-recount": {
       "at": "2026-12-29T05:17:38Z",
       "sha": "58dc804"
@@ -32464,7 +32468,8 @@
     "6596": "/thirty-seven-infrared-faint-white-dwarfs-among-known-stars",
     "6597": "/sfjc-archival-tno-precoveries",
     "6598": "/jwst-go9425-capers-uds-z11-miri-lrs",
-    "6599": "/tic-64599527-b-candidate#followup-gaia-hints-the-companion-dips"
+    "6599": "/tic-64599527-b-candidate#followup-gaia-hints-the-companion-dips",
+    "6600": "/star-catalogue-equator-signs"
   },
   "verifications": {
     "jws059": [
