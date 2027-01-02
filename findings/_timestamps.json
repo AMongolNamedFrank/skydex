@@ -4284,6 +4284,10 @@
       "at": "2026-12-25T08:56:56Z",
       "sha": "a728e7d"
     },
+    "exoplanet-archive-periastron-dates-wrong-decade": {
+      "at": "2027-01-02T09:03:43Z",
+      "sha": "80a82c0"
+    },
     "f-star-month-long-outbursts": {
       "at": "2026-12-29T17:25:09Z",
       "sha": "d189011"
@@ -33095,7 +33099,8 @@
     "6725": "/hi-line-shape-star-formation",
     "6726": "/epic-212832736-15d",
     "6727": "/decam-saturn-trojan-candidate-and-outer-solar-system-finds",
-    "6728": "/tess-northern-equatorial-kilonova-limit#followup-image-header-footprint"
+    "6728": "/tess-northern-equatorial-kilonova-limit#followup-image-header-footprint",
+    "6729": "/exoplanet-archive-periastron-dates-wrong-decade"
   },
   "verifications": {
     "jws059": [
