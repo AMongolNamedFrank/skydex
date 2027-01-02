@@ -21558,6 +21558,10 @@
       "at": "2026-12-31T04:07:59Z",
       "sha": "eff3ce6"
     },
+    "hd-319866-eclipses-on-and-off/probable-third-star-in-86-days": {
+      "at": "2027-01-02T07:53:13Z",
+      "sha": "cbbd3f4"
+    },
     "hd-341496-gaia-astrometric-giant-transit/older-eclipses-and-star-sizes": {
       "at": "2026-12-26T05:44:28Z",
       "sha": "b4965cb"
@@ -32990,7 +32994,8 @@
     "6696": "/roman-cosmos-dsr01",
     "6697": "/roman-1089-1091-sixteen-distant-movers#followup-rd-25-two-dates",
     "6698": "/hd-44219-c-18-year-giant-planet",
-    "6699": "/hd-24045-b-jupiter-mass-planet-4-years"
+    "6699": "/hd-24045-b-jupiter-mass-planet-4-years",
+    "6700": "/hd-319866-eclipses-on-and-off#followup-probable-third-star-in-86-days"
   },
   "verifications": {
     "jws059": [
