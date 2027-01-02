@@ -8976,6 +8976,10 @@
       "at": "2026-12-25T02:42:38Z",
       "sha": "f4df24d"
     },
+    "kepler-host-neighbours-gaia-dr4": {
+      "at": "2027-01-02T01:21:52Z",
+      "sha": "5bb44f4"
+    },
     "kepler-j190631-384031": {
       "at": "2026-12-11T11:06:15Z",
       "sha": "ac47395"
@@ -23002,6 +23006,10 @@
       "at": "2026-12-14T07:36:14Z",
       "sha": "c5503bd"
     },
+    "stars-probably-torn-apart-by-black-holes/at2022czy-third-flare-window": {
+      "at": "2027-01-02T01:22:31Z",
+      "sha": "e9d8b47"
+    },
     "subaru-decam-43-h476281/decam-cfht-without-subaru": {
       "at": "2026-12-15T00:22:10Z",
       "sha": "0a24d02"
@@ -32496,7 +32504,9 @@
     "6604": "/gct-archive-407-tnos",
     "6605": "/g2161-half-cycle-recount",
     "6606": "/compact-triples-gaia-dr4-eclipse-timing#followup-tyc-7755-all-three-stars-seen",
-    "6607": "/roman-j052048-692819-flare-candidate"
+    "6607": "/roman-j052048-692819-flare-candidate",
+    "6608": "/kepler-host-neighbours-gaia-dr4",
+    "6609": "/stars-probably-torn-apart-by-black-holes#followup-at2022czy-third-flare-window"
   },
   "verifications": {
     "jws059": [
