@@ -2020,6 +2020,10 @@
       "at": "2026-12-31T09:11:37Z",
       "sha": "940b5c4"
     },
+    "double-stars-1985-gaia-dr4": {
+      "at": "2027-01-02T00:59:12Z",
+      "sha": "603116b"
+    },
     "dp1054-large-tno-2017-2021": {
       "at": "2026-12-31T18:05:32Z",
       "sha": "5c44822"
@@ -32479,7 +32483,8 @@
     "6599": "/tic-64599527-b-candidate#followup-gaia-hints-the-companion-dips",
     "6600": "/star-catalogue-equator-signs",
     "6601": "/at-2016aqe-luminous-nuclear-flare#followup-hidden-peak-and-energy",
-    "6602": "/jwst-go5069-zf-uds-7329-3d-stellar-rotation"
+    "6602": "/jwst-go5069-zf-uds-7329-3d-stellar-rotation",
+    "6603": "/double-stars-1985-gaia-dr4"
   },
   "verifications": {
     "jws059": [
