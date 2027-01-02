@@ -22310,6 +22310,10 @@
       "at": "2026-12-27T15:38:03Z",
       "sha": "fcc5d56"
     },
+    "nsvs-1908490-eclipses-switched-on/third-star-found-in-181-days": {
+      "at": "2027-01-02T07:11:42Z",
+      "sha": "810db39"
+    },
     "object-1-decam-2014-2017/correction-object-1-decam-2014-2017": {
       "at": "2026-12-12T08:15:58Z",
       "sha": "7df81ec"
@@ -32922,7 +32926,8 @@
     "6682": "/decam-archive-32-tnos-landi",
     "6683": "/decam-archive-32-tnos-landi",
     "6684": "/jwst-go8887-high-mass-protostars-diacetylene-c4h2",
-    "6685": "/gaia-dr4-ultracool-dwarf-pairs"
+    "6685": "/gaia-dr4-ultracool-dwarf-pairs",
+    "6686": "/nsvs-1908490-eclipses-switched-on#followup-third-star-found-in-181-days"
   },
   "verifications": {
     "jws059": [
