@@ -7376,6 +7376,10 @@
       "at": "2026-12-20T05:34:22Z",
       "sha": "556f794"
     },
+    "galah-potassium-repeat-spectra": {
+      "at": "2027-01-02T09:28:17Z",
+      "sha": "9131fa5"
+    },
     "galah-twelve-silicon-rich-giants": {
       "at": "2026-12-31T04:03:46Z",
       "sha": "36f27db"
@@ -9831,6 +9835,10 @@
     "m62-vla1-partner-star-first-velocities": {
       "at": "2026-12-11T20:52:04Z",
       "sha": "db7cd44"
+    },
+    "m63-x-ray-source-216-second-pulse": {
+      "at": "2027-01-02T09:28:12Z",
+      "sha": "d7ff857"
     },
     "m74-1293-infrared-pair": {
       "at": "2026-12-25T04:15:21Z",
@@ -19569,6 +19577,10 @@
     "exoplanet-archive-default-transit-times-wrong-clock/clock-checks-and-correction-table": {
       "at": "2026-12-27T11:18:32Z",
       "sha": "af59457"
+    },
+    "exoplanet-archive-periastron-dates-wrong-decade/corrections-hold-planet-by-planet": {
+      "at": "2027-01-02T09:28:29Z",
+      "sha": "6e4eb3c"
     },
     "fashi-alfalfa-position-dependence/kwon-arecibo-spectra": {
       "at": "2026-12-24T09:08:58Z",
@@ -33150,7 +33162,10 @@
     "6736": "/bd-42-3880-eccentric-heartbeat-eb#followup-swapped-stars-solve-the-puzzle-and-a-third-body-pulls",
     "6737": "/tic-333868181-triple",
     "6738": "/cfht-d1tnoa",
-    "6739": "/gj-865-hidden-third-star"
+    "6739": "/gj-865-hidden-third-star",
+    "6740": "/m63-x-ray-source-216-second-pulse",
+    "6741": "/galah-potassium-repeat-spectra",
+    "6742": "/exoplanet-archive-periastron-dates-wrong-decade"
   },
   "verifications": {
     "jws059": [
