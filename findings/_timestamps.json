@@ -24206,6 +24206,10 @@
       "at": "2026-12-25T23:41:27Z",
       "sha": "db808dd"
     },
+    "v0654-cas-eclipses-switched-on/third-star-orbit-side-settled": {
+      "at": "2027-01-02T05:50:46Z",
+      "sha": "276bc67"
+    },
     "v1032-mon-eclipses-switched-on/eclipse-times-jumped-january-2025": {
       "at": "2026-12-27T22:15:46Z",
       "sha": "ff0c73f"
@@ -32760,7 +32764,8 @@
     "6668": "/roman-243-lens-candidates-wide-survey",
     "6669": "/forty-six-new-rapid-pulsators-przybylski-pattern",
     "6670": "/white-dwarf-pairs-missing-from-dr3-lists",
-    "6671": "/red-giant-core-notes-radius-law"
+    "6671": "/red-giant-core-notes-radius-law",
+    "6672": "/v0654-cas-eclipses-switched-on#followup-third-star-orbit-side-settled"
   },
   "verifications": {
     "jws059": [
