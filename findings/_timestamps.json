@@ -23282,6 +23282,10 @@
       "at": "2026-12-28T06:51:52Z",
       "sha": "5c683a1"
     },
+    "theia-1040-eclipsing-triple-tilted-orbits/close-orbit-measured-angle-at-least-32": {
+      "at": "2027-01-02T04:54:47Z",
+      "sha": "16b31ec"
+    },
     "three-cepheid-companion-masses-gaia-dr4/a-fourth-cepheid-asas-j084951": {
       "at": "2026-12-31T21:41:28Z",
       "sha": "369314f"
@@ -32711,7 +32715,8 @@
     "6659": "/roman-wfi-g150-4-einstein-rings-2d-tomography",
     "6660": "/m37-eclipsing-triple-tilted-orbits#followup-eclipse-times-confirm-the-tilt",
     "6661": "/dp2684-large-tno-2024-2025#followup-same-object-reported-25-december",
-    "6662": "/tic-1565264364-10yr-pulsation-mode-return"
+    "6662": "/tic-1565264364-10yr-pulsation-mode-return",
+    "6663": "/theia-1040-eclipsing-triple-tilted-orbits#followup-close-orbit-measured-angle-at-least-32"
   },
   "verifications": {
     "jws059": [
