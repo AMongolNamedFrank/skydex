@@ -17348,6 +17348,10 @@
       "at": "2027-01-01T16:49:12Z",
       "sha": "1644238"
     },
+    "velocities-shifted-in-copies-of-2006-table": {
+      "at": "2027-01-02T04:22:32Z",
+      "sha": "8415054"
+    },
     "venus-co2-rotational-raman-comb-espresso-harps-espadons": {
       "at": "2026-12-23T12:34:23Z",
       "sha": "25913ee"
@@ -32686,7 +32690,8 @@
     "6654": "/ultracool-companions-hidden-beside-small-stars",
     "6655": "/roman-lmc-wfi02-58777-double-mode-dsct",
     "6656": "/roman-lmc-wfi04-23185-three-visit-eb",
-    "6657": "/matlas-dwarfs-distances-from-desi"
+    "6657": "/matlas-dwarfs-distances-from-desi",
+    "6658": "/velocities-shifted-in-copies-of-2006-table"
   },
   "verifications": {
     "jws059": [
