@@ -18646,6 +18646,10 @@
       "at": "2026-12-27T13:11:36Z",
       "sha": "d720443"
     },
+    "compact-triples-gaia-dr4-eclipse-timing/tyc-7755-all-three-stars-seen": {
+      "at": "2027-01-02T01:13:35Z",
+      "sha": "d7a6ffe"
+    },
     "corot-102631100-infrared-excess/technosignature-claims-scorecard": {
       "at": "2026-12-13T13:55:48Z",
       "sha": "f8a4bc5"
@@ -32490,7 +32494,8 @@
     "6602": "/jwst-go5069-zf-uds-7329-3d-stellar-rotation",
     "6603": "/double-stars-1985-gaia-dr4",
     "6604": "/gct-archive-407-tnos",
-    "6605": "/g2161-half-cycle-recount"
+    "6605": "/g2161-half-cycle-recount",
+    "6606": "/compact-triples-gaia-dr4-eclipse-timing#followup-tyc-7755-all-three-stars-seen"
   },
   "verifications": {
     "jws059": [
