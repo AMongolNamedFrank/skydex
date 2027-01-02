@@ -9720,6 +9720,10 @@
       "at": "2026-12-27T14:48:08Z",
       "sha": "1d9ff78"
     },
+    "matlas-dwarfs-distances-from-desi": {
+      "at": "2027-01-02T04:16:50Z",
+      "sha": "f3fa846"
+    },
     "maxwell-survey-small-planets": {
       "at": "2026-12-26T08:18:14Z",
       "sha": "7ca7cdd"
@@ -32681,7 +32685,8 @@
     "6653": "/at-2010mg-outbursts-harvard",
     "6654": "/ultracool-companions-hidden-beside-small-stars",
     "6655": "/roman-lmc-wfi02-58777-double-mode-dsct",
-    "6656": "/roman-lmc-wfi04-23185-three-visit-eb"
+    "6656": "/roman-lmc-wfi04-23185-three-visit-eb",
+    "6657": "/matlas-dwarfs-distances-from-desi"
   },
   "verifications": {
     "jws059": [
