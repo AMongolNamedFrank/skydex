@@ -4412,6 +4412,10 @@
       "at": "2026-12-27T23:58:08Z",
       "sha": "5df98c3"
     },
+    "forty-six-new-rapid-pulsators-przybylski-pattern": {
+      "at": "2027-01-02T05:27:34Z",
+      "sha": "e3738e0"
+    },
     "four-archival-asteroid-precoveries": {
       "at": "2026-12-25T06:36:48Z",
       "sha": "d7153df"
@@ -5943,6 +5947,10 @@
     "gaia-dr4-bright-gc-sgra-escaper-census-null": {
       "at": "2026-12-20T21:36:03Z",
       "sha": "e508773"
+    },
+    "gaia-dr4-bright-giant-almost-no-iron": {
+      "at": "2027-01-02T05:27:34Z",
+      "sha": "e3738e0"
     },
     "gaia-dr4-bright-nss-tess-self-lensing-bh-null": {
       "at": "2026-12-20T21:31:49Z",
@@ -10403,6 +10411,10 @@
     "old-novae-that-nearly-go-out": {
       "at": "2026-12-29T03:37:53Z",
       "sha": "b7e45b1"
+    },
+    "oldest-stars-do-not-all-orbit-backwards": {
+      "at": "2027-01-02T05:27:34Z",
+      "sha": "e3738e0"
     },
     "omega-cen-fast-ehb-stars-gaia-refutation": {
       "at": "2026-12-24T16:03:13Z",
@@ -32733,7 +32745,8 @@
     "6665": "/euclid-dr1-13-more-ultracool-companions",
     "6666": "/decam-archive-32-tnos-landi",
     "6667": "/southern-t-dwarf-candidates-spherex",
-    "6668": "/roman-243-lens-candidates-wide-survey"
+    "6668": "/roman-243-lens-candidates-wide-survey",
+    "6669": "/forty-six-new-rapid-pulsators-przybylski-pattern"
   },
   "verifications": {
     "jws059": [
