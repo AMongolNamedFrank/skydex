@@ -5960,6 +5960,10 @@
       "at": "2026-12-16T21:10:26Z",
       "sha": "0d562e8"
     },
+    "gaia-dr4-active-dwarf-velocity-bias": {
+      "at": "2027-01-02T07:49:18Z",
+      "sha": "39ae0ac"
+    },
     "gaia-dr4-active-tois-multiplicity-triage": {
       "at": "2026-12-25T20:45:08Z",
       "sha": "19dc44e"
@@ -7760,6 +7764,10 @@
       "at": "2026-12-12T04:25:51Z",
       "sha": "d63b9da"
     },
+    "hd-128356-c-outer-giant-planet": {
+      "at": "2027-01-02T07:50:26Z",
+      "sha": "a26a1cd"
+    },
     "hd-131356-orbit-tilt-and-companion-mass": {
       "at": "2026-12-31T21:39:59Z",
       "sha": "372de4a"
@@ -7771,6 +7779,10 @@
     "hd-134407": {
       "at": "2026-12-11T19:22:25Z",
       "sha": "df84a5e"
+    },
+    "hd-136257-two-giant-planets": {
+      "at": "2027-01-02T07:51:12Z",
+      "sha": "1beaf80"
     },
     "hd-141937-companion-brown-dwarf-tilt": {
       "at": "2026-12-31T19:52:46Z",
@@ -7840,6 +7852,10 @@
       "at": "2026-12-31T01:26:44Z",
       "sha": "a5e9bd9"
     },
+    "hd-216770-c-giant-planet-seen-in-velocities": {
+      "at": "2027-01-02T07:50:08Z",
+      "sha": "6d74df6"
+    },
     "hd-219428-b": {
       "at": "2026-12-27T13:48:09Z",
       "sha": "3fb45d5"
@@ -7867,6 +7883,10 @@
     "hd-23484-tess-s105-monotransit": {
       "at": "2026-12-29T02:57:10Z",
       "sha": "aab51e0"
+    },
+    "hd-24045-b-jupiter-mass-planet-4-years": {
+      "at": "2027-01-02T07:51:05Z",
+      "sha": "5c1543d"
     },
     "hd-241325": {
       "at": "2026-12-09T20:37:21Z",
@@ -7944,6 +7964,10 @@
       "at": "2026-12-31T11:00:15Z",
       "sha": "4a1a0d0"
     },
+    "hd-44219-c-18-year-giant-planet": {
+      "at": "2027-01-02T07:50:02Z",
+      "sha": "b9c9554"
+    },
     "hd-44596-companion-likely-two-stars": {
       "at": "2026-12-31T21:31:40Z",
       "sha": "186cb08"
@@ -7995,6 +8019,10 @@
     "hd-80960-14d": {
       "at": "2026-12-27T08:48:14Z",
       "sha": "5051679"
+    },
+    "hd-823-b-giant-planet-14-7-years": {
+      "at": "2027-01-02T07:50:32Z",
+      "sha": "ffa7f8b"
     },
     "hd-95872-b-gaia-dr4-true-mass": {
       "at": "2026-12-27T22:45:08Z",
@@ -12251,6 +12279,10 @@
     "roman-cosmos-distant-object-ct1": {
       "at": "2026-12-11T18:07:49Z",
       "sha": "3941194"
+    },
+    "roman-cosmos-dsr01": {
+      "at": "2027-01-02T07:50:21Z",
+      "sha": "206eed1"
     },
     "roman-cosmos-dual-agn-coloured-pair-search-limits": {
       "at": "2026-12-16T21:08:11Z",
@@ -22710,6 +22742,10 @@
       "at": "2026-12-11T06:52:23Z",
       "sha": "d3e5920"
     },
+    "roman-1089-1091-sixteen-distant-movers/rd-25-two-dates": {
+      "at": "2027-01-02T07:49:13Z",
+      "sha": "fa7b709"
+    },
     "roman-1400-xmm-lss-tnos/decam-s067-s009": {
       "at": "2026-12-29T03:16:44Z",
       "sha": "2772c42"
@@ -26125,6 +26161,12 @@
       "findings/followups/roman-1083-tnos-mpc-2026-12-10/assets/second-batch/PBR312_pixcheck.webp",
       "findings/followups/roman-1083-tnos-mpc-2026-12-10/assets/second-batch/PBR327_pixcheck.webp",
       "findings/followups/roman-1083-tnos-mpc-2026-12-10/assets/second-batch/PBR603_pixcheck.webp"
+    ],
+    "roman-1089-1091-sixteen-distant-movers/rd-25-two-dates": [
+      "findings/followups/roman-1089-1091-sixteen-distant-movers/assets/rd-25-two-dates/2026-12-07-gone.webp",
+      "findings/followups/roman-1089-1091-sixteen-distant-movers/assets/rd-25-two-dates/2026-12-07-there.webp",
+      "findings/followups/roman-1089-1091-sixteen-distant-movers/assets/rd-25-two-dates/2026-12-15-gone.webp",
+      "findings/followups/roman-1089-1091-sixteen-distant-movers/assets/rd-25-two-dates/2026-12-15-there.webp"
     ],
     "roman-1400-xmm-lss-tnos/decam-s067-s009": [
       "findings/followups/roman-1400-xmm-lss-tnos/assets/decam-s067-s009/s067.webp"
@@ -32939,7 +32981,16 @@
     "6687": "/decam-archive-32-tnos-landi",
     "6688": "/red-giant-core-notes-radius-law",
     "6689": "/wrong-equinox-star-tables",
-    "6690": "/roman-lmc-j052155-693558-microlensing"
+    "6690": "/roman-lmc-j052155-693558-microlensing",
+    "6691": "/gaia-dr4-active-dwarf-velocity-bias",
+    "6692": "/hd-823-b-giant-planet-14-7-years",
+    "6693": "/hd-128356-c-outer-giant-planet",
+    "6694": "/hd-136257-two-giant-planets",
+    "6695": "/hd-216770-c-giant-planet-seen-in-velocities",
+    "6696": "/roman-cosmos-dsr01",
+    "6697": "/roman-1089-1091-sixteen-distant-movers#followup-rd-25-two-dates",
+    "6698": "/hd-44219-c-18-year-giant-planet",
+    "6699": "/hd-24045-b-jupiter-mass-planet-4-years"
   },
   "verifications": {
     "jws059": [
