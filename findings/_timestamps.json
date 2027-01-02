@@ -10736,6 +10736,10 @@
       "at": "2026-12-15T01:50:51Z",
       "sha": "c2c4a03"
     },
+    "polarization-catalogue-latitudes": {
+      "at": "2027-01-02T03:39:22Z",
+      "sha": "13c8e03"
+    },
     "poss1-blue-plate-timestamp-audit": {
       "at": "2026-12-28T18:28:09Z",
       "sha": "01f7e0f"
@@ -32644,7 +32648,8 @@
     "6644": "/star-catalogue-equator-signs",
     "6645": "/orion-ob1-1994-members-gaia-dr4",
     "6646": "/g2161-half-cycle-recount",
-    "6647": "/orion-ob1-1994-members-gaia-dr4"
+    "6647": "/orion-ob1-1994-members-gaia-dr4",
+    "6648": "/polarization-catalogue-latitudes"
   },
   "verifications": {
     "jws059": [
