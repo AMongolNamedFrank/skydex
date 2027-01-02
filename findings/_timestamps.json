@@ -6348,6 +6348,10 @@
       "at": "2026-12-11T03:54:18Z",
       "sha": "0b35173"
     },
+    "gaia-dr4-faint-blue-colour-error": {
+      "at": "2027-01-02T09:32:24Z",
+      "sha": "dc23f5b"
+    },
     "gaia-dr4-faint-nss-microlensing-slb-null": {
       "at": "2026-12-19T15:32:15Z",
       "sha": "05e4440"
@@ -8283,6 +8287,10 @@
     "hipass-j1917-11-recombination": {
       "at": "2026-12-26T20:58:51Z",
       "sha": "edb12dd"
+    },
+    "hipparcos-bent-paths-gaia-dr4": {
+      "at": "2027-01-02T09:32:01Z",
+      "sha": "626065d"
     },
     "hipparcos-gaia-stellar-engine-limits": {
       "at": "2026-12-16T21:07:35Z",
@@ -14396,6 +14404,10 @@
       "at": "2026-12-31T07:38:04Z",
       "sha": "8c9652c"
     },
+    "slowpokes-ii-pairs-gaia-dr4": {
+      "at": "2027-01-02T09:32:51Z",
+      "sha": "1557688"
+    },
     "smash-dr2-gaia-dr4-outer-magellanic-satellite-limits": {
       "at": "2026-12-20T21:31:24Z",
       "sha": "a5ef597"
@@ -16695,6 +16707,10 @@
     "toi-863-b": {
       "at": "2026-12-16T20:22:07Z",
       "sha": "ca36e1b"
+    },
+    "toi-941-c-orbit-settled": {
+      "at": "2027-01-02T09:34:39Z",
+      "sha": "b9f4610"
     },
     "tootie-dec2014-c33": {
       "at": "2026-12-16T05:15:03Z",
@@ -33165,7 +33181,14 @@
     "6739": "/gj-865-hidden-third-star",
     "6740": "/m63-x-ray-source-216-second-pulse",
     "6741": "/galah-potassium-repeat-spectra",
-    "6742": "/exoplanet-archive-periastron-dates-wrong-decade"
+    "6742": "/exoplanet-archive-periastron-dates-wrong-decade",
+    "6743": "/slowpokes-ii-pairs-gaia-dr4",
+    "6744": "/eight-euclid-cluster-arc-candidates",
+    "6745": "/gaia-dr4-faint-blue-colour-error",
+    "6746": "/hipparcos-bent-paths-gaia-dr4",
+    "6747": "/toi-941-c-orbit-settled",
+    "6748": "/decam-archive-32-tnos-landi",
+    "6749": "/close-star-pairs-gaia-dr4-speeds-tess"
   },
   "verifications": {
     "jws059": [
