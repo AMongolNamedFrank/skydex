@@ -7052,6 +7052,10 @@
       "at": "2026-12-12T00:18:29Z",
       "sha": "41cc121"
     },
+    "gaia-dr4-ultracool-dwarf-pairs": {
+      "at": "2027-01-02T07:09:48Z",
+      "sha": "bfbdfec"
+    },
     "gaia-dr4-unbound-halo-runaway-stars": {
       "at": "2026-12-15T15:03:04Z",
       "sha": "ceacbb9"
@@ -32917,7 +32921,8 @@
     "6681": "/spherex-magellanic-carbon-c60-pah-spectrophotometry",
     "6682": "/decam-archive-32-tnos-landi",
     "6683": "/decam-archive-32-tnos-landi",
-    "6684": "/jwst-go8887-high-mass-protostars-diacetylene-c4h2"
+    "6684": "/jwst-go8887-high-mass-protostars-diacetylene-c4h2",
+    "6685": "/gaia-dr4-ultracool-dwarf-pairs"
   },
   "verifications": {
     "jws059": [
