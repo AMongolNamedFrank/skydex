@@ -14756,6 +14756,10 @@
       "at": "2026-12-20T17:32:59Z",
       "sha": "23b596e"
     },
+    "thirty-seven-infrared-faint-white-dwarfs-among-known-stars": {
+      "at": "2027-01-02T00:28:19Z",
+      "sha": "4ec1302"
+    },
     "three-3facility-3opp-rubin-tnos": {
       "at": "2026-12-18T10:46:45Z",
       "sha": "77ecdcc"
@@ -32448,7 +32452,8 @@
     "6592": "/gaia-dr4-vari-yso-compact-sb1sb1-triple",
     "6593": "/gaia-dr4-vari-yso-vim-dippers",
     "6594": "/gaia-dr4-grav-lens-nine-new-quasar-time-delays",
-    "6595": "/tic-259237597-eclipse-timing#followup-eclipsing-star-seen-moving-against-the-giant"
+    "6595": "/tic-259237597-eclipse-timing#followup-eclipsing-star-seen-moving-against-the-giant",
+    "6596": "/thirty-seven-infrared-faint-white-dwarfs-among-known-stars"
   },
   "verifications": {
     "jws059": [
