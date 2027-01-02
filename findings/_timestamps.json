@@ -14124,6 +14124,10 @@
       "at": "2026-12-24T23:18:05Z",
       "sha": "72409d5"
     },
+    "sn-2016gqd-probable-late-radio-emission": {
+      "at": "2027-01-02T03:26:09Z",
+      "sha": "1a166cf"
+    },
     "sn-2018ivc-brightens-again-2020-2024": {
       "at": "2026-12-29T17:10:14Z",
       "sha": "035384b"
@@ -32635,7 +32639,8 @@
     "6639": "/validated-planets-batch-016-part-1",
     "6640": "/jwst-go7335-jades-gs-518794-dual-cube-ifu",
     "6641": "/spherex-magellanic-cloud-protostellar-ice-census",
-    "6642": "/michigan-catalogue-minus-signs"
+    "6642": "/michigan-catalogue-minus-signs",
+    "6643": "/sn-2016gqd-probable-late-radio-emission"
   },
   "verifications": {
     "jws059": [
