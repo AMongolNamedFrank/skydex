@@ -4548,6 +4548,10 @@
       "at": "2026-12-29T04:54:58Z",
       "sha": "e1c0e47"
     },
+    "four-euclid-cluster-arc-candidates": {
+      "at": "2027-01-02T08:13:14Z",
+      "sha": "ced3640"
+    },
     "four-likely-l-dwarfs-crowded-milky-way": {
       "at": "2027-01-01T21:59:59Z",
       "sha": "961c617"
@@ -33012,7 +33016,8 @@
     "6702": "/decam-saturn-trojan-candidate-and-outer-solar-system-finds",
     "6703": "/gaia-dr4-active-dwarf-velocity-bias",
     "6704": "/denis-j1454-6604-brown-dwarf-masses",
-    "6705": "/decam-archive-32-tnos-landi"
+    "6705": "/decam-archive-32-tnos-landi",
+    "6706": "/four-euclid-cluster-arc-candidates"
   },
   "verifications": {
     "jws059": [
