@@ -8760,6 +8760,10 @@
       "at": "2026-12-30T00:00:47Z",
       "sha": "de91642"
     },
+    "jwst-go5069-zf-uds-7329-3d-stellar-rotation": {
+      "at": "2027-01-02T00:56:30Z",
+      "sha": "e76985f"
+    },
     "jwst-go7041-classyir-compact-nev-dwarfs": {
       "at": "2027-01-01T23:37:34Z",
       "sha": "d6cc79e"
@@ -32474,7 +32478,8 @@
     "6598": "/jwst-go9425-capers-uds-z11-miri-lrs",
     "6599": "/tic-64599527-b-candidate#followup-gaia-hints-the-companion-dips",
     "6600": "/star-catalogue-equator-signs",
-    "6601": "/at-2016aqe-luminous-nuclear-flare#followup-hidden-peak-and-energy"
+    "6601": "/at-2016aqe-luminous-nuclear-flare#followup-hidden-peak-and-energy",
+    "6602": "/jwst-go5069-zf-uds-7329-3d-stellar-rotation"
   },
   "verifications": {
     "jws059": [
