@@ -11244,6 +11244,10 @@
       "at": "2026-12-21T12:58:52Z",
       "sha": "8a2869c"
     },
+    "roman-1054-fifteen-moving-objects": {
+      "at": "2027-01-02T01:51:23Z",
+      "sha": "dcfeb64"
+    },
     "roman-1054-gc-ebs": {
       "at": "2026-12-17T12:20:46Z",
       "sha": "4df5d1b"
@@ -32528,7 +32532,9 @@
     "6612": "/gaia-dr4-6240909779729601792-eclipsing-m-dwarf-triple",
     "6613": "/roman-337-60-main-belt-asteroid-link",
     "6614": "/roman-1098-slow-movers",
-    "6615": "/v2896-cyg-eclipses-switched-on#followup-the-orbit-is-tipping"
+    "6615": "/v2896-cyg-eclipses-switched-on#followup-the-orbit-is-tipping",
+    "6616": "/roman-1054-fifteen-moving-objects",
+    "6617": "/decam-archive-32-tnos-landi"
   },
   "verifications": {
     "jws059": [
