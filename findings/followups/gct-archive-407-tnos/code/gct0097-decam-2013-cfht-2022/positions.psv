@@ -1,0 +1,75 @@
+# version=2022
+# observatory
+! mpcCode 568
+# submitter
+! name F. Liao
+# observers
+! name F. Liao
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 3.6
+! detector CCD
+# comment
+! line DECam 232395 on 2013-09-10 predates the first public GCT0097 position by 23.92 days.
+! line Precovery and additional observations only. No discovery claim.
+! line Additional astrometry of the object published as GCT0097 by G. Cerati (arXiv 2611.14330v6).
+! line The three shared DECam exposures and tracklet S025308 have been excluded.
+! line Archival data: CFHT MegaPrime exposures (g, 660 s) of programme 22AF05
+! line (PI Y. Ordenes, NGC 1068, RA 40.67, Dec -0.02), 2022 July 26 to August 1;
+! line Elixir images (CADC).
+! line Each row is one exposure. obsTime is the UTC mid-exposure time (MJD-OBS plus half of
+! line EXPTIME). Positions were registered on Gaia DR3 stars of the same CCD at the epoch of each
+! line exposure. Magnitudes use Pan-STARRS1 stars on the same CCD.
+! line remarks give the exposure number and CCD.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO1124|CCD|568|2022-07-26T13:04:45.8Z|40.560105|-0.307891|0.07|0.06|Gaia3|24.57|0.11|g|PS1_DR1|660|1.02||CFHT exp 2772133p CCD 32; g 660s; S/N 10.4
+DSO1124|CCD|568|2022-07-26T13:17:12.1Z|40.560140|-0.307911|0.06|0.06|Gaia3|24.65|0.10|g|PS1_DR1|660|1.05||CFHT exp 2772134p CCD 32; g 660s; S/N 11.2
+DSO1124|CCD|568|2022-07-26T13:30:10.0Z|40.560206|-0.307944|0.06|0.06|Gaia3|24.47|0.10|g|PS1_DR1|660|1.05||CFHT exp 2772135p CCD 32; g 660s; S/N 11.1
+DSO1124|CCD|568|2022-07-26T13:41:56.1Z|40.560254|-0.307968|0.06|0.05|Gaia3|24.49|0.09|g|PS1_DR1|660|1.12||CFHT exp 2772136p CCD 32; g 660s; S/N 13.2
+DSO1124|CCD|568|2022-07-26T13:53:40.3Z|40.560302|-0.308011|0.07|0.07|Gaia3|24.39|0.11|g|PS1_DR1|660|1.00||CFHT exp 2772137p CCD 32; g 660s; S/N 10.0
+DSO1124|CCD|568|2022-07-26T14:05:25.0Z|40.560339|-0.308027|0.05|0.05|Gaia3|24.47|0.09|g|PS1_DR1|660|1.13||CFHT exp 2772138p CCD 32; g 660s; S/N 13.5
+DSO1124|CCD|568|2022-07-28T13:10:36.1Z|40.572187|-0.314559|0.07|0.07|Gaia3|24.58|0.13|g|PS1_DR1|660|0.94||CFHT exp 2772561p CCD 32; g 660s; S/N 8.7
+DSO1124|CCD|568|2022-07-28T13:22:20.5Z|40.572245|-0.314611|0.07|0.07|Gaia3|24.44|0.10|g|PS1_DR1|660|1.05||CFHT exp 2772562p CCD 32; g 660s; S/N 11.2
+DSO1124|CCD|568|2022-07-28T13:34:04.9Z|40.572286|-0.314645|0.06|0.07|Gaia3|24.46|0.11|g|PS1_DR1|660|1.01||CFHT exp 2772563p CCD 32; g 660s; S/N 10.3
+DSO1124|CCD|568|2022-07-28T13:45:49.2Z|40.572343|-0.314640|0.06|0.05|Gaia3|24.49|0.10|g|PS1_DR1|660|1.07||CFHT exp 2772564p CCD 32; g 660s; S/N 11.7
+DSO1124|CCD|568|2022-07-28T13:57:33.3Z|40.572386|-0.314701|0.07|0.07|Gaia3|24.48|0.11|g|PS1_DR1|660|1.00||CFHT exp 2772565p CCD 32; g 660s; S/N 10.0
+DSO1124|CCD|568|2022-07-29T12:31:35.9Z|40.577590|-0.318010|0.07|0.05|Gaia3|24.31|0.11|g|PS1_DR1|660|1.02||CFHT exp 2772734p CCD 32; g 660s; S/N 10.5
+DSO1124|CCD|568|2022-07-29T12:43:20.1Z|40.577671|-0.318032|0.07|0.06|Gaia3|24.42|0.12|g|PS1_DR1|660|0.97||CFHT exp 2772735p CCD 32; g 660s; S/N 9.4
+DSO1124|CCD|568|2022-07-29T12:55:04.2Z|40.577695|-0.318063|0.07|0.06|Gaia3|24.48|0.11|g|PS1_DR1|660|1.03||CFHT exp 2772736p CCD 32; g 660s; S/N 10.7
+DSO1124|CCD|568|2022-07-29T13:06:48.6Z|40.577729|-0.318108|0.10|0.09|Gaia3|24.56|0.15|g|PS1_DR1|660|0.86||CFHT exp 2772737p CCD 32; g 660s; S/N 7.3
+DSO1124|CCD|568|2022-07-29T13:18:33.2Z|40.577778|-0.318121|0.10|0.09|Gaia3|24.55|0.14|g|PS1_DR1|660|0.90||CFHT exp 2772738p CCD 32; g 660s; S/N 7.9
+DSO1124|CCD|568|2022-07-31T13:51:51.5Z|40.587919|-0.325610|0.07|0.06|Gaia3|24.48|0.12|g|PS1_DR1|660|0.98||CFHT exp 2772915p CCD 32; g 660s; S/N 9.6
+DSO1124|CCD|568|2022-08-01T14:04:53.1Z|40.592438|-0.329541|0.05|0.05|Gaia3|24.43|0.10|g|PS1_DR1|660|1.07||CFHT exp 2773145p CCD 32; g 660s; S/N 11.6
+DSO1124|CCD|568|2022-08-01T14:16:38.7Z|40.592488|-0.329568|0.05|0.05|Gaia3|24.49|0.08|g|PS1_DR1|660|1.20||CFHT exp 2773146p CCD 32; g 660s; S/N 15.7
+DSO1124|CCD|568|2022-08-01T14:28:23.1Z|40.592511|-0.329603|0.05|0.05|Gaia3|24.47|0.09|g|PS1_DR1|660|1.12||CFHT exp 2773147p CCD 32; g 660s; S/N 13.1
+# observatory
+! mpcCode W84
+# submitter
+! name F. Liao
+# observers
+! name F. Liao
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line DECam 232395 on 2013-09-10 predates the first public GCT0097 position by 23.92 days.
+! line Precovery and additional observations only. No discovery claim.
+! line Additional astrometry of the object published as GCT0097 by G. Cerati (arXiv 2611.14330v6).
+! line The three shared DECam exposures and tracklet S025308 have been excluded.
+! line Archival data: single public DECam exposures (r, i, 90 s) of programme 2012B-0001
+! line (Dark Energy Survey, PI J. Frieman), NOIRLab Community Pipeline calibrated images as
+! line served by the DESI Legacy Imaging Surveys (DR11).
+! line Each row is one exposure. obsTime is the UTC mid-exposure time (shutter-open time plus
+! line half the exposure time). Positions were registered on Gaia DR3 stars of the same CCD at
+! line the epoch of each exposure. Magnitudes use Pan-STARRS1 stars on the same CCD.
+! line remarks give the exposure number and CCD.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO1124|CCD|W84|2013-09-10T07:50:02.0Z|29.872247|-6.212221|0.09|0.10|Gaia3|||||90|0.84||DECam exp 232395 CCD S13; r 90s; S/N 6.9
+DSO1124|CCD|W84|2013-10-04T05:52:45.0Z|29.510277|-6.415376|0.11|0.11|Gaia3|23.62|0.20|i|PS1_DR1|90|0.73||DECam exp 241155 CCD N28; i 90s; S/N 5.4
+DSO1124|CCD|W84|2016-11-27T02:49:10.6Z|32.243531|-4.741576|0.10|0.10|Gaia3|23.23|0.17|i|PS1_DR1|90|0.81||DECam exp 596813 CCD N28; i 90s; S/N 6.5
+DSO1124|CCD|W84|2017-11-18T03:14:18.6Z|33.595884|-4.089940|0.11|0.11|Gaia3|23.57|0.20|i|PS1_DR1|90|0.73||DECam exp 697284 CCD N6; i 90s; S/N 5.4

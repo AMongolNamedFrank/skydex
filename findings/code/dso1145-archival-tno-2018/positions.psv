@@ -1,0 +1,33 @@
+# version=2022
+# observatory
+! mpcCode 568
+# submitter
+! name F. Liao
+# observers
+! name F. Liao
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 3.6
+! detector CCD
+# comment
+! line Archival data: CFHT MegaPrime exposures (g 600 s, r 520 s) of programme 18AF15,
+! line field PHz_G213.0 (RA 166.0, Dec +24.4), 2018 February 10 to 18; Elixir images
+! line (CADC).
+! line Each row is one exposure. obsTime is the UTC mid-exposure time (MJD-OBS plus half of
+! line EXPTIME). Positions were registered on Gaia DR3 stars of the same CCD at the epoch of each
+! line exposure. Magnitudes use Pan-STARRS1 stars on the same CCD.
+! line remarks give the exposure number and CCD.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO1145|CCD|568|2018-02-10T12:41:35.8Z|166.085029|24.303462|0.10|0.09|Gaia3|24.97|0.17|g|PS1_DR1|600|0.82||CFHT exp 2243276p CCD 21; g 600s; S/N 6.6
+DSO1145|CCD|568|2018-02-10T12:52:18.9Z|166.084884|24.303595|0.07|0.09|Gaia3|25.01|0.17|g|PS1_DR1|600|0.82||CFHT exp 2243277p CCD 21; g 600s; S/N 6.6
+DSO1145|CCD|568|2018-02-10T13:03:16.6Z|166.084701|24.303677|0.07|0.08|Gaia3|25.00|0.16|g|PS1_DR1|600|0.83||CFHT exp 2243278p CCD 21; g 600s; S/N 6.7
+DSO1145|CCD|568|2018-02-10T13:25:27.3Z|166.084358|24.303871|0.06|0.08|Gaia3|24.47|0.11|r|PS1_DR1|520|0.99||CFHT exp 2243280p CCD 21; r 520s; S/N 9.8
+DSO1145|CCD|568|2018-02-10T13:34:53.0Z|166.084237|24.304005|0.06|0.09|Gaia3|24.33|0.12|r|PS1_DR1|520|0.96||CFHT exp 2243281p CCD 21; r 520s; S/N 9.1
+DSO1145|CCD|568|2018-02-13T14:37:05.8Z|166.018983|24.343026|0.08|0.08|Gaia3|24.66|0.16|r|PS1_DR1|520|0.84||CFHT exp 2243949p CCD 22; r 520s; S/N 6.9
+DSO1145|CCD|568|2018-02-13T14:46:27.3Z|166.018842|24.343066|0.08|0.08|Gaia3|24.55|0.17|r|PS1_DR1|520|0.82||CFHT exp 2243950p CCD 22; r 520s; S/N 6.7
+DSO1145|CCD|568|2018-02-13T14:55:59.9Z|166.018709|24.343210|0.11|0.11|Gaia3|24.47|0.17|r|PS1_DR1|520|0.81||CFHT exp 2243951p CCD 22; r 520s; S/N 6.5
+DSO1145|CCD|568|2018-02-18T09:29:11.3Z|165.913217|24.402791|0.07|0.06|Gaia3|24.42|0.14|r|PS1_DR1|520|0.90||CFHT exp 2244294p CCD 23; r 520s; S/N 8.0
+DSO1145|CCD|568|2018-02-18T09:38:33.0Z|165.913020|24.402889|0.07|0.10|Gaia3|24.35|0.14|r|PS1_DR1|520|0.91||CFHT exp 2244295p CCD 23; r 520s; S/N 8.1
+DSO1145|CCD|568|2018-02-18T10:01:51.9Z|165.912684|24.403105|0.09|0.10|Gaia3|25.23|0.18|g|PS1_DR1|600|0.80||CFHT exp 2244301p CCD 23; g 600s; S/N 6.3

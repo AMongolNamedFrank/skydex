@@ -1,0 +1,31 @@
+# version=2022
+# observatory
+! mpcCode W84
+# submitter
+! name F. Liao
+# observers
+! name F. Liao
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Archival data: DECam exposures of programme 2014A-0073 (g, 70 to 90 s; field at 09 03 02 -04 35,
+! line 2014 February 3 to 10), raw images of the public archive (NOIRLab Astro Data Archive),
+! line reduced by us.
+! line Note K: the position comes from the sum of the exposures named in remarks, shifted
+! line along the motion of the object. obsTime is the mean UTC mid-exposure time,
+! line with the same weights as the sum. No exposure is used in two sums.
+! line exp is the total exposure time of the sum.
+! line Positions are tied to Gaia DR3 stars, magnitudes to Pan-STARRS1 stars of the same CCD.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO1100|CCD|W84|2014-02-05T06:50:37.3Z|136.828014|-4.630553|0.08|0.08|Gaia3|25.62|0.11|g|PS1_DR1|9900|1.00|K|stack of 142 DECam exp 281701 to 281845; g 30-70 s each; S/N 9.9
+DSO1100|CCD|W84|2014-02-06T05:38:25.2Z|136.811636|-4.625267|0.10|0.10|Gaia3|25.65|0.17|g|PS1_DR1|3040|0.81|K|stack of 44 DECam exp 282144 to 282187; g 30-70 s each; S/N 6.5
+DSO1100|CCD|W84|2014-02-06T06:49:26.9Z|136.810792|-4.625027|0.10|0.10|Gaia3|25.48|0.16|g|PS1_DR1|3010|0.85|K|stack of 43 DECam exp 282188 to 282230; g 70 s each; S/N 7.0
+DSO1100|CCD|W84|2014-02-07T06:04:30.5Z|136.794110|-4.619566|0.08|0.08|Gaia3|25.66|0.14|g|PS1_DR1|4860|0.91|K|stack of 70 DECam exp 282628 to 282698; g 30-70 s each; S/N 8.1
+DSO1100|CCD|W84|2014-02-07T07:57:36.2Z|136.792775|-4.619106|0.11|0.11|Gaia3|25.54|0.17|g|PS1_DR1|4830|0.81|K|stack of 69 DECam exp 282699 to 282767; g 70 s each; S/N 6.5
+DSO1100|CCD|W84|2014-02-08T06:49:57.6Z|136.776406|-4.613607|0.07|0.07|Gaia3|25.60|0.11|g|PS1_DR1|9900|1.03|K|stack of 142 DECam exp 283028 to 283170; g 30-70 s each; S/N 10.8
+DSO1100|CCD|W84|2014-02-09T06:57:12.1Z|136.759182|-4.607650|0.11|0.11|Gaia3|25.54|0.15|g|PS1_DR1|9840|0.86|K|stack of 125 DECam exp 283450 to 283574; g 30-80 s each; S/N 7.3
+DSO1100|CCD|W84|2014-02-10T07:16:25.5Z|136.741816|-4.601562|0.10|0.10|Gaia3|25.70|0.16|g|PS1_DR1|10200|0.83|K|stack of 114 DECam exp 283863 to 283976; g 30-90 s each; S/N 6.7

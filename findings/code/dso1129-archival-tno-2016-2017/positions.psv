@@ -1,0 +1,36 @@
+# version=2022
+# observatory
+! mpcCode 568
+# submitter
+! name F. Liao
+# observers
+! name F. Liao
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 3.6
+! detector CCD
+# comment
+! line Archival data: CFHT MegaPrime exposures (i, 300 s) of programme 16BH04
+! line (PI R. Wainscoat, RA 39.65, Dec +13.2), 2016 December 23 to 2017 January 4;
+! line Elixir images (CADC).
+! line Each row without note K is one exposure. Note K: sum of the exposures in remarks,
+! line shifted along the motion; obsTime is the mean of their UTC mid-exposure times.
+! line For the others obsTime is the UTC mid-exposure time (MJD-OBS plus half of
+! line EXPTIME). Positions were registered on Gaia DR3 stars of the same CCD at the epoch of each
+! line exposure. Magnitudes use Pan-STARRS1 stars on the same CCD.
+! line remarks give the exposure number and CCD.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO1129|CCD|568|2016-12-23T06:40:41.6Z|39.556121|12.730518|0.05|0.05|Gaia3|24.44|0.15|i|PS1_DR1|900|0.88|K|stack of 3 CFHT exp 2067852 to 2067854p CCD 32; i 300s each; S/N 7.6
+DSO1129|CCD|568|2016-12-28T07:30:27.4Z|39.506214|12.719831|0.05|0.05|Gaia3|24.12|0.16|i|PS1_DR1|300|0.83||CFHT exp 2068742p CCD 32; i 300s; S/N 6.7
+DSO1129|CCD|568|2016-12-28T07:36:16.7Z|39.506171|12.719834|0.05|0.05|Gaia3|24.13|0.17|i|PS1_DR1|300|0.81||CFHT exp 2068743p CCD 32; i 300s; S/N 6.5
+DSO1129|CCD|568|2016-12-28T07:42:06.5Z|39.506145|12.719816|0.05|0.05|Gaia3|23.98|0.16|i|PS1_DR1|300|0.83||CFHT exp 2068744p CCD 32; i 300s; S/N 6.8
+DSO1129|CCD|568|2016-12-28T07:53:45.4Z|39.506033|12.719802|0.05|0.06|Gaia3|24.36|0.18|i|PS1_DR1|300|0.78||CFHT exp 2068746p CCD 32; i 300s; S/N 6.0
+DSO1129|CCD|568|2016-12-28T07:59:35.1Z|39.506023|12.719790|0.05|0.05|Gaia3|24.13|0.12|i|PS1_DR1|300|0.95||CFHT exp 2068747p CCD 32; i 300s; S/N 9.0
+DSO1129|CCD|568|2016-12-28T08:05:24.5Z|39.505984|12.719780|0.05|0.05|Gaia3|24.12|0.13|i|PS1_DR1|300|0.94||CFHT exp 2068748p CCD 32; i 300s; S/N 8.8
+DSO1129|CCD|568|2016-12-28T08:11:14.1Z|39.505948|12.719793|0.05|0.05|Gaia3|24.11|0.15|i|PS1_DR1|300|0.88||CFHT exp 2068749p CCD 32; i 300s; S/N 7.6
+DSO1129|CCD|568|2016-12-28T08:17:03.5Z|39.505899|12.719764|0.05|0.05|Gaia3|24.16|0.11|i|PS1_DR1|300|0.99||CFHT exp 2068750p CCD 32; i 300s; S/N 9.8
+DSO1129|CCD|568|2017-01-04T09:20:30.4Z|39.449195|12.709344|0.08|0.08|Gaia3|24.39|0.19|i|PS1_DR1|300|0.75||CFHT exp 2069955p CCD 33; i 300s; S/N 5.6
+DSO1129|CCD|568|2017-01-04T09:32:09.2Z|39.449129|12.709331|0.05|0.06|Gaia3|24.30|0.16|i|PS1_DR1|300|0.84||CFHT exp 2069957p CCD 33; i 300s; S/N 6.9
+DSO1129|CCD|568|2017-01-04T09:37:58.9Z|39.449087|12.709280|0.07|0.07|Gaia3|24.20|0.15|i|PS1_DR1|300|0.87||CFHT exp 2069958p CCD 33; i 300s; S/N 7.4
