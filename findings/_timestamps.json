@@ -8768,6 +8768,10 @@
       "at": "2027-01-01T21:42:36Z",
       "sha": "0af5278"
     },
+    "jwst-go9425-capers-uds-z11-miri-lrs": {
+      "at": "2027-01-02T00:38:01Z",
+      "sha": "080ffde"
+    },
     "jwst-hst-54-planet-bvoc-refutation": {
       "at": "2026-12-09T18:32:35Z",
       "sha": "9f43bb3"
@@ -32454,7 +32458,8 @@
     "6594": "/gaia-dr4-grav-lens-nine-new-quasar-time-delays",
     "6595": "/tic-259237597-eclipse-timing#followup-eclipsing-star-seen-moving-against-the-giant",
     "6596": "/thirty-seven-infrared-faint-white-dwarfs-among-known-stars",
-    "6597": "/sfjc-archival-tno-precoveries"
+    "6597": "/sfjc-archival-tno-precoveries",
+    "6598": "/jwst-go9425-capers-uds-z11-miri-lrs"
   },
   "verifications": {
     "jws059": [
