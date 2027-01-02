@@ -21430,6 +21430,10 @@
       "at": "2026-12-29T02:53:40Z",
       "sha": "f962c2b"
     },
+    "harvard-plate-colours/tycho-scan-audit": {
+      "at": "2027-01-02T07:57:24Z",
+      "sha": "669d7ac"
+    },
     "harvard-plates-four-bh-outbursts/plates-rechecked": {
       "at": "2027-01-01T20:35:38Z",
       "sha": "74d4a70"
@@ -32995,7 +32999,8 @@
     "6697": "/roman-1089-1091-sixteen-distant-movers#followup-rd-25-two-dates",
     "6698": "/hd-44219-c-18-year-giant-planet",
     "6699": "/hd-24045-b-jupiter-mass-planet-4-years",
-    "6700": "/hd-319866-eclipses-on-and-off#followup-probable-third-star-in-86-days"
+    "6700": "/hd-319866-eclipses-on-and-off#followup-probable-third-star-in-86-days",
+    "6701": "/harvard-plate-colours#followup-tycho-scan-audit"
   },
   "verifications": {
     "jws059": [
