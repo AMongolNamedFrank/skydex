@@ -24234,6 +24234,10 @@
       "at": "2027-01-02T03:07:49Z",
       "sha": "da6b221"
     },
+    "v542-lyrae-eclipses-changing/gaia-spectra-confirm-the-slow-turn": {
+      "at": "2027-01-02T06:00:42Z",
+      "sha": "5400c2b"
+    },
     "v934-her-neutron-star-mass/mass-holds-in-own-fit-and-in-real-giants": {
       "at": "2026-12-29T07:31:08Z",
       "sha": "ca3f932"
@@ -32765,7 +32769,8 @@
     "6669": "/forty-six-new-rapid-pulsators-przybylski-pattern",
     "6670": "/white-dwarf-pairs-missing-from-dr3-lists",
     "6671": "/red-giant-core-notes-radius-law",
-    "6672": "/v0654-cas-eclipses-switched-on#followup-third-star-orbit-side-settled"
+    "6672": "/v0654-cas-eclipses-switched-on#followup-third-star-orbit-side-settled",
+    "6673": "/v542-lyrae-eclipses-changing#followup-gaia-spectra-confirm-the-slow-turn"
   },
   "verifications": {
     "jws059": [
