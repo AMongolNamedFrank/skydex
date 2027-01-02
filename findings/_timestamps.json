@@ -23330,6 +23330,10 @@
       "at": "2026-12-29T11:27:14Z",
       "sha": "923c671"
     },
+    "tic-259237597-eclipse-timing/eclipsing-star-seen-moving-against-the-giant": {
+      "at": "2027-01-02T00:08:41Z",
+      "sha": "9aa1bb4"
+    },
     "tic-265143271-probable-eclipsing-binary-m-dwarf-search-null/eclipse-timing": {
       "at": "2026-12-28T11:03:47Z",
       "sha": "4169910"
@@ -32443,7 +32447,8 @@
     "6591": "/prismsn-v1-slitless-supernova-foundation-model",
     "6592": "/gaia-dr4-vari-yso-compact-sb1sb1-triple",
     "6593": "/gaia-dr4-vari-yso-vim-dippers",
-    "6594": "/gaia-dr4-grav-lens-nine-new-quasar-time-delays"
+    "6594": "/gaia-dr4-grav-lens-nine-new-quasar-time-delays",
+    "6595": "/tic-259237597-eclipse-timing#followup-eclipsing-star-seen-moving-against-the-giant"
   },
   "verifications": {
     "jws059": [
