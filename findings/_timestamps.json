@@ -23786,6 +23786,10 @@
       "at": "2027-01-01T03:24:44Z",
       "sha": "fe222cd"
     },
+    "toi-3908-eclipses-tilting-into-view/both-small-stars-seen-in-gaia-spectra": {
+      "at": "2027-01-02T02:42:19Z",
+      "sha": "0926d2a"
+    },
     "toi-4336-a-b-jwst/toi-4336-a-b-background-check": {
       "at": "2026-12-11T15:57:12Z",
       "sha": "c485cc6"
@@ -32551,7 +32555,8 @@
     "6619": "/decam-archive-32-tnos-landi",
     "6620": "/t-dwarf-candidates-panstarrs-wise-spherex",
     "6621": "/two-ultracool-companions-j1715-lp-557-72",
-    "6622": "/star-temperatures-filed-under-wrong-star"
+    "6622": "/star-temperatures-filed-under-wrong-star",
+    "6623": "/toi-3908-eclipses-tilting-into-view#followup-both-small-stars-seen-in-gaia-spectra"
   },
   "verifications": {
     "jws059": [
