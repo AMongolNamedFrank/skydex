@@ -15132,6 +15132,10 @@
       "at": "2026-12-11T11:38:36Z",
       "sha": "c42a457"
     },
+    "tic-1565264364-10yr-pulsation-mode-return": {
+      "at": "2027-01-02T04:48:40Z",
+      "sha": "7d8c956"
+    },
     "tic-156880064-dipper": {
       "at": "2026-12-23T08:51:42Z",
       "sha": "dad14c2"
@@ -18925,6 +18929,10 @@
     "desi-j1502-hydrogen-only-star-candidate/iron-in-the-other-15-candidates": {
       "at": "2026-12-27T21:54:54Z",
       "sha": "8441ee9"
+    },
+    "dp2684-large-tno-2024-2025/same-object-reported-25-december": {
+      "at": "2027-01-02T04:48:45Z",
+      "sha": "3025285"
     },
     "dso0004-distant-comet-candidate/decam-january-2022": {
       "at": "2026-12-28T23:42:29Z",
@@ -32701,7 +32709,9 @@
     "6657": "/matlas-dwarfs-distances-from-desi",
     "6658": "/velocities-shifted-in-copies-of-2006-table",
     "6659": "/roman-wfi-g150-4-einstein-rings-2d-tomography",
-    "6660": "/m37-eclipsing-triple-tilted-orbits#followup-eclipse-times-confirm-the-tilt"
+    "6660": "/m37-eclipsing-triple-tilted-orbits#followup-eclipse-times-confirm-the-tilt",
+    "6661": "/dp2684-large-tno-2024-2025#followup-same-object-reported-25-december",
+    "6662": "/tic-1565264364-10yr-pulsation-mode-return"
   },
   "verifications": {
     "jws059": [
