@@ -4324,6 +4324,10 @@
       "at": "2026-12-16T12:21:05Z",
       "sha": "07c85f2"
     },
+    "fashi-zero-hour-pairs": {
+      "at": "2027-01-02T08:34:17Z",
+      "sha": "741b6e9"
+    },
     "fashi-zoa-465-galaxies": {
       "at": "2026-12-09T16:30:39Z",
       "sha": "23e903c"
@@ -33060,7 +33064,9 @@
     "6714": "/decam-ds78-retrograde",
     "6715": "/2026-ek137-precovery",
     "6716": "/tic-93316328-triple",
-    "6717": "/fashi-wallaby-twelve-hi-dark-and-almost-dark#followup-dr2-blue-galaxy"
+    "6717": "/fashi-wallaby-twelve-hi-dark-and-almost-dark#followup-dr2-blue-galaxy",
+    "6718": "/eight-euclid-cluster-arc-candidates",
+    "6719": "/fashi-zero-hour-pairs"
   },
   "verifications": {
     "jws059": [
