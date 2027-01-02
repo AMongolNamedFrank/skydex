@@ -19274,6 +19274,10 @@
       "at": "2026-12-31T03:00:05Z",
       "sha": "0cd4b39"
     },
+    "dso0192-tno-36-56-au-2019/dso0192-first-published-as-hogmanay": {
+      "at": "2027-01-02T09:46:30Z",
+      "sha": "6168038"
+    },
     "dso0748-neptune-crossing-tno-2006-2023/dso0748-same-object-reported-25-december": {
       "at": "2026-12-30T16:09:18Z",
       "sha": "96a7e9b"
@@ -25139,6 +25143,9 @@
     ],
     "dso0004-distant-comet-candidate/decam-january-2022": [
       "findings/followups/dso0004-distant-comet-candidate/assets/decam-january-2022/figure.webp"
+    ],
+    "dso0192-tno-36-56-au-2019/dso0192-first-published-as-hogmanay": [
+      "findings/followups/dso0192-tno-36-56-au-2019/assets/dso0192-first-published-as-hogmanay/hogmanay-orbit-and-four-nights.webp"
     ],
     "eleven-multi-opp-archival-tno-locks-cfht-decam/decam-2019-jul-2025-nj552": [
       "findings/followups/eleven-multi-opp-archival-tno-locks-cfht-decam/assets/decam-2019-jul-2025-nj552/nj552_2019_07_07.png",
@@ -33199,7 +33206,8 @@
     "6749": "/close-star-pairs-gaia-dr4-speeds-tess",
     "6750": "/desi-repeats-51-fast-changing-black-holes",
     "6751": "/pantheon-group-redshift-conventions",
-    "6752": "/sfjc-archival-tnos"
+    "6752": "/sfjc-archival-tnos",
+    "6753": "/dso0192-tno-36-56-au-2019#followup-dso0192-first-published-as-hogmanay"
   },
   "verifications": {
     "jws059": [
