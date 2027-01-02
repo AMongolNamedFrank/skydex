@@ -13240,6 +13240,10 @@
       "at": "2026-12-15T08:33:46Z",
       "sha": "0d2e00b"
     },
+    "roman-wfi-g150-4-einstein-rings-2d-tomography": {
+      "at": "2027-01-02T04:28:58Z",
+      "sha": "f5e12b1"
+    },
     "roman-wfi-hot-pixel-false-transients": {
       "at": "2026-12-12T00:48:40Z",
       "sha": "cd92016"
@@ -32696,6 +32700,7 @@
     "6656": "/roman-lmc-wfi04-23185-three-visit-eb",
     "6657": "/matlas-dwarfs-distances-from-desi",
     "6658": "/velocities-shifted-in-copies-of-2006-table",
+    "6659": "/roman-wfi-g150-4-einstein-rings-2d-tomography",
     "6660": "/m37-eclipsing-triple-tilted-orbits#followup-eclipse-times-confirm-the-tilt"
   },
   "verifications": {
