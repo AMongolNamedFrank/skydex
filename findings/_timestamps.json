@@ -23526,6 +23526,10 @@
       "at": "2026-12-31T21:49:47Z",
       "sha": "43c7e41"
     },
+    "tess-northern-equatorial-kilonova-limit/image-header-footprint": {
+      "at": "2027-01-02T09:00:42Z",
+      "sha": "61abf62"
+    },
     "tess-occ-888-parysatis-20241222/parysatis-guiding-and-shadow": {
       "at": "2026-12-26T21:06:11Z",
       "sha": "10e5d9a"
@@ -33089,7 +33093,8 @@
     "6723": "/decam-archive-32-tnos-landi",
     "6724": "/ec-19249-7343-white-dwarf-19-parsecs",
     "6725": "/hi-line-shape-star-formation",
-    "6726": "/epic-212832736-15d"
+    "6726": "/epic-212832736-15d",
+    "6728": "/tess-northern-equatorial-kilonova-limit#followup-image-header-footprint"
   },
   "verifications": {
     "jws059": [
