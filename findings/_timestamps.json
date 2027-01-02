@@ -24106,6 +24106,10 @@
       "at": "2026-12-25T09:31:35Z",
       "sha": "8c023db"
     },
+    "v507-mon-fading-eclipses/the-orbit-is-tipping": {
+      "at": "2027-01-02T03:07:49Z",
+      "sha": "da6b221"
+    },
     "v934-her-neutron-star-mass/mass-holds-in-own-fit-and-in-real-giants": {
       "at": "2026-12-29T07:31:08Z",
       "sha": "ca3f932"
@@ -32602,7 +32606,8 @@
     "6634": "/tic-237201620-heavy-third-body-is-starlight",
     "6635": "/hd-39979-companion-mass-gaia-dr4",
     "6636": "/eddington-ratios-black-hole-tables",
-    "6637": "/gaia-dr4-exoplanet-host-companions-ruwe-audit#followup-second-neighbours-carry-first-label"
+    "6637": "/gaia-dr4-exoplanet-host-companions-ruwe-audit#followup-second-neighbours-carry-first-label",
+    "6638": "/v507-mon-fading-eclipses#followup-the-orbit-is-tipping"
   },
   "verifications": {
     "jws059": [
