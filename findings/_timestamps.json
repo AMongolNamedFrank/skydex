@@ -16520,6 +16520,10 @@
       "at": "2027-01-01T23:08:31Z",
       "sha": "afc9ce1"
     },
+    "two-ultracool-companions-j1715-lp-557-72": {
+      "at": "2027-01-02T02:27:15Z",
+      "sha": "73ce9b6"
+    },
     "two-variable-orbit-tests": {
       "at": "2026-12-30T08:48:08Z",
       "sha": "8c77f95"
@@ -32541,7 +32545,8 @@
     "6617": "/decam-archive-32-tnos-landi",
     "6618": "/orion-ob1-1994-members-gaia-dr4",
     "6619": "/decam-archive-32-tnos-landi",
-    "6620": "/t-dwarf-candidates-panstarrs-wise-spherex"
+    "6620": "/t-dwarf-candidates-panstarrs-wise-spherex",
+    "6621": "/two-ultracool-companions-j1715-lp-557-72"
   },
   "verifications": {
     "jws059": [
