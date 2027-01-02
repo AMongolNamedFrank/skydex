@@ -11124,6 +11124,10 @@
       "at": "2026-12-29T15:06:52Z",
       "sha": "36692c9"
     },
+    "red-dwarf-pairs-split-by-gaia-dr4": {
+      "at": "2027-01-02T06:48:01Z",
+      "sha": "7c0c0b0"
+    },
     "red-giant-core-notes-radius-law": {
       "at": "2027-01-02T05:40:47Z",
       "sha": "37cc1a4"
@@ -14499,6 +14503,10 @@
     "spherex-j182553.4-150249": {
       "at": "2026-12-26T10:46:24Z",
       "sha": "1ee52a0"
+    },
+    "spherex-magellanic-carbon-c60-pah-spectrophotometry": {
+      "at": "2027-01-02T06:47:28Z",
+      "sha": "fad92ac"
     },
     "spherex-magellanic-cloud-protostellar-ice-census": {
       "at": "2027-01-02T03:21:34Z",
@@ -32900,7 +32908,9 @@
     "6676": "/dk-pyxidis-eclipses-traded-depths#followup-both-stars-seen-and-not-equal",
     "6677": "/ultracool-companions-hidden-beside-small-stars",
     "6678": "/jwst-go8317-quiescent-galaxies-1p41um-band-excess",
-    "6679": "/roman-p1060-j032201-365809"
+    "6679": "/roman-p1060-j032201-365809",
+    "6680": "/red-dwarf-pairs-split-by-gaia-dr4",
+    "6681": "/spherex-magellanic-carbon-c60-pah-spectrophotometry"
   },
   "verifications": {
     "jws059": [
