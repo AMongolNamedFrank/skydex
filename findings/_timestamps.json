@@ -9732,6 +9732,10 @@
       "at": "2026-12-30T06:51:27Z",
       "sha": "f0b477e"
     },
+    "michigan-catalogue-minus-signs": {
+      "at": "2027-01-02T03:22:56Z",
+      "sha": "defde30"
+    },
     "microlens-mass-asassn-v-j1405-hendrik": {
       "at": "2026-12-27T04:56:34Z",
       "sha": "2d14690"
@@ -32630,7 +32634,8 @@
     "6638": "/v507-mon-fading-eclipses#followup-the-orbit-is-tipping",
     "6639": "/validated-planets-batch-016-part-1",
     "6640": "/jwst-go7335-jades-gs-518794-dual-cube-ifu",
-    "6641": "/spherex-magellanic-cloud-protostellar-ice-census"
+    "6641": "/spherex-magellanic-cloud-protostellar-ice-census",
+    "6642": "/michigan-catalogue-minus-signs"
   },
   "verifications": {
     "jws059": [
