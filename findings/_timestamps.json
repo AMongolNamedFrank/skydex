@@ -32640,7 +32640,10 @@
     "6640": "/jwst-go7335-jades-gs-518794-dual-cube-ifu",
     "6641": "/spherex-magellanic-cloud-protostellar-ice-census",
     "6642": "/michigan-catalogue-minus-signs",
-    "6643": "/sn-2016gqd-probable-late-radio-emission"
+    "6643": "/sn-2016gqd-probable-late-radio-emission",
+    "6644": "/star-catalogue-equator-signs",
+    "6645": "/orion-ob1-1994-members-gaia-dr4",
+    "6646": "/g2161-half-cycle-recount"
   },
   "verifications": {
     "jws059": [
