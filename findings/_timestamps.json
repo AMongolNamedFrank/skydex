@@ -8128,6 +8128,10 @@
       "at": "2026-12-15T08:34:55Z",
       "sha": "11657df"
     },
+    "hi-line-shape-star-formation": {
+      "at": "2027-01-02T08:52:19Z",
+      "sha": "00bd680"
+    },
     "hi-uv-extended-disk-multiwavelength-couplings": {
       "at": "2026-12-18T11:35:34Z",
       "sha": "4d98f52"
@@ -33079,7 +33083,8 @@
     "6721": "/fashi-zero-hour-pairs",
     "6722": "/f-star-month-long-outbursts",
     "6723": "/decam-archive-32-tnos-landi",
-    "6724": "/ec-19249-7343-white-dwarf-19-parsecs"
+    "6724": "/ec-19249-7343-white-dwarf-19-parsecs",
+    "6725": "/hi-line-shape-star-formation"
   },
   "verifications": {
     "jws059": [
