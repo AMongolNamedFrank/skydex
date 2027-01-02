@@ -4496,6 +4496,10 @@
       "at": "2026-12-12T04:30:09Z",
       "sha": "33de835"
     },
+    "g2161-half-cycle-recount": {
+      "at": "2027-01-02T01:12:14Z",
+      "sha": "365942e"
+    },
     "g61-30-longer-orbit": {
       "at": "2027-01-01T21:45:16Z",
       "sha": "46ef2d9"
@@ -32485,7 +32489,8 @@
     "6601": "/at-2016aqe-luminous-nuclear-flare#followup-hidden-peak-and-energy",
     "6602": "/jwst-go5069-zf-uds-7329-3d-stellar-rotation",
     "6603": "/double-stars-1985-gaia-dr4",
-    "6604": "/gct-archive-407-tnos"
+    "6604": "/gct-archive-407-tnos",
+    "6605": "/g2161-half-cycle-recount"
   },
   "verifications": {
     "jws059": [
