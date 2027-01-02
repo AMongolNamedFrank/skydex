@@ -7584,6 +7584,10 @@
       "at": "2026-12-16T12:47:14Z",
       "sha": "66a6ace"
     },
+    "gj-2033-nearby-quadruple": {
+      "at": "2027-01-02T09:53:15Z",
+      "sha": "e00796a"
+    },
     "gj-784-b-candidate-four-tests": {
       "at": "2027-01-01T18:34:36Z",
       "sha": "7a8e224"
@@ -33207,7 +33211,8 @@
     "6750": "/desi-repeats-51-fast-changing-black-holes",
     "6751": "/pantheon-group-redshift-conventions",
     "6752": "/sfjc-archival-tnos",
-    "6753": "/dso0192-tno-36-56-au-2019#followup-dso0192-first-published-as-hogmanay"
+    "6753": "/dso0192-tno-36-56-au-2019#followup-dso0192-first-published-as-hogmanay",
+    "6754": "/gj-2033-nearby-quadruple"
   },
   "verifications": {
     "jws059": [
