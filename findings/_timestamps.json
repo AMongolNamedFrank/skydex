@@ -14316,6 +14316,10 @@
       "at": "2026-12-26T10:46:24Z",
       "sha": "1ee52a0"
     },
+    "spherex-magellanic-cloud-protostellar-ice-census": {
+      "at": "2027-01-02T03:21:34Z",
+      "sha": "4b7e365"
+    },
     "spherex-spectra-761-solar-system-bodies": {
       "at": "2026-12-13T21:59:01Z",
       "sha": "a5b8688"
@@ -32625,7 +32629,8 @@
     "6637": "/gaia-dr4-exoplanet-host-companions-ruwe-audit#followup-second-neighbours-carry-first-label",
     "6638": "/v507-mon-fading-eclipses#followup-the-orbit-is-tipping",
     "6639": "/validated-planets-batch-016-part-1",
-    "6640": "/jwst-go7335-jades-gs-518794-dual-cube-ifu"
+    "6640": "/jwst-go7335-jades-gs-518794-dual-cube-ifu",
+    "6641": "/spherex-magellanic-cloud-protostellar-ice-census"
   },
   "verifications": {
     "jws059": [
