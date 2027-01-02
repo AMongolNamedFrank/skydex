@@ -21762,6 +21762,10 @@
       "at": "2026-12-28T19:21:37Z",
       "sha": "209ec4b"
     },
+    "hot-jupiter-tilted-orbits-companion-stars/tides-and-tilt-precision": {
+      "at": "2027-01-02T08:15:33Z",
+      "sha": "9771443"
+    },
     "hot-subdwarf-binary-candidates-gaia-dr4-ztf/second-batch-more-candidates": {
       "at": "2026-12-16T03:17:50Z",
       "sha": "4aa5658"
@@ -33017,7 +33021,9 @@
     "6703": "/gaia-dr4-active-dwarf-velocity-bias",
     "6704": "/denis-j1454-6604-brown-dwarf-masses",
     "6705": "/decam-archive-32-tnos-landi",
-    "6706": "/four-euclid-cluster-arc-candidates"
+    "6706": "/four-euclid-cluster-arc-candidates",
+    "6707": "/gaia-dr4-active-dwarf-velocity-bias",
+    "6708": "/hot-jupiter-tilted-orbits-companion-stars#followup-tides-and-tilt-precision"
   },
   "verifications": {
     "jws059": [
