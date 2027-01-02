@@ -1792,6 +1792,10 @@
       "at": "2026-12-19T15:34:37Z",
       "sha": "7f72018"
     },
+    "decam-saturn-trojan-candidate-and-outer-solar-system-finds": {
+      "at": "2027-01-02T07:59:30Z",
+      "sha": "0f3980a"
+    },
     "decam-september-2021-trail": {
       "at": "2026-12-16T06:21:50Z",
       "sha": "3fc3067"
@@ -33000,7 +33004,8 @@
     "6698": "/hd-44219-c-18-year-giant-planet",
     "6699": "/hd-24045-b-jupiter-mass-planet-4-years",
     "6700": "/hd-319866-eclipses-on-and-off#followup-probable-third-star-in-86-days",
-    "6701": "/harvard-plate-colours#followup-tycho-scan-audit"
+    "6701": "/harvard-plate-colours#followup-tycho-scan-audit",
+    "6702": "/decam-saturn-trojan-candidate-and-outer-solar-system-finds"
   },
   "verifications": {
     "jws059": [
