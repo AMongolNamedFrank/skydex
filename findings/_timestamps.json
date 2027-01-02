@@ -5704,6 +5704,10 @@
       "at": "2026-12-11T03:54:28Z",
       "sha": "224741b"
     },
+    "gaia-dr4-6240909779729601792-eclipsing-m-dwarf-triple": {
+      "at": "2027-01-02T01:43:12Z",
+      "sha": "97b329a"
+    },
     "gaia-dr4-627356222135703424-ns-candidate": {
       "at": "2026-12-29T04:34:05Z",
       "sha": "f74cc89"
@@ -32513,6 +32517,7 @@
     "6609": "/stars-probably-torn-apart-by-black-holes#followup-at2022czy-third-flare-window",
     "6610": "/roman-j052048-692819-flare-candidate",
     "6611": "/thirty-seven-infrared-faint-white-dwarfs-among-known-stars",
+    "6612": "/gaia-dr4-6240909779729601792-eclipsing-m-dwarf-triple",
     "6613": "/roman-337-60-main-belt-asteroid-link"
   },
   "verifications": {
