@@ -12804,6 +12804,14 @@
       "at": "2026-12-16T02:13:43Z",
       "sha": "f7fd741"
     },
+    "roman-lmc-wfi02-58777-double-mode-dsct": {
+      "at": "2027-01-02T04:10:06Z",
+      "sha": "9e4f9c7"
+    },
+    "roman-lmc-wfi04-23185-three-visit-eb": {
+      "at": "2027-01-02T04:09:50Z",
+      "sha": "22730c5"
+    },
     "roman-lmc-wfi06-wfi08-faint-eclipsing-binaries": {
       "at": "2026-12-31T05:25:48Z",
       "sha": "e823784"
@@ -16955,6 +16963,10 @@
     "ultrablue-wd-candidate-orion-roman": {
       "at": "2026-12-18T14:48:41Z",
       "sha": "01705af"
+    },
+    "ultracool-companions-hidden-beside-small-stars": {
+      "at": "2027-01-02T04:08:32Z",
+      "sha": "e78d94a"
     },
     "ultracool-white-dwarf-pair-j0538-2152": {
       "at": "2026-12-24T10:18:02Z",
@@ -32666,7 +32678,10 @@
     "6650": "/kw-cep-runaway-red-supergiant",
     "6651": "/d75b-star-6-runaway-s-star-tzo-candidate",
     "6652": "/decam-archive-32-tnos-landi",
-    "6653": "/at-2010mg-outbursts-harvard"
+    "6653": "/at-2010mg-outbursts-harvard",
+    "6654": "/ultracool-companions-hidden-beside-small-stars",
+    "6655": "/roman-lmc-wfi02-58777-double-mode-dsct",
+    "6656": "/roman-lmc-wfi04-23185-three-visit-eb"
   },
   "verifications": {
     "jws059": [
