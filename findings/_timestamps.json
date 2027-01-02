@@ -18212,6 +18212,10 @@
       "at": "2027-01-01T18:29:49Z",
       "sha": "c926de5"
     },
+    "wrong-equinox-star-tables": {
+      "at": "2027-01-02T07:15:49Z",
+      "sha": "cf2d521"
+    },
     "wrong-host-positions-open-exoplanet-catalogue": {
       "at": "2027-01-01T18:36:15Z",
       "sha": "c377306"
@@ -32929,7 +32933,8 @@
     "6685": "/gaia-dr4-ultracool-dwarf-pairs",
     "6686": "/nsvs-1908490-eclipses-switched-on#followup-third-star-found-in-181-days",
     "6687": "/decam-archive-32-tnos-landi",
-    "6688": "/red-giant-core-notes-radius-law"
+    "6688": "/red-giant-core-notes-radius-law",
+    "6689": "/wrong-equinox-star-tables"
   },
   "verifications": {
     "jws059": [
