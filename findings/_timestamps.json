@@ -18462,6 +18462,10 @@
       "at": "2026-12-28T21:02:54Z",
       "sha": "d7c83aa"
     },
+    "at-2016aqe-luminous-nuclear-flare/hidden-peak-and-energy": {
+      "at": "2027-01-02T00:54:46Z",
+      "sha": "0a3ba2e"
+    },
     "at2020arh-off-nuclear-radio-turn-on/supernova-with-expanding-radio-shell": {
       "at": "2026-12-24T00:07:32Z",
       "sha": "261b71a"
@@ -32469,7 +32473,8 @@
     "6597": "/sfjc-archival-tno-precoveries",
     "6598": "/jwst-go9425-capers-uds-z11-miri-lrs",
     "6599": "/tic-64599527-b-candidate#followup-gaia-hints-the-companion-dips",
-    "6600": "/star-catalogue-equator-signs"
+    "6600": "/star-catalogue-equator-signs",
+    "6601": "/at-2016aqe-luminous-nuclear-flare#followup-hidden-peak-and-energy"
   },
   "verifications": {
     "jws059": [
