@@ -6652,6 +6652,10 @@
       "at": "2026-12-11T20:36:54Z",
       "sha": "c66612b"
     },
+    "gaia-dr4-rvs-phantom-template-lines": {
+      "at": "2027-01-02T02:58:24Z",
+      "sha": "64b4ef3"
+    },
     "gaia-dr4-rvs-rsg-faint-state-spectroscopy-non-specificity": {
       "at": "2026-12-21T05:32:17Z",
       "sha": "a7fba0a"
@@ -17760,6 +17764,10 @@
       "at": "2026-12-30T00:07:03Z",
       "sha": "a034204"
     },
+    "wds-pair-codes-gaia-dr4": {
+      "at": "2027-01-02T02:59:35Z",
+      "sha": "72dc556"
+    },
     "webb-nircam-false-motion": {
       "at": "2026-12-28T08:54:51Z",
       "sha": "e300f74"
@@ -20305,6 +20313,10 @@
     "gaia-dr4-euclid-planet-nine-exclusion/gaia-dr4-allsky-blindspot-closure": {
       "at": "2026-12-18T19:48:27Z",
       "sha": "4857353"
+    },
+    "gaia-dr4-exoplanet-host-companions-ruwe-audit/second-neighbours-carry-first-label": {
+      "at": "2027-01-02T02:59:15Z",
+      "sha": "b7bc75f"
     },
     "gaia-dr4-extragalactic-lp-730-23/g17-27-uves-sb2-refutation": {
       "at": "2026-12-16T06:22:52Z",
@@ -32582,7 +32594,15 @@
     "6626": "/jwst-three-highz-broadline-lrd-agn",
     "6627": "/jwst-cosmos-four-eor-galaxies-z8-z9",
     "6628": "/jwst-abell370-three-cosmic-dawn-galaxies",
-    "6629": "/jwst-abell370-dayzero-core-transient-and-four-sne"
+    "6629": "/jwst-abell370-dayzero-core-transient-and-four-sne",
+    "6630": "/gaia-dr4-rvs-phantom-template-lines",
+    "6631": "/wds-pair-codes-gaia-dr4",
+    "6632": "/tic-356014478-third-star-period-gaia-dr4",
+    "6633": "/hd-44596-companion-likely-two-stars",
+    "6634": "/tic-237201620-heavy-third-body-is-starlight",
+    "6635": "/hd-39979-companion-mass-gaia-dr4",
+    "6636": "/eddington-ratios-black-hole-tables",
+    "6637": "/gaia-dr4-exoplanet-host-companions-ruwe-audit#followup-second-neighbours-carry-first-label"
   },
   "verifications": {
     "jws059": [
