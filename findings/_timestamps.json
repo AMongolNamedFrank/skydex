@@ -12864,6 +12864,10 @@
       "at": "2026-12-12T18:05:41Z",
       "sha": "817db3f"
     },
+    "roman-lmc-j052155-693558-microlensing": {
+      "at": "2027-01-02T07:20:45Z",
+      "sha": "afa5f6a"
+    },
     "roman-lmc-j052206-693134": {
       "at": "2026-12-12T18:05:41Z",
       "sha": "817db3f"
@@ -32934,7 +32938,8 @@
     "6686": "/nsvs-1908490-eclipses-switched-on#followup-third-star-found-in-181-days",
     "6687": "/decam-archive-32-tnos-landi",
     "6688": "/red-giant-core-notes-radius-law",
-    "6689": "/wrong-equinox-star-tables"
+    "6689": "/wrong-equinox-star-tables",
+    "6690": "/roman-lmc-j052155-693558-microlensing"
   },
   "verifications": {
     "jws059": [
