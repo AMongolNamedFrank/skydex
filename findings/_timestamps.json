@@ -10432,6 +10432,10 @@
       "at": "2026-12-29T19:35:01Z",
       "sha": "7be6319"
     },
+    "orion-ob1-1994-members-gaia-dr4": {
+      "at": "2027-01-02T01:55:30Z",
+      "sha": "849fcd0"
+    },
     "orphan-pan-starrs-tracklet-linked-2014-2022-p10ek85": {
       "at": "2026-12-28T02:18:44Z",
       "sha": "7a1d4f5"
@@ -32534,7 +32538,8 @@
     "6614": "/roman-1098-slow-movers",
     "6615": "/v2896-cyg-eclipses-switched-on#followup-the-orbit-is-tipping",
     "6616": "/roman-1054-fifteen-moving-objects",
-    "6617": "/decam-archive-32-tnos-landi"
+    "6617": "/decam-archive-32-tnos-landi",
+    "6618": "/orion-ob1-1994-members-gaia-dr4"
   },
   "verifications": {
     "jws059": [
