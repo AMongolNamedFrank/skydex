@@ -8796,6 +8796,10 @@
       "at": "2027-01-02T00:56:30Z",
       "sha": "e76985f"
     },
+    "jwst-go5553-psj2107-1611-multiscale-spectroscopy": {
+      "at": "2027-01-02T04:58:33Z",
+      "sha": "3491b5b"
+    },
     "jwst-go7041-classyir-compact-nev-dwarfs": {
       "at": "2027-01-01T23:37:34Z",
       "sha": "d6cc79e"
@@ -32716,7 +32720,8 @@
     "6660": "/m37-eclipsing-triple-tilted-orbits#followup-eclipse-times-confirm-the-tilt",
     "6661": "/dp2684-large-tno-2024-2025#followup-same-object-reported-25-december",
     "6662": "/tic-1565264364-10yr-pulsation-mode-return",
-    "6663": "/theia-1040-eclipsing-triple-tilted-orbits#followup-close-orbit-measured-angle-at-least-32"
+    "6663": "/theia-1040-eclipsing-triple-tilted-orbits#followup-close-orbit-measured-angle-at-least-32",
+    "6664": "/jwst-go5553-psj2107-1611-multiscale-spectroscopy"
   },
   "verifications": {
     "jws059": [
