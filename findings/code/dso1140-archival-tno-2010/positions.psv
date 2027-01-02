@@ -1,0 +1,35 @@
+# version=2022
+# observatory
+! mpcCode 568
+# submitter
+! name F. Liao
+# observers
+! name F. Liao
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 3.6
+! detector CCD
+# comment
+! line Archival data: CFHT MegaPrime exposures of programme 10AF07 (g 341 s and r 368 s,
+! line field RA 346.8, Dec +16.5, 2010 July 11 to 14), PI M. Huertas-Company;
+! line Elixir images (CADC).
+! line Each row is one exposure. obsTime is the UTC mid-exposure time (MJD-OBS plus half of
+! line EXPTIME). Positions were registered on Gaia DR3 stars of the same CCD at the epoch of each
+! line exposure. Magnitudes use Pan-STARRS1 stars on the same CCD.
+! line remarks give the exposure number and CCD.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO1140|CCD|568|2010-07-11T13:06:44.7Z|347.099193|16.595641|0.05|0.05|Gaia3|24.57|0.13|g|PS1_DR1|341|0.92||CFHT exp 1214924p CCD 10; g 341s; S/N 8.4
+DSO1140|CCD|568|2010-07-11T13:13:13.9Z|347.099114|16.595672|0.05|0.05|Gaia3|24.57|0.10|g|PS1_DR1|341|1.08||CFHT exp 1214925p CCD 10; g 341s; S/N 12.0
+DSO1140|CCD|568|2010-07-11T13:26:13.0Z|347.099037|16.595718|0.05|0.05|Gaia3|24.56|0.11|g|PS1_DR1|341|1.01||CFHT exp 1214927p CCD 10; g 341s; S/N 10.1
+DSO1140|CCD|568|2010-07-13T13:50:51.7Z|347.078317|16.606525|0.05|0.05|Gaia3|24.17|0.11|r|PS1_DR1|369|0.99||CFHT exp 1215275p CCD 10; r 369s; S/N 9.8
+DSO1140|CCD|568|2010-07-13T13:57:48.8Z|347.078273|16.606555|0.05|0.05|Gaia3|24.01|0.10|r|PS1_DR1|369|1.08||CFHT exp 1215276p CCD 10; r 369s; S/N 11.9
+DSO1140|CCD|568|2010-07-13T14:04:46.8Z|347.078201|16.606574|0.05|0.05|Gaia3|23.97|0.10|r|PS1_DR1|369|1.04||CFHT exp 1215277p CCD 10; r 369s; S/N 10.9
+DSO1140|CCD|568|2010-07-13T14:11:43.7Z|347.078157|16.606605|0.05|0.05|Gaia3|23.88|0.06|r|PS1_DR1|369|1.29||CFHT exp 1215278p CCD 10; r 369s; S/N 19.7
+DSO1140|CCD|568|2010-07-13T14:25:43.1Z|347.078052|16.606652|0.05|0.05|Gaia3|24.02|0.08|r|PS1_DR1|369|1.19||CFHT exp 1215280p CCD 10; r 369s; S/N 15.5
+DSO1140|CCD|568|2010-07-13T14:32:40.0Z|347.077992|16.606674|0.05|0.05|Gaia3|23.93|0.07|r|PS1_DR1|369|1.21||CFHT exp 1215281p CCD 10; r 369s; S/N 16.3
+DSO1140|CCD|568|2010-07-13T14:39:36.9Z|347.077939|16.606686|0.05|0.05|Gaia3|23.97|0.09|r|PS1_DR1|369|1.12||CFHT exp 1215282p CCD 10; r 369s; S/N 13.1
+DSO1140|CCD|568|2010-07-13T14:46:33.8Z|347.077875|16.606718|0.05|0.05|Gaia3|23.97|0.09|r|PS1_DR1|369|1.11||CFHT exp 1215283p CCD 10; r 369s; S/N 12.7
+DSO1140|CCD|568|2010-07-14T12:15:53.3Z|347.068228|16.611192|0.05|0.05|Gaia3|23.83|0.06|r|PS1_DR1|369|1.33||CFHT exp 1215483p CCD 10; r 369s; S/N 21.6
+DSO1140|CCD|568|2010-07-14T12:22:50.4Z|347.068158|16.611214|0.05|0.05|Gaia3|23.89|0.06|r|PS1_DR1|369|1.34||CFHT exp 1215484p CCD 10; r 369s; S/N 21.8

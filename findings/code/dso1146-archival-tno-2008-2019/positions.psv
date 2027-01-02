@@ -1,0 +1,188 @@
+# version=2022
+# observatory
+! mpcCode 568
+# submitter
+! name F. Liao
+# observers
+! name M. Laychak
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 3.6
+! detector CCD
+# comment
+! line Archival CFHT MegaPrime, CADC programme 08BC04. Elixir processed images.
+! line Single exposures. UTC at mid-exposure. Positions tied to Gaia DR3.
+! line Photometry, where provided, is tied to Pan-STARRS1.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO1146|CCD|568|2008-11-03T15:15:12.4Z|154.458107|34.063072|0.05|0.06|Gaia3|23.70|0.10|g|PS1_DR1|120|1.04||CFHT exp 1039149p CCD 02; g 120s; S/N 11.0
+DSO1146|CCD|568|2008-11-03T15:18:00.7Z|154.458123|34.063077|0.07|0.07|Gaia3|23.71|0.10|g|PS1_DR1|120|1.04||CFHT exp 1039150p CCD 01; g 120s; S/N 11.1
+DSO1146|CCD|568|2008-11-03T15:22:09.8Z|154.458141|34.063108|0.06|0.05|Gaia3|22.94|0.10|r|PS1_DR1|120|1.05||CFHT exp 1039151p CCD 02; r 120s; S/N 11.2
+DSO1146|CCD|568|2008-11-03T15:24:58.2Z|154.458126|34.063079|0.05|0.05|Gaia3|23.02|0.12|r|PS1_DR1|120|0.98||CFHT exp 1039152p CCD 01; r 120s; S/N 9.6
+# observatory
+! mpcCode 568
+# submitter
+! name F. Liao
+# observers
+! name L. Wells
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 3.6
+! detector CCD
+# comment
+! line Archival CFHT MegaPrime, CADC programme 17AP30. Elixir processed images.
+! line Single exposures. UTC at mid-exposure. Positions tied to Gaia DR3.
+! line Photometry, where provided, is tied to Pan-STARRS1.
+! line Isolated archival dates supplement the linked 2008, 2017, 2018 and 2019 observations.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO1146|CCD|568|2017-02-18T09:13:54.1Z|162.407772|33.837843|0.05|0.05|Gaia3|22.85|0.05|r|PS1_DR1|113|1.44||CFHT exp 2078393p CCD 20; r 113s; S/N 27.7
+DSO1146|CCD|568|2017-02-19T10:45:03.2Z|162.387658|33.846316|0.05|0.05|Gaia3|22.81|0.06|r|PS1_DR1|191|1.33||CFHT exp 2078652p CCD 32; r 191s; S/N 21.4
+DSO1146|CCD|568|2017-02-19T11:30:07.1Z|162.387040|33.846555|0.05|0.05|Gaia3|22.78|0.05|r|PS1_DR1|201|1.51||CFHT exp 2078663p CCD 32; r 201s; S/N 32.3
+# observatory
+! mpcCode 568
+# submitter
+! name F. Liao
+# observers
+! name D. Woodworth
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 3.6
+! detector CCD
+# comment
+! line Archival CFHT MegaPrime, CADC programme 17AP30. Elixir processed images.
+! line Single exposures. UTC at mid-exposure. Positions tied to Gaia DR3.
+! line Photometry, where provided, is tied to Pan-STARRS1.
+! line Isolated archival dates supplement the linked 2008, 2017, 2018 and 2019 observations.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO1146|CCD|568|2017-02-27T12:16:51.8Z|162.232990|33.905240|0.05|0.05|Gaia3|22.81|0.04|r|PS1_DR1|300|1.69||CFHT exp 2079734p CCD 00; r 300s; S/N 49.0
+# observatory
+! mpcCode 568
+# submitter
+! name F. Liao
+# observers
+! name L. Wells
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 3.6
+! detector CCD
+# comment
+! line Archival CFHT MegaPrime, CADC programme 17AF23. Elixir processed images.
+! line Single exposures. UTC at mid-exposure. Positions tied to Gaia DR3.
+! line Photometry, where provided, is tied to Pan-STARRS1.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO1146|CCD|568|2017-04-22T08:18:49.3Z|161.349192|34.008994|0.05|0.05|Gaia3|23.72|0.04|g|PS1_DR1|500|1.55||CFHT exp 2100246p CCD 02; g 500s; S/N 35.7
+DSO1146|CCD|568|2017-04-22T08:27:54.9Z|161.349121|34.008977|0.05|0.05|Gaia3|23.76|0.05|g|PS1_DR1|500|1.40||CFHT exp 2100247p CCD 02; g 500s; S/N 25.2
+DSO1146|CCD|568|2017-04-22T08:37:00.0Z|161.349047|34.008957|0.05|0.05|Gaia3|23.76|0.05|g|PS1_DR1|500|1.44||CFHT exp 2100248p CCD 02; g 500s; S/N 27.5
+DSO1146|CCD|568|2017-04-22T08:55:17.3Z|161.348907|34.008926|0.05|0.05|Gaia3|23.74|0.05|g|PS1_DR1|500|1.38||CFHT exp 2100250p CCD 02; g 500s; S/N 24.2
+DSO1146|CCD|568|2017-04-22T09:04:24.9Z|161.348852|34.008906|0.05|0.05|Gaia3|23.75|0.07|g|PS1_DR1|500|1.23||CFHT exp 2100251p CCD 02; g 500s; S/N 16.8
+DSO1146|CCD|568|2017-04-22T09:13:30.0Z|161.348765|34.008871|0.05|0.05|Gaia3|23.76|0.06|g|PS1_DR1|500|1.35||CFHT exp 2100252p CCD 02; g 500s; S/N 22.4
+DSO1146|CCD|568|2017-04-22T09:22:35.1Z|161.348722|34.008856|0.05|0.05|Gaia3|23.72|0.07|g|PS1_DR1|500|1.27||CFHT exp 2100253p CCD 02; g 500s; S/N 18.6
+DSO1146|CCD|568|2017-04-23T07:38:56.4Z|161.338988|34.005929|0.05|0.05|Gaia3|23.70|0.05|g|PS1_DR1|500|1.48||CFHT exp 2100293p CCD 02; g 500s; S/N 30.2
+DSO1146|CCD|568|2017-04-23T07:48:02.1Z|161.338920|34.005919|0.05|0.05|Gaia3|23.80|0.07|g|PS1_DR1|500|1.25||CFHT exp 2100294p CCD 02; g 500s; S/N 17.7
+DSO1146|CCD|568|2017-04-23T10:01:55.0Z|161.337922|34.005589|0.05|0.05|Gaia3|23.92|0.09|g|PS1_DR1|500|1.13||CFHT exp 2100299p CCD 02; g 500s; S/N 13.4
+# observatory
+! mpcCode 568
+# submitter
+! name F. Liao
+# observers
+! name D. Woodworth
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 3.6
+! detector CCD
+# comment
+! line Archival CFHT MegaPrime, CADC programme 17AF23. Elixir processed images.
+! line Single exposures. UTC at mid-exposure. Positions tied to Gaia DR3.
+! line Photometry, where provided, is tied to Pan-STARRS1.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO1146|CCD|568|2017-04-25T05:36:54.1Z|161.319719|33.999377|0.06|0.06|Gaia3|23.79|0.13|g|PS1_DR1|500|0.93||CFHT exp 2100347p CCD 02; g 500s; S/N 8.6
+DSO1146|CCD|568|2017-04-25T08:26:12.8Z|161.318548|33.998965|0.05|0.05|Gaia3|23.77|0.07|g|PS1_DR1|500|1.20||CFHT exp 2100391p CCD 02; g 500s; S/N 16.0
+# observatory
+! mpcCode W84
+# submitter
+! name F. Liao
+# observers
+! name S. Juneau
+! name A. Walker
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Archival DECam, NOIRLab programme 2014B-0404, Community Pipeline images.
+! line Single exposures. UTC at mid-exposure. Positions tied to Gaia DR3.
+! line Photometry, where provided, is tied to Pan-STARRS1.
+! line Isolated archival dates supplement the linked 2008, 2017, 2018 and 2019 observations.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO1146|CCD|W84|2018-02-07T07:17:10.1Z|163.701921|+33.552155|0.10|0.09|Gaia3|21.80|0.17|z|PS1_DR1|107|0.81||DECam exp 718721 CCD S14; z 107s; S/N 6.5
+# observatory
+! mpcCode W84
+# submitter
+! name F. Liao
+# observers
+! name S. Gontcho A Gontcho
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Archival DECam, NOIRLab programme 2014B-0404, Community Pipeline images.
+! line Single exposures. UTC at mid-exposure. Positions tied to Gaia DR3.
+! line Photometry, where provided, is tied to Pan-STARRS1.
+! line Isolated archival dates supplement the linked 2008, 2017, 2018 and 2019 observations.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO1146|CCD|W84|2018-02-15T06:21:17.6Z|163.559424|+33.624293|0.15|0.13|Gaia3|23.48|0.18|g|PS1_DR1|179|0.79||DECam exp 721516 CCD S14; g 179s; S/N 6.2
+# observatory
+! mpcCode W84
+# submitter
+! name F. Liao
+# observers
+! name E.-M. Mueller
+! name B. Blum
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Archival DECam, NOIRLab programme 2014B-0404, Community Pipeline images.
+! line Single exposures. UTC at mid-exposure. Positions tied to Gaia DR3.
+! line Photometry, where provided, is tied to Pan-STARRS1.
+! line Isolated archival dates supplement the linked 2008, 2017, 2018 and 2019 observations.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO1146|CCD|W84|2019-03-04T05:03:56.8Z|164.328590|+33.557365|0.14|0.11|Gaia3|23.52|0.15|g|PS1_DR1|200|0.88||DECam exp 829729 CCD S11; g 200s; S/N 7.6
+DSO1146|CCD|W84|2019-03-04T05:06:58.8Z|164.328576|+33.557422|0.08|0.07|Gaia3|22.72|0.11|r|PS1_DR1|106|1.02||DECam exp 829730 CCD S11; r 106s; S/N 10.5
+# observatory
+! mpcCode W84
+# submitter
+! name F. Liao
+# observers
+! name E. Mueller
+! name B. Blum
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Archival DECam, NOIRLab programme 2014B-0404, Community Pipeline images.
+! line Single exposures. UTC at mid-exposure. Positions tied to Gaia DR3.
+! line Gaia positions propagated to the observation epoch. No calibrated photometry.
+! line Isolated archival dates supplement the linked 2008, 2017, 2018 and 2019 observations.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO1146|CCD|W84|2019-03-06T05:00:40.269Z|164.2901471|+33.5698915|0.085|0.085|Gaia3|||||104|0.71||DECam exp 830335 CCD S15; z 104s; S/N 5.1

@@ -1,0 +1,243 @@
+# version=2022
+# observatory
+! mpcCode 568
+# submitter
+! name F. Liao
+# observers
+! name A. Draginda
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 3.6
+! detector CCD
+# comment
+! line Archival CFHT MegaPrime, CADC programme 09BD97. Raw images reduced for this analysis.
+! line Single exposures. UTC at mid-exposure. Positions tied to Gaia DR3.
+! line Photometry, where provided, is tied to Pan-STARRS1.
+! line Proposed linkage to 9FFE2CF, ALA19y and S032406. No reported positions repeated.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO1123|CCD|568|2010-01-22T05:13:57.0Z|31.510533|-5.387603|0.05|0.05|Gaia3|23.05|0.14|z|PS1_DR1|500|0.90||CFHT exp 1161946o CCD 14; z 500s; S/N 7.9
+DSO1123|CCD|568|2010-01-22T05:23:07.4Z|31.510549|-5.387498|0.05|0.05|Gaia3|22.78|0.14|z|PS1_DR1|500|0.91||CFHT exp 1161947o CCD 14; z 500s; S/N 8.1
+DSO1123|CCD|568|2010-01-22T05:32:17.6Z|31.510578|-5.387426|0.05|0.05|Gaia3|22.87|0.12|z|PS1_DR1|500|0.99||CFHT exp 1161948o CCD 14; z 500s; S/N 9.8
+DSO1123|CCD|568|2010-01-22T05:41:25.9Z|31.510597|-5.387335|0.05|0.05|Gaia3|23.02|0.14|z|PS1_DR1|500|0.91||CFHT exp 1161949o CCD 14; z 500s; S/N 8.2
+# observatory
+! mpcCode 568
+# submitter
+! name F. Liao
+# observers
+! name A. Draginda
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 3.6
+! detector CCD
+# comment
+! line Archival CFHT MegaPrime, CADC programme 10BC18. Elixir processed images.
+! line Single exposures. UTC at mid-exposure. Positions tied to Gaia DR3.
+! line Photometry, where provided, is tied to Pan-STARRS1.
+! line Proposed linkage to 9FFE2CF, ALA19y and S032406. No reported positions repeated.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO1123|CCD|568|2010-09-10T15:05:11.3Z|35.147258|-3.731920|0.05|0.05|Gaia3|22.86|0.11|i|PS1_DR1|297|1.02||CFHT exp 1235948p CCD 25; i 297s; S/N 10.5
+DSO1123|CCD|568|2010-09-10T15:10:56.5Z|35.147203|-3.731979|0.07|0.07|Gaia3|23.05|0.14|i|PS1_DR1|297|0.91||CFHT exp 1235949p CCD 25; i 297s; S/N 8.2
+DSO1123|CCD|568|2010-09-10T15:16:42.2Z|35.147148|-3.731982|0.05|0.06|Gaia3|22.77|0.13|i|PS1_DR1|297|0.95||CFHT exp 1235950p CCD 25; i 297s; S/N 8.8
+# observatory
+! mpcCode 568
+# submitter
+! name F. Liao
+# observers
+! name T. George
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 3.6
+! detector CCD
+# comment
+! line Archival CFHT MegaPrime, CADC programme 10BC18. Elixir processed images.
+! line Single exposures. UTC at mid-exposure. Positions tied to Gaia DR3.
+! line Photometry, where provided, is tied to Pan-STARRS1.
+! line Proposed linkage to 9FFE2CF, ALA19y and S032406. No reported positions repeated.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO1123|CCD|568|2010-09-11T13:30:19.3Z|35.133758|-3.739428|0.05|0.05|Gaia3|23.01|0.09|i|PS1_DR1|297|1.08||CFHT exp 1236057p CCD 25; i 297s; S/N 12.1
+DSO1123|CCD|568|2010-09-11T13:36:04.5Z|35.133702|-3.739459|0.12|0.13|Gaia3|23.22|0.14|i|PS1_DR1|297|0.89||CFHT exp 1236058p CCD 25; i 297s; S/N 7.8
+DSO1123|CCD|568|2010-09-11T13:41:49.4Z|35.133648|-3.739534|0.05|0.06|Gaia3|22.85|0.10|i|PS1_DR1|297|1.06||CFHT exp 1236059p CCD 25; i 297s; S/N 11.4
+DSO1123|CCD|568|2010-09-11T13:47:34.6Z|35.133588|-3.739537|0.06|0.06|Gaia3|23.07|0.10|i|PS1_DR1|297|1.04||CFHT exp 1236060p CCD 25; i 297s; S/N 11.1
+DSO1123|CCD|568|2010-09-11T13:53:19.7Z|35.133521|-3.739572|0.05|0.05|Gaia3|22.94|0.10|i|PS1_DR1|297|1.03||CFHT exp 1236061p CCD 25; i 297s; S/N 10.8
+DSO1123|CCD|568|2010-09-11T13:59:05.1Z|35.133452|-3.739605|0.05|0.05|Gaia3|22.95|0.08|i|PS1_DR1|297|1.14||CFHT exp 1236062p CCD 25; i 297s; S/N 13.8
+DSO1123|CCD|568|2010-09-11T14:04:50.3Z|35.133384|-3.739640|0.06|0.05|Gaia3|22.95|0.10|i|PS1_DR1|297|1.05||CFHT exp 1236063p CCD 25; i 297s; S/N 11.3
+DSO1123|CCD|568|2010-09-11T14:10:42.7Z|35.133345|-3.739684|0.06|0.07|Gaia3|23.08|0.11|i|PS1_DR1|297|0.99||CFHT exp 1236064p CCD 25; i 297s; S/N 9.8
+DSO1123|CCD|568|2010-09-11T14:16:32.1Z|35.133271|-3.739679|0.07|0.07|Gaia3|22.99|0.12|i|PS1_DR1|297|0.97||CFHT exp 1236065p CCD 25; i 297s; S/N 9.4
+DSO1123|CCD|568|2010-09-11T14:22:18.4Z|35.133215|-3.739736|0.08|0.07|Gaia3|23.20|0.11|i|PS1_DR1|297|1.03||CFHT exp 1236066p CCD 25; i 297s; S/N 10.6
+DSO1123|CCD|568|2010-09-11T14:28:50.7Z|35.133136|-3.739772|0.08|0.07|Gaia3|23.88|0.12|g|PS1_DR1|240|0.99||CFHT exp 1236067p CCD 25; g 240s; S/N 9.8
+DSO1123|CCD|568|2010-09-11T14:33:38.6Z|35.133093|-3.739770|0.06|0.06|Gaia3|23.88|0.10|g|PS1_DR1|240|1.04||CFHT exp 1236068p CCD 25; g 240s; S/N 11.1
+DSO1123|CCD|568|2010-09-12T12:10:27.0Z|35.119738|-3.747052|0.08|0.06|Gaia3|23.75|0.11|g|PS1_DR1|240|1.02||CFHT exp 1236175p CCD 25; g 240s; S/N 10.4
+DSO1123|CCD|568|2010-09-12T12:15:15.9Z|35.119709|-3.747075|0.05|0.05|Gaia3|23.88|0.11|g|PS1_DR1|240|1.03||CFHT exp 1236176p CCD 25; g 240s; S/N 10.6
+DSO1123|CCD|568|2010-09-12T12:20:06.2Z|35.119659|-3.747091|0.05|0.05|Gaia3|23.96|0.10|g|PS1_DR1|240|1.04||CFHT exp 1236177p CCD 25; g 240s; S/N 10.9
+DSO1123|CCD|568|2010-09-12T12:24:54.9Z|35.119616|-3.747121|0.05|0.05|Gaia3|23.81|0.09|g|PS1_DR1|240|1.08||CFHT exp 1236178p CCD 25; g 240s; S/N 12.1
+DSO1123|CCD|568|2010-09-12T12:29:43.6Z|35.119561|-3.747141|0.05|0.05|Gaia3|23.85|0.09|g|PS1_DR1|240|1.13||CFHT exp 1236179p CCD 25; g 240s; S/N 13.6
+DSO1123|CCD|568|2010-09-13T13:35:04.3Z|35.103650|-3.755575|0.05|0.05|Gaia3|22.89|0.07|i|PS1_DR1|297|1.20||CFHT exp 1236342p CCD 23; i 297s; S/N 15.9
+DSO1123|CCD|568|2010-09-13T13:40:49.5Z|35.103579|-3.755606|0.05|0.05|Gaia3|23.05|0.09|i|PS1_DR1|297|1.12||CFHT exp 1236343p CCD 23; i 297s; S/N 13.3
+DSO1123|CCD|568|2010-09-13T13:46:35.2Z|35.103516|-3.755646|0.05|0.05|Gaia3|23.09|0.09|i|PS1_DR1|297|1.12||CFHT exp 1236344p CCD 23; i 297s; S/N 13.3
+DSO1123|CCD|568|2010-09-13T13:52:20.9Z|35.103457|-3.755665|0.05|0.05|Gaia3|23.01|0.07|i|PS1_DR1|297|1.26||CFHT exp 1236345p CCD 23; i 297s; S/N 18.2
+DSO1123|CCD|568|2010-09-13T13:58:06.2Z|35.103398|-3.755695|0.05|0.05|Gaia3|23.18|0.09|i|PS1_DR1|297|1.11||CFHT exp 1236346p CCD 23; i 297s; S/N 12.7
+DSO1123|CCD|568|2010-09-13T14:03:51.5Z|35.103314|-3.755733|0.05|0.05|Gaia3|23.01|0.10|i|PS1_DR1|297|1.07||CFHT exp 1236347p CCD 23; i 297s; S/N 11.9
+DSO1123|CCD|568|2010-09-13T14:09:36.7Z|35.103276|-3.755767|0.05|0.05|Gaia3|22.92|0.08|i|PS1_DR1|297|1.18||CFHT exp 1236348p CCD 23; i 297s; S/N 15.3
+DSO1123|CCD|568|2010-09-13T14:21:09.7Z|35.103145|-3.755838|0.05|0.05|Gaia3|23.11|0.11|i|PS1_DR1|297|1.03||CFHT exp 1236350p CCD 23; i 297s; S/N 10.8
+DSO1123|CCD|568|2010-09-13T14:26:54.7Z|35.103078|-3.755869|0.05|0.05|Gaia3|22.99|0.07|i|PS1_DR1|297|1.21||CFHT exp 1236351p CCD 23; i 297s; S/N 16.4
+DSO1123|CCD|568|2010-09-13T14:32:43.2Z|35.103017|-3.755891|0.05|0.05|Gaia3|22.91|0.06|i|PS1_DR1|297|1.32||CFHT exp 1236352p CCD 23; i 297s; S/N 20.7
+DSO1123|CCD|568|2010-09-14T12:30:22.4Z|35.088802|-3.763297|0.05|0.05|Gaia3|23.00|0.07|i|PS1_DR1|297|1.20||CFHT exp 1236455p CCD 26; i 297s; S/N 15.9
+DSO1123|CCD|568|2010-09-14T12:36:07.7Z|35.088744|-3.763339|0.05|0.05|Gaia3|22.91|0.06|i|PS1_DR1|297|1.30||CFHT exp 1236456p CCD 26; i 297s; S/N 19.9
+DSO1123|CCD|568|2010-09-14T12:41:52.9Z|35.088686|-3.763354|0.05|0.05|Gaia3|22.94|0.07|i|PS1_DR1|297|1.26||CFHT exp 1236457p CCD 26; i 297s; S/N 18.4
+DSO1123|CCD|568|2010-09-14T12:53:26.2Z|35.088552|-3.763442|0.05|0.05|Gaia3|22.97|0.06|i|PS1_DR1|297|1.31||CFHT exp 1236459p CCD 26; i 297s; S/N 20.4
+DSO1123|CCD|568|2010-09-14T12:59:12.0Z|35.088485|-3.763469|0.05|0.05|Gaia3|23.00|0.07|i|PS1_DR1|297|1.20||CFHT exp 1236460p CCD 26; i 297s; S/N 15.9
+DSO1123|CCD|568|2010-09-14T13:10:44.1Z|35.088357|-3.763528|0.05|0.05|Gaia3|23.05|0.08|i|PS1_DR1|297|1.16||CFHT exp 1236462p CCD 26; i 297s; S/N 14.5
+DSO1123|CCD|568|2010-09-14T13:16:31.9Z|35.088297|-3.763569|0.05|0.05|Gaia3|23.00|0.06|i|PS1_DR1|297|1.32||CFHT exp 1236463p CCD 26; i 297s; S/N 21.0
+DSO1123|CCD|568|2010-09-14T13:22:18.7Z|35.088228|-3.763601|0.05|0.05|Gaia3|23.11|0.07|i|PS1_DR1|297|1.24||CFHT exp 1236464p CCD 26; i 297s; S/N 17.2
+DSO1123|CCD|568|2010-09-14T13:39:34.8Z|35.088033|-3.763683|0.05|0.05|Gaia3|22.99|0.06|i|PS1_DR1|297|1.30||CFHT exp 1236467p CCD 23; i 297s; S/N 19.8
+DSO1123|CCD|568|2010-09-14T13:45:19.7Z|35.087964|-3.763725|0.05|0.05|Gaia3|23.05|0.07|i|PS1_DR1|297|1.27||CFHT exp 1236468p CCD 23; i 297s; S/N 18.7
+DSO1123|CCD|568|2010-09-14T13:51:05.0Z|35.087894|-3.763759|0.05|0.05|Gaia3|23.04|0.06|i|PS1_DR1|297|1.32||CFHT exp 1236469p CCD 23; i 297s; S/N 20.7
+DSO1123|CCD|568|2010-09-14T13:56:50.2Z|35.087843|-3.763780|0.05|0.05|Gaia3|22.91|0.06|i|PS1_DR1|297|1.31||CFHT exp 1236470p CCD 23; i 297s; S/N 20.5
+DSO1123|CCD|568|2010-09-14T14:02:35.4Z|35.087780|-3.763815|0.05|0.05|Gaia3|23.06|0.07|i|PS1_DR1|297|1.20||CFHT exp 1236471p CCD 23; i 297s; S/N 16.0
+DSO1123|CCD|568|2010-09-14T14:08:20.4Z|35.087702|-3.763848|0.05|0.05|Gaia3|22.80|0.08|i|PS1_DR1|297|1.15||CFHT exp 1236472p CCD 23; i 297s; S/N 14.0
+DSO1123|CCD|568|2010-09-14T14:14:11.1Z|35.087640|-3.763896|0.05|0.05|Gaia3|22.97|0.08|i|PS1_DR1|297|1.15||CFHT exp 1236473p CCD 23; i 297s; S/N 14.0
+DSO1123|CCD|568|2010-09-14T14:31:34.4Z|35.087441|-3.764003|0.05|0.05|Gaia3|23.02|0.10|i|PS1_DR1|297|1.06||CFHT exp 1236476p CCD 23; i 297s; S/N 11.5
+DSO1123|CCD|568|2010-09-14T14:37:19.2Z|35.087366|-3.763995|0.07|0.07|Gaia3|22.91|0.12|i|PS1_DR1|297|0.97||CFHT exp 1236477p CCD 23; i 297s; S/N 9.4
+DSO1123|CCD|568|2010-09-14T15:06:20.1Z|35.087059|-3.764180|0.07|0.07|Gaia3|23.19|0.12|i|PS1_DR1|297|0.96||CFHT exp 1236478p CCD 23; i 297s; S/N 9.2
+DSO1123|CCD|568|2010-09-14T15:12:12.4Z|35.087000|-3.764203|0.06|0.06|Gaia3|22.97|0.11|i|PS1_DR1|297|1.03||CFHT exp 1236479p CCD 23; i 297s; S/N 10.7
+# observatory
+! mpcCode W84
+# submitter
+! name F. Liao
+# observers
+! name R. Das
+! name L. Old
+! name K. Reil
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Archival DECam, NOIRLab programme 2012B-0001, Community Pipeline images.
+! line Single exposures. UTC at mid-exposure. Positions tied to Gaia DR3.
+! line Photometry, where provided, is tied to Pan-STARRS1.
+! line Proposed linkage to 9FFE2CF, ALA19y and S032406. No reported positions repeated.
+! line Oct 29 g and r frames are 119 s apart. Motion is constrained by the wider arc.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO1123|CCD|W84|2013-12-01T04:39:37.9Z|37.558178|+0.904773|0.11|0.12|Gaia3|||||90|0.85||DECam exp 258876 CCD S2; g 90s; S/N 7.1
+DSO1123|CCD|W84|2013-12-01T04:41:36.8Z|37.558134|+0.904789|0.09|0.09|Gaia3|23.45|0.13|r|PS1_DR1|90|0.95||DECam exp 258877 CCD S2; r 90s; S/N 8.9
+# observatory
+! mpcCode W84
+# submitter
+! name F. Liao
+# observers
+! name D. James
+! name T. Li
+! name P. Rooney
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Archival DECam, NOIRLab programme 2012B-0001, Community Pipeline images.
+! line Single exposures. UTC at mid-exposure. Positions tied to Gaia DR3.
+! line Photometry, where provided, is tied to Pan-STARRS1.
+! line Proposed linkage to 9FFE2CF, ALA19y and S032406. No reported positions repeated.
+! line Oct 29 g and r frames are 119 s apart. Motion is constrained by the wider arc.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO1123|CCD|W84|2013-12-28T02:48:18.6Z|37.113025|+0.979682|0.07|0.07|Gaia3|||||90|0.96||DECam exp 268788 CCD N16; g 90s; S/N 9.2
+DSO1123|CCD|W84|2013-12-28T02:50:17.8Z|37.112983|+0.979719|0.06|0.06|Gaia3|23.55|0.11|r|PS1_DR1|90|1.00||DECam exp 268789 CCD N16; r 90s; S/N 10.0
+DSO1123|CCD|W84|2013-12-28T02:52:15.6Z|37.112975|+0.979715|0.06|0.06|Gaia3|23.04|0.12|i|PS1_DR1|90|0.99||DECam exp 268790 CCD N16; i 90s; S/N 9.7
+# observatory
+! mpcCode W84
+# submitter
+! name F. Liao
+# observers
+! name K. Grabowski
+! name H. Spinka
+! name A. Elliott
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Archival DECam, NOIRLab programme 2012B-0001, Community Pipeline images.
+! line Single exposures. UTC at mid-exposure. Positions tied to Gaia DR3.
+! line Photometry, where provided, is tied to Pan-STARRS1.
+! line Proposed linkage to 9FFE2CF, ALA19y and S032406. No reported positions repeated.
+! line Oct 29 g and r frames are 119 s apart. Motion is constrained by the wider arc.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO1123|CCD|W84|2014-10-21T05:50:49.1Z|39.915955|+2.711169|0.07|0.07|Gaia3|23.24|0.12|r|PS1_DR1|90|0.98||DECam exp 369858 CCD S3; r 90s; S/N 9.6
+DSO1123|CCD|W84|2014-10-21T07:20:21.3Z|39.914431|+2.710805|0.08|0.08|Gaia3|22.86|0.12|i|PS1_DR1|90|0.95||DECam exp 369902 CCD N18; i 90s; S/N 9.0
+# observatory
+! mpcCode W84
+# submitter
+! name F. Liao
+# observers
+! name S. Birrer
+! name L. Buckley-Geer
+! name B. Nord
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Archival DECam, NOIRLab programme 2012B-0001, Community Pipeline images.
+! line Single exposures. UTC at mid-exposure. Positions tied to Gaia DR3.
+! line Proposed linkage to 9FFE2CF, ALA19y and S032406. No reported positions repeated.
+! line Oct 29 g and r frames are 119 s apart. Motion is constrained by the wider arc.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO1123|CCD|W84|2014-10-29T06:44:44.529Z|39.7231903|+2.6692767|0.22|0.22|Gaia3|||||90|||DECam exp 372610 CCD N17, g 90 s, same track as 372611
+DSO1123|CCD|W84|2014-10-29T06:46:43.7Z|39.723139|+2.669260|0.08|0.07|Gaia3|||||90|0.92||DECam exp 372611 CCD N17; r 90s; S/N 8.3
+# observatory
+! mpcCode W84
+# submitter
+! name F. Liao
+# observers
+! name S. Sheppard
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Archival DECam, NOIRLab programme 2018B-0282, Community Pipeline images.
+! line Single exposures. UTC at mid-exposure. Positions tied to Gaia DR3.
+! line Gaia positions propagated to the observation epoch. No calibrated photometry.
+! line Proposed linkage to 9FFE2CF, ALA19y and S032406. No reported positions repeated.
+! line Single archival epochs on 2018 Dec 6 and 7 and 2020 Nov 13 extend the 2010-14 arc.
+! line Each of these dates is predicted within 0.12 arcsec when withheld from the fit.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO1123|CCD|W84|2018-12-06T03:20:37.789Z|44.3604981|+9.1663341|0.085|0.085|Gaia3|||||600|1.05||DECam exp 800105 CCD S26; VR 600s; S/N 11.1
+DSO1123|CCD|W84|2018-12-07T03:34:10.892Z|44.3387748|+9.1652497|0.085|0.085|Gaia3|||||550|1.20||DECam exp 800419 CCD S26; VR 550s; S/N 16.0
+# observatory
+! mpcCode W84
+# submitter
+! name F. Liao
+# observers
+! name S. Sheppard
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Archival DECam, NOIRLab programme 2020B-0300, Community Pipeline images.
+! line Single exposures. UTC at mid-exposure. Positions tied to Gaia DR3.
+! line Gaia positions propagated to the observation epoch. No calibrated photometry.
+! line Proposed linkage to 9FFE2CF, ALA19y and S032406. No reported positions repeated.
+! line Single archival epochs on 2018 Dec 6 and 7 and 2020 Nov 13 extend the 2010-14 arc.
+! line Each of these dates is predicted within 0.12 arcsec when withheld from the fit.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO1123|CCD|W84|2020-11-13T03:59:00.112Z|47.6764300|+12.4369187|0.085|0.085|Gaia3|||||400|1.40||DECam exp 953781 CCD N29; VR 400s; S/N 25.1

@@ -1,0 +1,47 @@
+# version=2022
+# observatory
+! mpcCode 568
+# submitter
+! name F. Liao
+# observers
+! name C. Wipper
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 3.6
+! detector CCD
+# comment
+! line Archival CFHT MegaPrime, CADC programme 16BH04. Elixir processed images.
+! line Single exposures. UTC at mid-exposure. Positions tied to Gaia DR3.
+! line Photometry, where provided, is tied to Pan-STARRS1.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO1136|CCD|568|2016-12-23T06:34:52.2Z|39.310587|13.181305|0.05|0.05|Gaia3|23.35|0.11|i|PS1_DR1|300|1.01||CFHT exp 2067852p CCD 25; i 300s; S/N 10.2
+DSO1136|CCD|568|2016-12-23T06:40:41.7Z|39.310549|13.181294|0.05|0.05|Gaia3|23.46|0.11|i|PS1_DR1|300|1.03||CFHT exp 2067853p CCD 25; i 300s; S/N 10.7
+DSO1136|CCD|568|2016-12-23T06:46:31.0Z|39.310521|13.181285|0.05|0.05|Gaia3|23.60|0.14|i|PS1_DR1|300|0.91||CFHT exp 2067854p CCD 25; i 300s; S/N 8.1
+# observatory
+! mpcCode 568
+# submitter
+! name F. Liao
+# observers
+! name D. Woodworth
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 3.6
+! detector CCD
+# comment
+! line Archival CFHT MegaPrime, CADC programme 16BH04. Elixir processed images.
+! line Single exposures. UTC at mid-exposure. Positions tied to Gaia DR3.
+! line Photometry, where provided, is tied to Pan-STARRS1.
+! line E marks proximity to the active detector edge. Source centers are on usable pixels.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO1136|CCD|568|2016-12-28T07:30:27.4Z|39.259496|13.157066|0.05|0.05|Gaia3|23.59|0.10|i|PS1_DR1|300|1.03|E|CFHT exp 2068742p CCD 25; i 300s; S/N 10.8
+DSO1136|CCD|568|2016-12-28T07:47:56.0Z|39.259376|13.157007|0.05|0.05|Gaia3|23.46|0.08|i|PS1_DR1|300|1.15|E|CFHT exp 2068745p CCD 25; i 300s; S/N 14.1
+DSO1136|CCD|568|2016-12-28T07:59:35.1Z|39.259305|13.156965|0.05|0.05|Gaia3|23.47|0.09|i|PS1_DR1|300|1.11|E|CFHT exp 2068747p CCD 26; i 300s; S/N 12.7
+DSO1136|CCD|568|2016-12-28T08:05:24.5Z|39.259266|13.156956|0.05|0.05|Gaia3|23.51|0.08|i|PS1_DR1|300|1.18|E|CFHT exp 2068748p CCD 25; i 300s; S/N 15.2
+DSO1136|CCD|568|2016-12-28T08:17:03.5Z|39.259194|13.156921|0.05|0.05|Gaia3|23.60|0.10|i|PS1_DR1|300|1.07|E|CFHT exp 2068750p CCD 26; i 300s; S/N 11.8
+DSO1136|CCD|568|2017-01-04T09:20:30.4Z|39.203307|13.128323|0.05|0.05|Gaia3|23.47|0.10|i|PS1_DR1|300|1.05||CFHT exp 2069955p CCD 26; i 300s; S/N 11.2
+DSO1136|CCD|568|2017-01-04T09:32:09.2Z|39.203262|13.128289|0.05|0.05|Gaia3|23.41|0.08|i|PS1_DR1|300|1.15||CFHT exp 2069957p CCD 26; i 300s; S/N 14.1
+DSO1136|CCD|568|2017-01-04T09:37:58.9Z|39.203229|13.128279|0.05|0.05|Gaia3|23.62|0.11|i|PS1_DR1|300|1.03||CFHT exp 2069958p CCD 26; i 300s; S/N 10.8

@@ -1,0 +1,165 @@
+# version=2022
+# observatory
+! mpcCode 568
+# submitter
+! name F. Liao
+# observers
+! name P. Forshay
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 3.6
+! detector CCD
+# comment
+! line Archival CFHT MegaPrime, CADC programme 10BF11. Elixir processed images.
+! line Single exposures. UTC at mid-exposure. Positions tied to Gaia DR3.
+! line Gaia positions propagated to the observation epoch. No calibrated photometry.
+! line E marks proximity to the active detector edge. Source centers are on usable pixels.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO1098|CCD|568|2010-11-07T14:30:59.984Z|133.8972369|-2.9685719|0.085|0.085|Gaia3|||||345.12|1.07||CFHT exp 1257974p CCD 10; r 345.12s; S/N 11.7
+DSO1098|CCD|568|2010-11-07T14:37:32.862Z|133.8972293|-2.9685822|0.085|0.085|Gaia3|||||345.09|1.12||CFHT exp 1257975p CCD 20; r 345.09s; S/N 13.2
+DSO1098|CCD|568|2010-11-07T14:44:09.554Z|133.8972419|-2.9686469|0.085|0.085|Gaia3|||||345.08|1.02|E|CFHT exp 1257976p CCD 22; r 345.08s; S/N 10.4
+DSO1098|CCD|568|2010-11-07T14:50:42.937Z|133.8972539|-2.9686914|0.085|0.085|Gaia3|||||345.08|0.98||CFHT exp 1257977p CCD 11; r 345.08s; S/N 9.5
+DSO1098|CCD|568|2010-11-07T14:57:16.155Z|133.8972751|-2.9687386|0.085|0.085|Gaia3|||||345.07|0.94||CFHT exp 1257978p CCD 09; r 345.07s; S/N 8.7
+DSO1098|CCD|568|2010-11-07T15:10:25.305Z|133.8972543|-2.9688017|0.085|0.085|Gaia3|||||345.09|0.99|E|CFHT exp 1257980p CCD 09; r 345.09s; S/N 9.7
+DSO1098|CCD|568|2010-11-08T13:47:37.717Z|133.8985390|-2.9763720|0.085|0.085|Gaia3|||||345.08|0.98||CFHT exp 1258135p CCD 10; g 345.08s; S/N 9.4
+DSO1098|CCD|568|2010-11-08T13:54:14.288Z|133.8985566|-2.9764236|0.085|0.085|Gaia3|||||345.07|0.89||CFHT exp 1258136p CCD 20; g 345.07s; S/N 7.8
+DSO1098|CCD|568|2010-11-08T14:07:23.016Z|133.8985780|-2.9764788|0.085|0.085|Gaia3|||||345.07|0.91||CFHT exp 1258138p CCD 11; g 345.07s; S/N 8.1
+DSO1098|CCD|568|2010-11-08T14:14:03.045Z|133.8985899|-2.9765736|0.085|0.085|Gaia3|||||345.08|0.90||CFHT exp 1258139p CCD 09; g 345.08s; S/N 8.0
+DSO1098|CCD|568|2010-11-08T14:27:10.555Z|133.8985349|-2.9766049|0.085|0.085|Gaia3|||||345.08|0.99||CFHT exp 1258141p CCD 09; g 345.08s; S/N 9.8
+# observatory
+! mpcCode 568
+# submitter
+! name F. Liao
+# observers
+! name D. Woodworth
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 3.6
+! detector CCD
+# comment
+! line Archival CFHT MegaPrime, CADC programme 11AF06. Elixir processed images.
+! line Single exposures. UTC at mid-exposure. Positions tied to Gaia DR3.
+! line Gaia positions propagated to the observation epoch. No calibrated photometry.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO1098|CCD|568|2011-01-04T10:49:46.586Z|133.4086574|-3.2015159|0.085|0.085|Gaia3|||||345.09|0.88||CFHT exp 1268988p CCD 17; r 345.09s; S/N 7.5
+DSO1098|CCD|568|2011-01-04T10:56:19.935Z|133.4085483|-3.2015151|0.085|0.085|Gaia3|||||345.08|1.00||CFHT exp 1268989p CCD 16; r 345.08s; S/N 10.0
+DSO1098|CCD|568|2011-01-04T11:02:53.206Z|133.4084948|-3.2014643|0.085|0.085|Gaia3|||||345.09|0.93||CFHT exp 1268990p CCD 26; r 345.09s; S/N 8.6
+DSO1098|CCD|568|2011-01-04T11:36:59.511Z|133.4080763|-3.2015045|0.085|0.085|Gaia3|||||345.07|0.81||CFHT exp 1268995p CCD 17; g 345.07s; S/N 6.5
+DSO1098|CCD|568|2011-01-04T11:43:33.348Z|133.4079882|-3.2014741|0.085|0.085|Gaia3|||||345.09|0.89||CFHT exp 1268996p CCD 16; g 345.09s; S/N 7.7
+DSO1098|CCD|568|2011-01-04T11:50:09.766Z|133.4079223|-3.2014610|0.085|0.085|Gaia3|||||345.10|0.94||CFHT exp 1268997p CCD 26; g 345.10s; S/N 8.8
+# observatory
+! mpcCode W84
+# submitter
+! name F. Liao
+# observers
+! name S. D. Barber
+! name C. Belardi
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Archival DECam, NOIRLab programme 2014A-0073, raw data.
+! line Independent moving stacks marked K. No shared parent exposures.
+! line UTC times are weighted mean exposure midpoints. exp gives total seconds.
+! line Photometry, where provided, is tied to Pan-STARRS1.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO1098|CCD|W84|2014-02-06T05:38:10.5Z|136.362838|-3.890290|0.06|0.06|Gaia3|24.78|0.08|g|PS1_DR1|3040|1.18|K|stack of 44 DECam exp 282144 to 282187; g 30-70 s each; S/N 15.0
+DSO1098|CCD|W84|2014-02-06T06:49:37.2Z|136.361876|-3.890006|0.06|0.06|Gaia3|24.62|0.08|g|PS1_DR1|3010|1.20|K|stack of 43 DECam exp 282188 to 282230; g 70 s each; S/N 15.7
+DSO1098|CCD|W84|2014-02-07T06:03:57.0Z|136.343522|-3.884186|0.05|0.05|Gaia3|24.72|0.06|g|PS1_DR1|4860|1.36|K|stack of 70 DECam exp 282628 to 282698; g 30-70 s each; S/N 22.9
+DSO1098|CCD|W84|2014-02-07T07:58:09.7Z|136.342017|-3.883711|0.06|0.06|Gaia3|24.69|0.08|g|PS1_DR1|4830|1.17|K|stack of 69 DECam exp 282699 to 282767; g 70 s each; S/N 14.9
+# observatory
+! mpcCode W84
+# submitter
+! name F. Liao
+# observers
+! name C. Belardi
+! name S. D. Barber
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Archival DECam, NOIRLab programme 2014A-0073, raw data.
+! line Independent moving stacks marked K. No shared parent exposures.
+! line UTC times are weighted mean exposure midpoints. exp gives total seconds.
+! line Photometry, where provided, is tied to Pan-STARRS1.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO1098|CCD|W84|2014-02-08T05:15:19.7Z|136.325213|-3.878310|0.06|0.06|Gaia3|24.52|0.09|g|PS1_DR1|1220|1.12|K|stack of 18 DECam exp 283028 to 283045; g 30-70 s each; S/N 13.3
+DSO1098|CCD|W84|2014-02-08T05:45:34.6Z|136.324808|-3.878175|0.06|0.06|Gaia3|24.68|0.10|g|PS1_DR1|1260|1.07|K|stack of 18 DECam exp 283046 to 283064; g 70 s each; S/N 11.8
+# observatory
+! mpcCode W84
+# submitter
+! name F. Liao
+# observers
+! name C. Belardi
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Archival DECam, NOIRLab programme 2014A-0073, raw data.
+! line Independent moving stacks marked K. No shared parent exposures.
+! line UTC times are weighted mean exposure midpoints. exp gives total seconds.
+! line Photometry, where provided, is tied to Pan-STARRS1.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO1098|CCD|W84|2014-02-09T06:06:53.8Z|136.305646|-3.871869|0.07|0.07|Gaia3|24.71|0.09|g|PS1_DR1|4880|1.13|K|stack of 63 DECam exp 283450 to 283512; g 30-80 s each; S/N 13.4
+DSO1098|CCD|W84|2014-02-09T07:43:25.7Z|136.304323|-3.871394|0.07|0.07|Gaia3|24.77|0.08|g|PS1_DR1|4960|1.14|K|stack of 62 DECam exp 283513 to 283574; g 80 s each; S/N 14.0
+DSO1098|CCD|W84|2014-02-10T06:16:21.4Z|136.286652|-3.865406|0.06|0.06|Gaia3|24.64|0.09|g|PS1_DR1|5070|1.12|K|stack of 57 DECam exp 283863 to 283919; g 30-90 s each; S/N 13.2
+DSO1098|CCD|W84|2014-02-10T07:43:45.3Z|136.285482|-3.865026|0.06|0.06|Gaia3|24.68|0.08|g|PS1_DR1|5130|1.19|K|stack of 57 DECam exp 283920 to 283976; g 90 s each; S/N 15.4
+# observatory
+! mpcCode W84
+# submitter
+! name F. Liao
+# observers
+! name L. Galbany
+! name T. de Jaeger
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Archival DECam, NOIRLab programme 2015A-0608, Community Pipeline images.
+! line Independent moving stacks marked K. No shared parent exposures.
+! line UTC times are weighted mean exposure midpoints. exp gives total seconds.
+! line Feb 18 and 22 use five frames each. Feb 19 uses separate groups of two and three.
+! line Feb 19 times are arithmetic means of exposure midpoints. No calibrated magnitudes.
+! line Photometry, where provided, is tied to Pan-STARRS1.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO1098|CCD|W84|2015-02-18T04:09:59.8Z|137.336123|-4.079858|0.09|0.09|Gaia3|24.78|0.16|g|PS1_DR1|430|0.83|K|stack of 5 DECam exp 411231 to 411432; g 86 s each; S/N 6.7
+DSO1098|CCD|W84|2015-02-19T01:38:30.824Z|137.3198202|-4.0733620|0.18|0.18|Gaia3|||||172||K|Moving stack of 2 DECam S11 g exposures, 86 s each, IDs 411633, 411683
+DSO1098|CCD|W84|2015-02-19T05:45:25.893Z|137.3166275|-4.0720320|0.12|0.12|Gaia3|||||258||K|Moving stack of 3 DECam S11 g exposures, 86 s each, IDs 411734, 411784, 411834
+# observatory
+! mpcCode W84
+# submitter
+! name F. Liao
+# observers
+! name J. Martinez
+! name G. Pignata
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Archival DECam, NOIRLab programme 2015A-0608, Community Pipeline images.
+! line Independent moving stacks marked K. No shared parent exposures.
+! line UTC times are weighted mean exposure midpoints. exp gives total seconds.
+! line Feb 18 and 22 use five frames each. Feb 19 uses separate groups of two and three.
+! line Feb 19 times are arithmetic means of exposure midpoints. No calibrated magnitudes.
+! line Photometry, where provided, is tied to Pan-STARRS1.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO1098|CCD|W84|2015-02-22T03:59:00.3Z|137.263801|-4.049826|0.13|0.13|Gaia3|24.27|0.18|g|PS1_DR1|430|0.79|K|stack of 5 DECam exp 412480 to 412680; g 86 s each; S/N 6.2
