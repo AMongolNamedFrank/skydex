@@ -3792,6 +3792,10 @@
       "at": "2026-12-28T11:15:06Z",
       "sha": "9514857"
     },
+    "epic-212832736-15d": {
+      "at": "2027-01-02T08:58:39Z",
+      "sha": "ba52df9"
+    },
     "epic-220291685-planet-candidate": {
       "at": "2026-12-29T00:02:39Z",
       "sha": "da01013"
@@ -33084,7 +33088,8 @@
     "6722": "/f-star-month-long-outbursts",
     "6723": "/decam-archive-32-tnos-landi",
     "6724": "/ec-19249-7343-white-dwarf-19-parsecs",
-    "6725": "/hi-line-shape-star-formation"
+    "6725": "/hi-line-shape-star-formation",
+    "6726": "/epic-212832736-15d"
   },
   "verifications": {
     "jws059": [
