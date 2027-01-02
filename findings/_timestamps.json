@@ -19074,6 +19074,10 @@
       "at": "2026-12-27T21:54:54Z",
       "sha": "8441ee9"
     },
+    "dk-pyxidis-eclipses-traded-depths/both-stars-seen-and-not-equal": {
+      "at": "2027-01-02T06:39:16Z",
+      "sha": "e885435"
+    },
     "dp2684-large-tno-2024-2025/same-object-reported-25-december": {
       "at": "2027-01-02T04:48:45Z",
       "sha": "3025285"
@@ -32884,7 +32888,8 @@
     "6672": "/v0654-cas-eclipses-switched-on#followup-third-star-orbit-side-settled",
     "6673": "/v542-lyrae-eclipses-changing#followup-gaia-spectra-confirm-the-slow-turn",
     "6674": "/gct-archive-407-tnos",
-    "6675": "/2026-em138-independent-decam-recovery-2015"
+    "6675": "/2026-em138-independent-decam-recovery-2015",
+    "6676": "/dk-pyxidis-eclipses-traded-depths#followup-both-stars-seen-and-not-equal"
   },
   "verifications": {
     "jws059": [
