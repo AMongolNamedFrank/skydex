@@ -224,6 +224,10 @@
       "at": "2026-12-26T21:17:37Z",
       "sha": "e257e75"
     },
+    "2026-em138-independent-decam-recovery-2015": {
+      "at": "2027-01-02T06:28:03Z",
+      "sha": "239e7ef"
+    },
     "2026-ep148": {
       "at": "2026-12-25T05:35:26Z",
       "sha": "49addf3"
@@ -2460,6 +2464,10 @@
       "at": "2026-12-30T11:58:50Z",
       "sha": "9188dd4"
     },
+    "dso0206-archival-tno-2019": {
+      "at": "2027-01-02T06:28:03Z",
+      "sha": "239e7ef"
+    },
     "dso0207-tno-36-55-au-2019": {
       "at": "2026-12-31T11:21:27Z",
       "sha": "170486a"
@@ -2471,6 +2479,14 @@
     "dso0210-tno-43-64-au-2019": {
       "at": "2026-12-31T11:22:38Z",
       "sha": "07b83aa"
+    },
+    "dso0211-archival-tno-2019": {
+      "at": "2027-01-02T06:28:03Z",
+      "sha": "239e7ef"
+    },
+    "dso0212-archival-tno-2019": {
+      "at": "2027-01-02T06:28:03Z",
+      "sha": "239e7ef"
     },
     "dso0213-tno-33-54-au-2019": {
       "at": "2027-01-01T05:17:47Z",
@@ -3224,6 +3240,14 @@
       "at": "2027-01-01T11:13:56Z",
       "sha": "0f88022"
     },
+    "dso1098-archival-tno-2010-2015": {
+      "at": "2027-01-02T06:28:03Z",
+      "sha": "239e7ef"
+    },
+    "dso1100-archival-tno-2014": {
+      "at": "2027-01-02T06:28:03Z",
+      "sha": "239e7ef"
+    },
     "dso1120-tno-38-au-2010": {
       "at": "2027-01-01T11:13:56Z",
       "sha": "0f88022"
@@ -3235,6 +3259,90 @@
     "dso1122-tno-41-au-2009-2010": {
       "at": "2027-01-01T11:13:56Z",
       "sha": "0f88022"
+    },
+    "dso1123-tracklet-link-2010-2020": {
+      "at": "2027-01-02T06:28:03Z",
+      "sha": "239e7ef"
+    },
+    "dso1126-archival-tno-2016-2017": {
+      "at": "2027-01-02T06:28:03Z",
+      "sha": "239e7ef"
+    },
+    "dso1127-archival-tno-2016-2017": {
+      "at": "2027-01-02T06:28:03Z",
+      "sha": "239e7ef"
+    },
+    "dso1128-archival-tno-2016-2017": {
+      "at": "2027-01-02T06:28:03Z",
+      "sha": "239e7ef"
+    },
+    "dso1129-archival-tno-2016-2017": {
+      "at": "2027-01-02T06:28:03Z",
+      "sha": "239e7ef"
+    },
+    "dso1130-archival-tno-2016-2017": {
+      "at": "2027-01-02T06:28:03Z",
+      "sha": "239e7ef"
+    },
+    "dso1131-archival-tno-2016-2017": {
+      "at": "2027-01-02T06:28:03Z",
+      "sha": "239e7ef"
+    },
+    "dso1133-archival-tno-2013": {
+      "at": "2027-01-02T06:28:03Z",
+      "sha": "239e7ef"
+    },
+    "dso1134-archival-tno-2010": {
+      "at": "2027-01-02T06:28:03Z",
+      "sha": "239e7ef"
+    },
+    "dso1136-archival-tno-2016-2017": {
+      "at": "2027-01-02T06:28:03Z",
+      "sha": "239e7ef"
+    },
+    "dso1137-archival-tno-2016-2017": {
+      "at": "2027-01-02T06:28:03Z",
+      "sha": "239e7ef"
+    },
+    "dso1138-archival-tno-2010": {
+      "at": "2027-01-02T06:28:03Z",
+      "sha": "239e7ef"
+    },
+    "dso1139-archival-tno-2010": {
+      "at": "2027-01-02T06:28:03Z",
+      "sha": "239e7ef"
+    },
+    "dso1140-archival-tno-2010": {
+      "at": "2027-01-02T06:28:03Z",
+      "sha": "239e7ef"
+    },
+    "dso1141-archival-tno-2009": {
+      "at": "2027-01-02T06:28:03Z",
+      "sha": "239e7ef"
+    },
+    "dso1142-archival-tno-2005": {
+      "at": "2027-01-02T06:28:03Z",
+      "sha": "239e7ef"
+    },
+    "dso1143-archival-tno-2010": {
+      "at": "2027-01-02T06:28:03Z",
+      "sha": "239e7ef"
+    },
+    "dso1144-archival-tno-2018": {
+      "at": "2027-01-02T06:28:03Z",
+      "sha": "239e7ef"
+    },
+    "dso1145-archival-tno-2018": {
+      "at": "2027-01-02T06:28:03Z",
+      "sha": "239e7ef"
+    },
+    "dso1146-archival-tno-2008-2019": {
+      "at": "2027-01-02T06:28:03Z",
+      "sha": "239e7ef"
+    },
+    "dso1147-archival-tno-2017": {
+      "at": "2027-01-02T06:28:03Z",
+      "sha": "239e7ef"
     },
     "dso1184-extreme-tno-392-au-2005-2007": {
       "at": "2027-01-01T11:12:48Z",
@@ -21122,6 +21230,10 @@
       "at": "2026-12-26T04:18:20Z",
       "sha": "a03d410"
     },
+    "gct-archive-407-tnos/gct0097-decam-2013-cfht-2022": {
+      "at": "2027-01-02T06:28:03Z",
+      "sha": "239e7ef"
+    },
     "gct-archive-407-tnos/gct0351-rubin-x05-sixth-opposition-recovery": {
       "at": "2026-12-20T12:16:29Z",
       "sha": "cb5c133"
@@ -32771,7 +32883,8 @@
     "6671": "/red-giant-core-notes-radius-law",
     "6672": "/v0654-cas-eclipses-switched-on#followup-third-star-orbit-side-settled",
     "6673": "/v542-lyrae-eclipses-changing#followup-gaia-spectra-confirm-the-slow-turn",
-    "6674": "/gct-archive-407-tnos"
+    "6674": "/gct-archive-407-tnos",
+    "6675": "/2026-em138-independent-decam-recovery-2015"
   },
   "verifications": {
     "jws059": [
