@@ -69,7 +69,7 @@ known_check:
     - "NED (E1 to E5)"
     - "arXiv by coordinate-style names and web search (E1 to E5)"
     - "Skydex findings"
-  result: "No match for the five central galaxies. A second galaxy 13 arcsec from E1, at 41.76272 -55.64241, is candidate 116220 (possible) in arXiv 2612.10219. SIMBAD was offline and has not been checked."
+  result: "No match for the five central galaxies. A second galaxy 13 arcsec from E1, at 41.76272 -55.64241, is candidate 116220 (possible) in arXiv 2612.10219. SIMBAD (Harvard mirror, checked 2 January 2027) lists no lens within 60 arcsec of E1 to E5."
 reported_to: null
 ---
 

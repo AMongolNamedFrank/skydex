@@ -73,7 +73,7 @@ known_check:
     - "TESS eclipsing binaries (Prsa+ 2022); TESS variability (Fetherolf+ 2023)"
     - "Catalog of M and M eclipsing binaries (Oddo+ 2025), full table"
     - "ExoFOP, DataCite, OpenAlex, Skydex"
-  result: "The star is in the unvetted table 2 of Kostov+ 2025, a list of about 900,000 possible eclipsing stars picked by software, with no period given. No earlier source with a period or measured eclipses was found. Gaia DR4's two-body orbit tables were not checked. SIMBAD was down and is unchecked. TESS first observed this star in sector 34."
+  result: "The star is in the unvetted table 2 of Kostov+ 2025, a list of about 900,000 possible eclipsing stars picked by software, with no period given. No earlier source with a period or measured eclipses was found. Gaia DR4's two-body orbit tables were not checked. SIMBAD (Harvard mirror, checked 2 January 2027) has no entry within 60 arcsec. TESS first observed this star in sector 34."
 reported_to: "not yet"
 ---
 

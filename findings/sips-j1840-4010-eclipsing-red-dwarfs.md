@@ -72,7 +72,7 @@ known_check:
     - "TESS eclipsing binaries (Prsa+ 2022); TESS variability (Fetherolf+ 2023)"
     - "Catalog of M and M eclipsing binaries (Oddo+ 2025), full table"
     - "Gaia DR4 two-body, acceleration and multiple-orbit tables; ExoFOP, DataCite, OpenAlex, Skydex"
-  result: "No earlier source listing eclipses was found. Gaia DR4's multiple-orbit table has an automated orbit fit for this star with a different period (2.6608 d) and low significance (2.6), and no mention of eclipses. The star is also in the unvetted table 2 of Kostov+ 2025, a list of about 900,000 possible eclipsing stars picked by software, with no period given. SIMBAD was down and is unchecked."
+  result: "No earlier source listing eclipses was found. Gaia DR4's multiple-orbit table has an automated orbit fit for this star with a different period (2.6608 d) and low significance (2.6), and no mention of eclipses. The star is also in the unvetted table 2 of Kostov+ 2025, a list of about 900,000 possible eclipsing stars picked by software, with no period given. SIMBAD (Harvard mirror, checked 2 January 2027) lists the star only as a high proper-motion star, not as a binary or variable."
 reported_to: "not yet"
 ---
 

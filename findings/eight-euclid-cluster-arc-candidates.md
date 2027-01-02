@@ -78,7 +78,7 @@ known_check:
     - "NED"
     - "Web search"
     - "Skydex findings"
-  result: "No lens listed within 60 arcsec in the saved lens lists, and no lens entry in NED or VizieR. The galaxies and clusters themselves are catalogued. SIMBAD was offline and has not been checked."
+  result: "No lens listed within 60 arcsec in the saved lens lists, and no lens entry in NED or VizieR. The galaxies and clusters themselves are catalogued. SIMBAD (Harvard mirror, checked 2 January 2027) lists no lens within 60 arcsec of E7 to E14."
 reported_to: null
 ---
 
