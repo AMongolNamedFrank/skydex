@@ -11604,6 +11604,10 @@
       "at": "2026-12-25T22:28:45Z",
       "sha": "846a9b9"
     },
+    "roman-337-60-main-belt-asteroid-link": {
+      "at": "2027-01-02T01:41:50Z",
+      "sha": "3720591"
+    },
     "roman-4prog-competing-model-lens-search": {
       "at": "2026-12-20T21:31:26Z",
       "sha": "21d7ec9"
@@ -32508,7 +32512,8 @@
     "6608": "/kepler-host-neighbours-gaia-dr4",
     "6609": "/stars-probably-torn-apart-by-black-holes#followup-at2022czy-third-flare-window",
     "6610": "/roman-j052048-692819-flare-candidate",
-    "6611": "/thirty-seven-infrared-faint-white-dwarfs-among-known-stars"
+    "6611": "/thirty-seven-infrared-faint-white-dwarfs-among-known-stars",
+    "6613": "/roman-337-60-main-belt-asteroid-link"
   },
   "verifications": {
     "jws059": [
