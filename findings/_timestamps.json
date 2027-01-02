@@ -8796,6 +8796,10 @@
       "at": "2027-01-01T23:37:34Z",
       "sha": "d6cc79e"
     },
+    "jwst-go7335-jades-gs-518794-dual-cube-ifu": {
+      "at": "2027-01-02T03:17:00Z",
+      "sha": "69f0f1f"
+    },
     "jwst-go8301-mdwarf-disks-c2h2-gas": {
       "at": "2027-01-01T21:42:36Z",
       "sha": "0af5278"
@@ -32620,7 +32624,8 @@
     "6636": "/eddington-ratios-black-hole-tables",
     "6637": "/gaia-dr4-exoplanet-host-companions-ruwe-audit#followup-second-neighbours-carry-first-label",
     "6638": "/v507-mon-fading-eclipses#followup-the-orbit-is-tipping",
-    "6639": "/validated-planets-batch-016-part-1"
+    "6639": "/validated-planets-batch-016-part-1",
+    "6640": "/jwst-go7335-jades-gs-518794-dual-cube-ifu"
   },
   "verifications": {
     "jws059": [
