@@ -1180,6 +1180,18 @@
       "at": "2026-12-22T19:02:24Z",
       "sha": "fc5474b"
     },
+    "cfht-d1tnoa": {
+      "at": "2027-01-02T09:22:00Z",
+      "sha": "53644df"
+    },
+    "cfht-d1tnoc": {
+      "at": "2027-01-02T09:22:00Z",
+      "sha": "53644df"
+    },
+    "cfht-d1tnod": {
+      "at": "2027-01-02T09:22:00Z",
+      "sha": "53644df"
+    },
     "cfht-d4tnoa": {
       "at": "2026-12-30T17:37:15Z",
       "sha": "7c7b366"
@@ -33132,7 +33144,8 @@
     "6734": "/sfjc-archival-tno-precoveries",
     "6735": "/andromeda-x-ray-pulsar-394-ms",
     "6736": "/bd-42-3880-eccentric-heartbeat-eb#followup-swapped-stars-solve-the-puzzle-and-a-third-body-pulls",
-    "6737": "/tic-333868181-triple"
+    "6737": "/tic-333868181-triple",
+    "6738": "/cfht-d1tnoa"
   },
   "verifications": {
     "jws059": [
