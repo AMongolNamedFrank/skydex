@@ -15892,6 +15892,10 @@
       "at": "2026-12-14T04:10:28Z",
       "sha": "ff1a446"
     },
+    "tic-333868181-triple": {
+      "at": "2027-01-02T09:20:50Z",
+      "sha": "aa729a4"
+    },
     "tic-336601627-01": {
       "at": "2026-12-30T06:33:33Z",
       "sha": "6c2d8a7"
@@ -33127,7 +33131,8 @@
     "6733": "/validated-planets-batch-017",
     "6734": "/sfjc-archival-tno-precoveries",
     "6735": "/andromeda-x-ray-pulsar-394-ms",
-    "6736": "/bd-42-3880-eccentric-heartbeat-eb#followup-swapped-stars-solve-the-puzzle-and-a-third-body-pulls"
+    "6736": "/bd-42-3880-eccentric-heartbeat-eb#followup-swapped-stars-solve-the-puzzle-and-a-third-body-pulls",
+    "6737": "/tic-333868181-triple"
   },
   "verifications": {
     "jws059": [
