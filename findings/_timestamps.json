@@ -7580,6 +7580,10 @@
       "at": "2026-12-10T18:42:40Z",
       "sha": "8e8daa1"
     },
+    "gj-865-hidden-third-star": {
+      "at": "2027-01-02T09:25:05Z",
+      "sha": "e6f8820"
+    },
     "gj806b-jwst-go4931-miri-thermal-emission": {
       "at": "2026-12-29T17:47:05Z",
       "sha": "fcc2695"
@@ -33145,7 +33149,8 @@
     "6735": "/andromeda-x-ray-pulsar-394-ms",
     "6736": "/bd-42-3880-eccentric-heartbeat-eb#followup-swapped-stars-solve-the-puzzle-and-a-third-body-pulls",
     "6737": "/tic-333868181-triple",
-    "6738": "/cfht-d1tnoa"
+    "6738": "/cfht-d1tnoa",
+    "6739": "/gj-865-hidden-third-star"
   },
   "verifications": {
     "jws059": [
