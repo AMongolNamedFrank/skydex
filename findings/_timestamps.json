@@ -21886,6 +21886,10 @@
       "at": "2026-12-15T04:59:13Z",
       "sha": "d835e59"
     },
+    "mnic-v69-eclipses-come-and-go/tipping-orbit-and-both-stars-weighed": {
+      "at": "2027-01-02T03:51:28Z",
+      "sha": "e81838e"
+    },
     "mpc-itf-28-main-belt-identifications/l03407-two-earlier-nights": {
       "at": "2026-12-25T06:36:48Z",
       "sha": "d7153df"
@@ -32649,7 +32653,8 @@
     "6645": "/orion-ob1-1994-members-gaia-dr4",
     "6646": "/g2161-half-cycle-recount",
     "6647": "/orion-ob1-1994-members-gaia-dr4",
-    "6648": "/polarization-catalogue-latitudes"
+    "6648": "/polarization-catalogue-latitudes",
+    "6649": "/mnic-v69-eclipses-come-and-go#followup-tipping-orbit-and-both-stars-weighed"
   },
   "verifications": {
     "jws059": [
