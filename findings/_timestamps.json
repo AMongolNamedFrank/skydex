@@ -1472,6 +1472,10 @@
       "at": "2026-12-21T01:40:56Z",
       "sha": "715a6c0"
     },
+    "d75b-star-6-runaway-s-star-tzo-candidate": {
+      "at": "2027-01-02T03:56:03Z",
+      "sha": "95b5cc1"
+    },
     "dark-companions-of-seven-eclipsing-white-dwarfs-weighed-with-keck-spectra": {
       "at": "2026-12-26T11:26:24Z",
       "sha": "8e6c1a6"
@@ -9163,6 +9167,10 @@
     "kuv-21168-7338": {
       "at": "2026-12-11T10:37:57Z",
       "sha": "5eb4f4f"
+    },
+    "kw-cep-runaway-red-supergiant": {
+      "at": "2027-01-02T03:55:43Z",
+      "sha": "e7c66b5"
     },
     "l-64-33": {
       "at": "2026-12-11T18:37:15Z",
@@ -32654,7 +32662,9 @@
     "6646": "/g2161-half-cycle-recount",
     "6647": "/orion-ob1-1994-members-gaia-dr4",
     "6648": "/polarization-catalogue-latitudes",
-    "6649": "/mnic-v69-eclipses-come-and-go#followup-tipping-orbit-and-both-stars-weighed"
+    "6649": "/mnic-v69-eclipses-come-and-go#followup-tipping-orbit-and-both-stars-weighed",
+    "6650": "/kw-cep-runaway-red-supergiant",
+    "6651": "/d75b-star-6-runaway-s-star-tzo-candidate"
   },
   "verifications": {
     "jws059": [
