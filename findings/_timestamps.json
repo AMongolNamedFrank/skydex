@@ -7768,6 +7768,10 @@
       "at": "2026-12-10T18:42:40Z",
       "sha": "8e8daa1"
     },
+    "hd-103559-b-planet-tests": {
+      "at": "2027-01-02T09:07:40Z",
+      "sha": "c980163"
+    },
     "hd-103794-brightening-hendrik": {
       "at": "2026-12-25T06:03:24Z",
       "sha": "e5fe956"
@@ -7815,6 +7819,10 @@
     "hd-141937-companion-brown-dwarf-tilt": {
       "at": "2026-12-31T19:52:46Z",
       "sha": "4225d21"
+    },
+    "hd-146817-b-prediction-test": {
+      "at": "2027-01-02T09:07:32Z",
+      "sha": "9022a4a"
     },
     "hd-150698-hd-326267-flyby": {
       "at": "2026-12-10T09:39:21Z",
@@ -17575,6 +17583,10 @@
     "validated-planets-batch-016-part-3": {
       "at": "2027-01-02T03:13:59Z",
       "sha": "569b87e"
+    },
+    "validated-planets-batch-017": {
+      "at": "2027-01-02T09:07:54Z",
+      "sha": "e8125c3"
     },
     "van-maanen-2-dr4-orbit-perspective-artefact": {
       "at": "2026-12-15T14:40:21Z",
@@ -33101,7 +33113,11 @@
     "6727": "/decam-saturn-trojan-candidate-and-outer-solar-system-finds",
     "6728": "/tess-northern-equatorial-kilonova-limit#followup-image-header-footprint",
     "6729": "/exoplanet-archive-periastron-dates-wrong-decade",
-    "6732": "/harvard-plate-colours#followup-tycho-scan-audit"
+    "6730": "/hd-103559-b-planet-tests",
+    "6731": "/hd-146817-b-prediction-test",
+    "6732": "/harvard-plate-colours#followup-tycho-scan-audit",
+    "6733": "/validated-planets-batch-017",
+    "6734": "/sfjc-archival-tno-precoveries"
   },
   "verifications": {
     "jws059": [
